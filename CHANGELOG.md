@@ -2,6 +2,39 @@
 
 This file records notable changes to the public Somnarak Wiki.
 
+## Unreleased — the massive overhaul: the seventeen hundred years get a life
+
+**The file had a 1,778-year life and dramatised two years of it.**
+
+Measured before touching anything: the dossier came out clean (799 lines, 31 sections, no structural
+defect — **not touched**), and the extended file failed in three places at once. **Zero scenes were set
+between Cycle 1 and Cycle 1,777.** **Four of the Directorate's eight leads** — Ayshuk, Mellda, Ishall,
+Xyan — had **zero lines** in a 29,730-word file. And Reaper Hungered, the Ω-grade that makes him
+undying, had never once *done* anything.
+
+Four scenes, 4,304 words, each built into a hole the file could not fill:
+
+- **The Thousandth Return — A Day Nobody Made** — a day on which nothing happens, which is the point: Seiyon asks whether he experiences the end of a year as an ending, and he says *no*, and she tells him she has been filing his years incorrectly, and he tells her both things are true and the register can only hold one. Then the refusal: she asks to come down to Floor 3 and he says no, and it turns out she has asked on the eleventh of every month for seven hundred and seventy-seven years, and he has refused every time, and neither of them ever changed a word.
+- **The Fifth Return — The Kind Healer** — the door with a window in it that he signed; a blessing that works whether or not it is permitted; and the Day 137 turn, where the entity refuses and the refusal *costs the patient*, and Ayshuk becomes the only person in the archive to ask in writing, on the day, whether a mercy withheld for **213 years** was granted late rather than given.
+- **Day 108 — Nine Metres** — the order was staged; the floor was not. A stair nine metres wide, a seal opened on a request, and **Yeo Su-jin**, a supply clerk who went back up against the flow for a second trolley of respirator cartridges and was killed by a corridor. The cause of death he will not file. And the next morning, on the stair: the clerk he has been lying to for eleven sessions, asking the first question that is not on the sheet.
+- **The Arrow** — at 02:40 Reaper Hungered wakes before he does, comes up out of the sleeve, **chooses**, and puts four centimetres of itself into a desk. He asks it whether it remembers the core. It does not answer. *"If you remember her, then you are carrying the only part of her in this building that was ever actually in the room."*
+
+**A contradiction resolved rather than patched.** The dossier says twice that he does not sleep, and the
+file had a weapon for a man who is never unconscious. The statement stays true: he sleeps in the chair
+with his boots on, and **the fusion is awake first.** The comparison row now reads *contradicted, then
+fixed, then complicated on purpose.*
+
+**Appendix made to keep up, by script:** ledger 30 → **34 rows** · cast gained Deputy Command, Yeo Su-jin
+and **Ayshuk's first entry at all** (he had 12 lines and no row) · dialogue 395 → **490** · stamps 58 →
+**70** · the 4,232–1,777 spine row now accounts for the three scenes inside the middle of it.
+
+**The gate caught me twice.** `check_backstory_reader` failed on my own new scenes — Day 155 filed under
+Cycle 101, Day 108 filed after Day 155 — which is precisely the defect that gate exists for. Both fixed
+by moving the sections, not by amending the spine.
+
+**Verified:** ten auditors PASS · links 0 broken · box symmetry PASSED · cast exact, 19 speakers, 0
+unlisted · **34,720 words, 34 scenes** · gate PASS.
+
 ## Unreleased — Majin gets a confession
 
 **The file had 27,719 words of testimony about him and not one page in his own voice.**

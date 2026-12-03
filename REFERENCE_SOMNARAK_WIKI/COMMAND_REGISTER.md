@@ -6,7 +6,7 @@ the **standing orders** — the ones that became permanent law. This file holds 
 the reformations, the sweeps, the audits, and the one-off corrections, indexed so that no command
 lives only in a chat log.
 
-**Batches run 1 to 239.** The numbered record is complete from batch 52; batches 1–51 are recorded
+**Batches run 1 to 240.** The numbered record is complete from batch 52; batches 1–51 are recorded
 by subject in `WORK_IN_PROGRESS_VOL_01.md`, `VOL_02.md` and the earliest `CHANGELOG` entries, before
 numbering settled.
 
@@ -516,6 +516,7 @@ category and a way of writing** · **`R-55` a file is read once, in order** · *
 | **The reading** | 215 | the owner read the backstories as a reader; Majin's break found and fixed; the missing climax written; a file now has to be read in the order it states |
 | **The person** | 216 | Majin's own page rebuilt: a 365-word classification replaced by a life story, the mishearing given a mechanism, and the present explained by the past |
 | **The names** | 220 | every title marked by what it is; the legend printed in all nine files; the Hand of Change coined where a reader stands in it; and the arithmetic of a 126-year-old man who has lived 1,778 years |
+| **Massive overhaul — Majin** | 240 | Measured first: the dossier is clean and was left alone. The extended file had a 1,778-year life and dramatised two years of it — **zero scenes between Cycle 1 and Cycle 1,777**, four of the eight leads with **zero lines**, and a weapon that had never acted. Four scenes added (4,304 words): the thousandth return, the Kind Healer's 213 refusals, Day 108's nine metres, and Reaper Hungered awake at 02:40. Ledger 30→34, cast 15→19, dialogue 395→490, stamps 58→70. The sleep contradiction is complicated on purpose, not patched. |
 | **Majin gets a confession** | 239 | The extended file was 27,719 words of third-person testimony about him — and its own standard says FPV is his mode. Added a 1,444-word page in his own hand, in a drawer, the night of the ledger: the owner's shape (I haven't been myself · I lie · it was good · it was worse · I have done this before · I'm the one with the lighter · I am the corridor · she may not have known me), ending where the lyric ends but refusing it — *I am not going to say noted*. Dossier untouched: the drawer is outside every record. |
 | **Put the voice in the dialogue** | 238 | §9 could set volume and break type, and could not make a line sound like anything. Added **the third dial** — volume, vocalization, lettering — and the four rules under it: what emotion does to a voice, stress landing on one word, where the breath is, and the sound that isn't a word. All of it was already in the corpus and unnamed. Added the tenth defect class, **the flat page**, and a read-aloud question to the read-back. |
 | **Finish the dialogue standard** | 237 | §9 carried eight dialogue rules and neither of the two failures it exists for. Added the **stacked block** and the **mention compression** as named defects with cures, the balance rule, the body in the room, the share (interview vs. chorus), the welded classifier for a shared office with no name, and a six-question read-back. §9 is now 13 rules; the document is 90 across 25 sections. |

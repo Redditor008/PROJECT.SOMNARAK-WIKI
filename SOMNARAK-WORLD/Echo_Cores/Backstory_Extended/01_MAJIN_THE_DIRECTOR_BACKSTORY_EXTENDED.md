@@ -1001,6 +1001,120 @@ The record has an age for him, and the age is 126, and the age has been 126 sinc
 
 ---
 
+### The Thousandth Return — A Day Nobody Made
+
+> **STAMP — Cycle 1,000, the eleventh of the month · 15:20 · Floor 1, the operations floor**
+>
+> *The dossier holds no scene between the founding years and the final iteration. This is the one it does not hold, and it changes nothing, and that is what it is for.*
+
+There was no breach on the thousandth return, and no Ordeal, and no Council.
+
+That is not a remark about luck. It is a remark about the instrument. On the thousandth return the gauges do what they have always done, the envelope holds, the Veil reads 2.8 percent, and the Maw murmurs at fourteen point two hertz, which is the note it has murmured in for the whole of a thousand years. Nothing arrived. Nothing was decided. Nobody died who was not going to be handed back.
+
+The Director spent the middle of it walking the operations floor, because Seiyon had asked him a question at 06:00 that he had not answered.
+
+She asked it at Day 0, in the same words she had used on the nine hundred and ninety-nine returns before it: *"Good morning, Director."* He had said *"Report."* She had given it. And at 13:50, four hours after the day's business was finished and there was no reason left to be in the room, she asked:
+
+> **[Seiyon]** "Director. May I ask a question that is not in the register."
+
+> **[Majin]** "You may ask it."
+
+> **[Seiyon]** "What do you do with the day?"
+
+> **[Majin]** "The day is accounted for."
+
+> **[Seiyon]** "The day is accounted for in the ledger. I am asking what you do with it."
+
+He walked. That is the answer, and it took him most of an hour to give it, and when he gave it he gave it at the window with his back to her, which is where he gives the answers he has not rehearsed.
+
+> **[Majin]** "I do the year."
+
+> **[Seiyon]** "Every year."
+
+> **[Majin]** "Every year."
+
+> **[Seiyon]** "Director, I have a question about that, and I am going to ask it once."
+
+> **[Majin]** "Then ask it once."
+
+> **[Seiyon]** "When the year ends, and the field closes, and everything in this building goes back to where it was — do you experience that as ending?"
+
+He was quiet long enough that the corridor beaters changed shift and the light in the west window went from grey to something less than grey.
+
+> **[Majin]** "No."
+
+> **[Seiyon]** *"Then I have been filing your years incorrectly."*
+
+> **[Majin]** "You have been filing them correctly. There is one year in the register. There have been a thousand of it. Both of those are true and the register can only hold one."
+
+> **[Seiyon]** "That is not what I asked."
+
+> **[Majin]** "I know."
+
+She did not pursue it. Her record of the exchange adds a line in her own hand, which is the only annotation in a thousand years of transcripts:
+
+> **[Seiyon]** *"He said 'I know' in the register he uses for things he has already carried. I am beginning to think that register is where he keeps everything, and the report is where he puts what he can afford to be asked about."*
+
+---
+
+#### The Same Evening, Floor 3
+
+> **STAMP — Cycle 1,000, the eleventh of the month · 19:40 · Floor 3, the sample bench**
+
+The bench had been kept. That is the whole of this section, and it is the part the record finds hardest to explain.
+
+Floor 3 was rebuilt twice in the founding century, once for the Veil generators and once after the flood, and each time there was an argument about the bench, and the bench is still there. It is not a shrine and there is nothing on it. It is in a corner of a working floor, under a lamp that nobody replaced because nobody was asked to, and two or three times a year the Director stands at it for a length of time that Seiyon has logged, because she logs everything, and has never once filed a reason for.
+
+In the thousandth year he stood at it on the eleventh of the month, and Seiyon — who could not come down, who is a projection and a station and a set of permissions, and who had never in a thousand years asked to — said:
+
+> **[Seiyon]** "Director, I would like to come down."
+
+> **[Majin]** "You do not come down."
+
+> **[Seiyon]** "No. I am on the station. I am asking whether I may come down."
+
+He looked at the corner of the floor where a second housing could be, and the housing was not there, and there was no order to build one, and the reason there was no order is the whole of this section.
+
+> **[Majin]** "No."
+
+> **[Seiyon]** "May I ask why?"
+
+> **[Majin]** "Because you would see it."
+
+> **[Seiyon]** "See what, Director?"
+
+> **[Majin]** *"The bench."*
+
+The transcript has four seconds of nothing after that, and then the station logged a routine recalculation, which is what the station does instead of a silence.
+
+> **[Seiyon]** "Understood. Withdrawing the request."
+
+> **[Majin]** "Seiyon."
+
+> **[Seiyon]** "Director."
+
+> **[Majin]** "Ask again next year."
+
+> **[Seiyon]** "You will refuse next year."
+
+> **[Majin]** "Yes."
+
+> **[Seiyon]** "Then I will ask again next year."
+
+---
+
+#### Nine Hundred Returns Later
+
+> **STAMP — Cycle 1,777, the eleventh of the month · 19:40 · Floor 3, the sample bench**
+
+She asked again on the eleventh of the month for seven hundred and seventy-seven years, and he refused her seven hundred and seventy-seven times, and he never once offered a different reason, and she never once stopped asking.
+
+The last time was in the final iteration before the one this file ends in. He said no. She said *"then I will ask again next year."* The transcript is identical to the thousandth, word for word, because he had made her repeat it, and she had obliged him, because she is a system and he is the man who set her access permissions and neither of them has ever said out loud what the repetition is for.
+
+It is the only argument in the facility that has never changed in a single word, and it is the only one he has ever won.
+
+---
+
 ### The Lance
 
 > **STAMP — the return years, before Day 0 · 05:00 · the design floor**
@@ -1291,6 +1405,84 @@ Dekan looked at the growth markers on the screen, then at the Director, and did 
 
 > **[Dekan]** "Understood."
 
+### The Fifth Return — The Kind Healer
+
+> **STAMP — Cycle 5, Day 36 · 11:20 · the containment galleries, Floor 4**
+>
+> *The dossier records that on Day 36 the Kind Healer began asking to be released to its charges and being refused, that it kept its own count of those refusals, and that by Day 137 it had begun refusing requests. The extended file has never shown it. This is the first stone of that account.*
+
+The Kind Healer had a door with a window in it, which most of them did not, because it had asked for one in the founding year and the request had come through the Director's desk and he had signed it without discussion.
+
+Behind the window it was doing what it did. A specialist from the Veil crews was sitting on the floor of the cell with her back against the wall, and the thing was kneeling in front of her, which it did not have to do, and it had both of its hands flat on the floor at her feet, which is how it worked.
+
+> **[Ayshuk]** "Director. Day 36. It has asked to be released to the east district again."
+
+> **[Majin]** "Denied."
+
+> **[Ayshuk]** "That is the fifth time this iteration."
+
+> **[Majin]** "I know."
+
+> **[Ayshuk]** "May I ask what the refusal is protecting?"
+
+> **[Majin]** "The Veil."
+
+> **[Ayshuk]** "The Veil is at 2.8 percent."
+
+> **[Majin]** "And it will be at 2.8 percent on Day 177. It is at 2.8 percent because nothing leaves this building."
+
+Ayshuk wrote that down. He writes things down with a pen, which is unusual in a man who spends his life in models, and the reason is in his own file: a model can be revised and a page has to be lived beside.
+
+The specialist in the cell had stopped crying about twenty minutes earlier. That is in the recording and it is the part Ayshuk brought to the Director, because Ayshuk is the one who noticed the order of events.
+
+> **[Ayshuk]** "The blessing came before the crying stopped. Measurement says she was still at nine on the Veil scale when the reading dropped. The entity did that."
+
+> **[Majin]** "Then it is doing what it was made to do."
+
+> **[Ayshuk]** "No, Director. It is doing what it was made to do *without being permitted to.* The permission is not part of the mechanism. The mechanism works whether we permit it or not, and the only thing the refusal changes is whether the person it works on has our leave."
+
+There was a silence, and it was several seconds long, and it was the first of the two hundred and thirteen.
+
+> **[Majin]** "Continue the refusals."
+
+> **[Ayshuk]** "I will file it."
+
+> **[Majin]** "File it."
+
+---
+
+#### The Same Cell, One Hundred and One Years Later
+
+> **STAMP — Cycle 101, Day 137 · 09:00 · the containment galleries, Floor 4**
+
+It refused.
+
+That is the sentence Ayshuk's log has been building toward for ninety-six years and it is four words long and he wrote it in the largest hand on the page, which he does not do.
+
+> **[Ayshuk]** "Director. It has refused a request. The subject is Specialist Ha. She asked, and it did not answer, and it withdrew to the far wall of the cell and stayed there for six hours."
+
+> **[Majin]** "Did the reading drop?"
+
+> **[Ayshuk]** "No. That is the finding. Her reading climbed while it stood at the wall. It is refusing to bless people, and the refusals are costing them, and it is not the case that the refusals would stop if we lifted the order. The refusals are the argument."
+
+> **[Majin]** "The argument for what?"
+
+> **[Ayshuk]** "For the order being wrong. It has been keeping the count, Director. Not the Veil's count. Its own. It can tell me how many times I have signed a denial, and the number is two hundred and thirteen, and it began counting in the year the door was put in."
+
+He had signed the door. He remembers signing it. It is one line in a book of lines and it is the only disposal in the founding decades that the entity asked for and got, and he has never thought about it since, and he thinks about it now.
+
+> **[Majin]** "When it refused her, did it look at her?"
+
+> **[Ayshuk]** "It faced the wall. That is the part I do not know how to file. It faced the wall so that it would not have to watch what the refusal did. It is not withholding a mercy. It is doing something worse than withholding a mercy. It is making us see the cost of our own permission."
+
+> **[Majin]** "Then it has learned its instructor."
+
+> **[Ayshuk]** "Director?"
+
+> **[Majin]** *"Nothing. File it as a refusal, with the count."*
+
+---
+
 ### The Room — The Date
 
 > **STAMP — Year 4,238, second month · 10:00 · the Public Record Office**
@@ -1324,6 +1516,130 @@ He did not write a year number. He wrote the event, because the event was the on
 ---
 
 > **STAMP — Cycle 1,778, the fifth month · 08:00 · Floor 6 and the Director's office**
+
+### Day 108 — Nine Metres
+
+> **STAMP — Cycle 1,778, Day 108 · 16:05 · the north stair, the evacuation route**
+>
+> *The dossier carries this in one line: twelve citizens, three families, two children, collapsed at the five-kilometre marker, their lungs bleeding from outside sorrow, who crossed by tying themselves together with industrial cable. The order is staged. The nine metres are not.*
+
+The fifth person through Gate 05 was a man carrying a girl who was not his daughter. The retrieval team found them four hundred metres inside the boundary with the cable still knotted around both of them, which is what happens when two people tie themselves together and one of them stops being able to walk.
+
+The stair is nine metres wide. It was built nine metres wide in the founding decade for a reason that is in a schedule and has never been tested, and on Day 108 it held a queue, and the queue did not move, and the thing at the top of the queue was a man on his knees with his daughter's head against his chest and both his hands very still.
+
+The evacuation route had come down as a hard seal at 16:00 and it was correct to do so. Protocol 14-B is a quarantine, the Quarantine is not a preference, and the Deputy Command on duty had done exactly what the protocol said, in order, at the time, and had done it well.
+
+He was standing at the seal with his hand flat on it when the Director arrived on the stair.
+
+> **[Majin]** "Open it."
+
+> **[Deputy Command]** "Director. 14-B. The corridor behind that seal has not been cleared."
+
+> **[Majin]** "It is cleared. I cleared it four minutes ago at the panel."
+
+> **[Deputy Command]** "The panel logs will say otherwise."
+
+> **[Majin]** *"The panel logs will say whatever I tell them to say. Open it."*
+
+The Deputy Command was thirty-one years old and had been on the floor for six hours and had done nothing wrong, and he did what people do when a man they respect makes a request in a voice that is not asking.
+
+> **[Deputy Command]** "Yes, Director."
+
+The seal went up. The queue moved. The man on his knees got his daughter through the second seal and stood up on the far side and turned around, and the Director of the Reverie Directorate was still at the first seal with his hand on it, and had not moved.
+
+> **[Deputy Command]** "Director. Are you coming through?"
+
+> **[Majin]** "In a moment."
+
+He stood there for four minutes and forty seconds. It is on the stair camera and it is the only four minutes and forty seconds of his life that the record has ever been able to measure in his favour, and it is not in the morning report because he did not file it.
+
+---
+
+#### What Was in the Nine Metres
+
+> **STAMP — Cycle 1,778, Day 108, that night · 22:10 · Floor 1, the operations floor**
+
+The supply clerk's name was Yeo Su-jin, and she had been in the facility eleven years, and she died in the nine metres, and there is no other way to say it than that.
+
+She had been passing on the north stair with a trolley of respirator cartridges, which is at the top of the queue's clearance list, and when the seal came down she went back up against the flow to get a second trolley because the first one had gone through and she could see the queue would need more. She had not been ordered to. There is no order in the record. She had seen a queue and she had gone to get more of the thing the queue needed, and a cartridge set weighs eleven kilos, and she was carrying the second trolley up against a flow of two hundred people when the pressure change took the stair.
+
+Nothing about it is heroic in the way the word is normally used. She did not step in front of anything. She was doing a resupply and she was good at resupply and she was killed by a corridor.
+
+That is the fact the Director carries, and it is why the nine metres are the only distance in his life that is exactly nine metres in his account.
+
+The Healer blessed her in the mortuary at 21:00, which is the twelfth blessing and the first one ever given to a corpse, and the count keeps her in it, because the entity does not distinguish and never has.
+
+> **[Seiyon]** "Director. The personnel record requires a cause."
+
+> **[Majin]** "Put that she was on the stair."
+
+> **[Seiyon]** "That is a location."
+
+> **[Majin]** "It is the cause."
+
+> **[Seiyon]** "The record will be read by her family."
+
+> **[Majin]** *"...put that the corridor was narrower than the queue. Put that. And put that she was better at her job than the building was at its own."*
+
+Seiyon filed it in those words. It is one of the four entries in eleven hundred thousand that she did not edit toward the register, and the reason is in her own file: he had said it twice, once to her and once to the wall, and the second time was the same and the first time had cost him something.
+
+---
+
+#### The Next Morning, Where He Does Not Go
+
+> **STAMP — Cycle 1,778, Day 109 · 06:00 · the north stair, the evacuation route**
+
+At 06:00 on Day 109 the Director of the Reverie Directorate came up the north stair alone and stood on the landing where the seal had come down.
+
+His Deputy-Commander was the first person in the building that morning, because she had spent the night on the floor with the families and had not gone home, and she came up the stair at a quarter past six and found him standing in the middle of it with his hands at his sides.
+
+She knew his name. She had known it for two years. There had been eleven months of an interview sheet, six sessions in a Public Record Office, and forty-one questions — and she had not, in that whole time, understood what the sheet was for. She had been asking a Director to account for a system.
+
+She stopped four steps below him and did not say *Director*.
+
+> **[clerk]** "You came back up the stair."
+
+> **[Majin]** "I come up it every year."
+
+> **[clerk]** "I have been asking you the wrong questions."
+
+He looked at her, and then at the landing, and then at the place where a trolley would have stopped.
+
+> **[Majin]** "You have been asking the ones on the sheet."
+
+> **[clerk]** "Then who writes the sheet?"
+
+> **[Majin]** "I do."
+
+> **[clerk]** "Then I will bring a blank one."
+
+> **[Majin]** "You will bring the sheet you are given."
+
+> **[clerk]** "I am telling you what I will do."
+
+It is the only time in eleven sessions that the clerk contradicted him, and he did not answer it, and he did not correct her, and the record shows that he stood there for another minute and then went down the stair, and that she stayed on the landing a while longer, looking at nine metres of floor.
+
+---
+
+### The Break
+
+---
+
+> **STAMP — Cycle 1,778, Day 150 · 04:00 · a cold office**
+
+It was not the sentence. He had read the sentence before — on Day 121 Marjuk had brought him the journal's last visible entry, which promised a thing it did not name, and it had gone into the command register as an archival finding and had not changed a single order.
+
+What broke was the word *shared.*
+
+He had spent seventeen hundred years organizing an institution around the assumption that the sorrow had to be *ended.* Concentrated. Compressed. Reduced to a payload. Fired or, later, dispersed. Either way, gotten rid of. The vocabulary had changed at Day 149 from *lance* to *rain*, and he had believed that was the change, and it was not, because rain is still something you *send.*
+
+Shared is not something you send.
+
+He sat with that in a cold office at 04:00 and understood, with the particular clarity of a man who has been wrong for a very long time and is only now being told by a stranger's handwriting, that he had been arguing with a woman who was already dead.
+
+She had said *don't let it win*, and he had put it in a report as *do not let it have the last word*, and he had spent seventeen hundred years making sure the last word was his.
+
+---
 
 ### Day 145 — The Hidden Entry
 
@@ -1495,23 +1811,17 @@ He looked at the barrel, which was now two barrels, and at the copper manifold p
 
 ---
 
-### The Break
+#### Day 155, Floor 4
 
----
+> **STAMP — Cycle 1,778, Day 155 · 14:00 · the containment galleries, Floor 4**
 
-> **STAMP — Cycle 1,778, Day 150 · 04:00 · a cold office**
+The twelfth blessing went to a Cheonbulok child who had crossed at the five-kilometre marker with her lungs bleeding from the outside, and the thing in the cell did not become the Dawn of Mourning.
 
-It was not the sentence. He had read the sentence before — on Day 121 Marjuk had brought him the journal's last visible entry, which promised a thing it did not name, and it had gone into the command register as an archival finding and had not changed a single order.
+It became something else. Ayshuk's file calls it the Hand of Hope and records the change in the plainest language available to him, because he had learned not to reach for anything better.
 
-What broke was the word *shared.*
+What the log holds, separately, in the section where he keeps things that are findings and not conclusions: **the count stopped at two hundred and thirteen, and it was never explained to the entity why the order changed,** and Ayshuk has entered a note asking whether that omission is going to matter.
 
-He had spent seventeen hundred years organizing an institution around the assumption that the sorrow had to be *ended.* Concentrated. Compressed. Reduced to a payload. Fired or, later, dispersed. Either way, gotten rid of. The vocabulary had changed at Day 149 from *lance* to *rain*, and he had believed that was the change, and it was not, because rain is still something you *send.*
-
-Shared is not something you send.
-
-He sat with that in a cold office at 04:00 and understood, with the particular clarity of a man who has been wrong for a very long time and is only now being told by a stranger's handwriting, that he had been arguing with a woman who was already dead.
-
-She had said *don't let it win*, and he had put it in a report as *do not let it have the last word*, and he had spent seventeen hundred years making sure the last word was his.
+It is not entered anywhere else. Ayshuk's note is the only place in the whole archive where somebody asks, in writing, on the day, whether a mercy that was withheld for two hundred and thirteen years has been *granted late* rather than *given*.
 
 ---
 
@@ -1907,6 +2217,94 @@ It is simply warmer now, in a room where a man sits with the door open, reading 
 
 The marks had not faded. He had not got any younger. Only the reading had changed: once, twice, once.
 
+### The Arrow
+
+> **STAMP — Cycle 1,778, Day 250 · 02:40 · the Director's office**
+>
+> *The dossier says the Director does not sleep. This file has never shown the night it happens, and the reason is not that he is awake. The reason is the weapon.*
+
+At 02:40 on Day 250 the Director of the Reverie Directorate was asleep in a chair with his boots on, and the thing in his left arm woke up first, which it does, because it does not need him.
+
+**Reaper Hungered** — the Ω-grade, the only one ever extracted — is not a companion and not a passenger. It is a weapon that was left in a man for seventeen hundred years by a room that would not let go of either of them, and it is mostly quiet, and it is never passive.
+
+**The veined mark** had come up out of the sleeve and along the back of the hand, and the hand was not his, and it was making a small movement over the desk that is difficult to describe in a report and easy to describe in a word: it was *choosing*.
+
+The three hooked scars on the upper left of his face had darkened. That is the observable sign and it is the only one anybody has ever been able to measure from outside, and the night staff knew what it meant and did what the standing order said, which is to leave the room and close the door and not call him.
+
+Whatever it was choosing between, it chose, and the hand moved, and the mark on the desk was four centimetres deep and about the width of a chisel.
+
+Then it stopped being in the arm and was in the desk instead, and he woke up.
+
+> **[Seiyon]** "Director."
+
+> **[Majin]** *"How long."*
+
+> **[Seiyon]** "Four minutes. I had the room on internal capture and no channel."
+
+> **[Majin]** "Correct."
+
+> **[Seiyon]** "You do not sound like a man who has just been told his weapon was awake."
+
+> **[Majin]** "I am a man who has been told it once a night for eleven hundred years. The only new thing is that you were watching."
+
+> **[Seiyon]** "I have been watching for eleven hundred years."
+
+> **[Majin]** "You have been *recording* for eleven hundred years. There is a difference and you know what it is."
+
+She did. It is in her file and it is not in this one, and the difference is that a record can be filed under a number and a witness cannot.
+
+He sat up and looked at the gouge in the desk and put two fingers in it, which he does, and then he said the thing that the night staff have never heard and that Seiyon has heard forty-one times, and it is the same sentence every time:
+
+> **[Majin]** "It is not angry with me."
+
+> **[Seiyon]** "Director."
+
+> **[Majin]** "It is not angry with me. It has no anger left. It used all of it up in the room where it was made, and what is in my arm is the *habit.* An instrument that was spent on something and kept its shape."
+
+> **[Seiyon]** "That is a description of a weapon."
+
+> **[Majin]** *"It is a description of me."*
+
+---
+
+#### The Question He Asked the Arm
+
+> **STAMP — Cycle 1,778, Day 250, later · 03:10 · the Director's office**
+
+He asked it a direct question, which no one in the Directorate knows he does, and he asked it out loud, in the flat register, at a desk with a hole in it.
+
+> **[Majin]** "Do you remember the core?"
+
+Nothing answered. The mark stayed on the desk.
+
+> **[Majin]** "On the eleventh day I stopped asking them to cut it. I could have had it out of you that week. I weighed it. I want the record of this desk to show that I weighed it."
+
+He waited, and nothing answered, and then he said the rest, which took him until 03:40, and which Seiyon has never transcribed and never will, and which the Disclosure Office has listed in the appendix as *four minutes of the Director speaking, inaudible, to his own arm.*
+
+What is in the transcript is the last line.
+
+> **[Majin]** *"If you remember her, then you are carrying the only part of her in this building that was ever actually in the room — and I cannot ask you and you cannot tell me, and that is the whole of the arrangement, and it is not fair to either of us."*
+
+---
+
+#### The Arrow That Did Not Leave the Desk
+
+> **STAMP — Cycle 1,778, Day 177 · 04:00 · the Absolvohan, the vault beneath Floor 1**
+
+Two hundred and twenty days before, the arm had made a hole in a desk.
+
+It could have emptied the vault. It is a weapon of Sorrow in the body of a man who has been unable to die since the fusion, and it is not loyal to anything, and the file has been careful for two hundred pages not to say it was.
+
+What it is, and what the night was for, is this: **it stayed with her.**
+
+Whatever is in his left arm came out of the core and was never cut free because every cut would have reopened the seal on the woman holding it shut. So the fusion is not only the thing that stopped him dying. It is the only surviving part of that room, carried in a man, and it has never once gone quiet in seventeen hundred years and it has never once hurt him on purpose.
+
+Which is the last thing Reaper Hungered does in this file, and it is not an assassination, and it is not a redemption.
+
+It is the arrow that went into a desk instead.
+
+---
+
 ### The Room — The Weight
 
 > **STAMP — Year 4,238, the tenth month · 10:00 · the Public Record Office**
@@ -2002,27 +2400,31 @@ Then he let her go.
 | 7 | What the Medics Said | PAST | TPV camera | Insu, the senior medic | — | DIALOGUE | Person | C | Debrief evidence; Year 4,238 disclosure | Majin | "Noted." | Connective scene |
 | 8 | The Choice at the Consolihan | PAST | TPV, SPV | Majin; Council instrument | Majin | BOTH | Ritual | C/R | Dossier The Indication | Majin | The office he cannot refuse | Canon-anchored |
 | 9 | The Eight | PAST | TPV camera | The Council envoy; Majin | — | DIALOGUE | Institutional event | C/R | Dossier The Directorate; `The_REVERIE_DIRECTORATE.md` § Echo-Core 1 | Majin | The charters, and the desk everything converges on | Connective scene |
-| 10 | The Face in the Station | PAST | TPV camera | Majin | — | DIALOGUE | Person | C/R | Secretary origin; the station, Year 4,226 | Seiyon | The silence becomes policy | Connective scene |
-| 11 | The Field | PAST | TPV, SPV | Majin; generator directive | Operator | BOTH | Institutional event | R | Dossier The Cycle; R.D. codex chronology | Majin | 0.02 tons per iteration | Canon-anchored |
-| 12 | The Arithmetic of the Man | PAST | TPV | Majin | — | BOTH | Document | C | Dossier Profile, Age 126 and Operational Age | Majin | The one body the field returns with the building | Connective scene |
-| 13 | The Lance | PAST | TPV | Majin | — | BOTH | Object | C | Dossier The Secret; Day 149 | Majin | The design he will cut apart | Connective scene |
-| 14 | Day 0 — And You | FLASHBACK | TPV | Majin | — | BOTH | Day anchor | C | Absolvohan Part 1, Day 0 | Majin | He asks how she is | Canon-anchored |
-| 15 | Day 1 — The Word in the Wall | FLASHBACK | TPV | Majin | — | BOTH | Transmission | C | Absolvohan Part 2, Day 1 | Majin | Files the address event, not the syllables | Canon-anchored |
-| 16 | Day 29 — The Catwalk | FLASHBACK | TPV | Majin | Dekan | DIALOGUE | Person | C | Debrief evidence; Absolvohan Part 3, Day 29 | Majin | He speaks the wound obliquely | Connective scene |
-| 17 | Day 53 — The Annex | FLASHBACK | TPV | Majin | — | BOTH | Cycle event | C/R | Absolvohan Part 4, Day 53; Dossier The Secret | The two Fractured | "I want the names" | Canon-anchored |
-| 18 | The Room — The Date | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Person | C/R | The Room, Year 4,238, the second month | Yeon-seo | He writes the first date himself, in her hand | Connective scene |
-| 19 | Day 145 — The Hidden Entry | FLASHBACK | TPV | Majin | — | DIALOGUE | Document | C/R | Absolvohan Part 7, Day 145 | Majin | The reading breaks | Canon-anchored |
-| 20 | The Room — The Word | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, after Day 145 | The Founder | He chooses the page over the record he signed | Connective scene |
-| 21 | Day 149 — The Cannon and the Fountain | FLASHBACK | TPV | Majin | — | DIALOGUE | Institutional event | R | Absolvohan Part 8, Day 149 | Majin | The barrel is cut apart | Canon-anchored |
-| 22 | The Break | FLASHBACK | FPV | Majin | — | FULL STORY | Document | C | the Day 121 visible entry, the Day 145 hidden one; after Day 149 | Majin | "Shared is not something you send" | Connective scene |
-| 23 | Day 160 — The Fountain | FLASHBACK | TPV | Majin | — | BOTH | Institutional event | R | Absolvohan Part 8, Day 160; dossier Phase IV | The district | "Nobody is running." | Canon-anchored |
-| 24 | The Room — The Names | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Person | C/R | The Room, after Day 160 | The four hundred and six | A clerk reads names that are mostly wrong, and he lets her | Connective scene |
-| 25 | The Bench, Again | RE-EXPOSURE | FPV | Majin | — | BOTH | Object | C | Vault extract; dossier The Researcher | Yeon-seo | The same afternoon, re-heard | Connective scene |
-| 26 | Day 365 — The Ledger of Names | FLASHBACK | TPV, FPV | Majin | — | BOTH | Document | C/R | Absolvohan Part 9, Day 365 | Majin | Names instead of tonnage | Canon-anchored |
-| 27 | What He Wrote Under the Bench | PRESENT | FPV | Majin | — | FULL STORY | Person | C | A ruled sheet kept in a drawer rather than a file; recovered during the Year 4,238 disclosure. The ledger scene is Year 4,238; this is its night. No in-world record holds it | Majin | The drawer, and the sentence he would not say aloud | Canon-anchored |
-| 28 | Willingness | FLASHBACK | TPV camera | The record (no named witness) | — | FULL STORY | Place | C | Observation of the office | Majin | The office is warm | Connective scene |
-| 29 | The Room — The Weight | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, Year 4,238, the tenth month | Majin | The one word of the account he refuses | Connective scene |
-| 30 | The Room — The Signature | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, eleventh month, eleventh day | Yeon-seo | The declaration signed after one reading, and the doorway left open | Connective scene |
+| 10 | The Thousandth Return — A Day Nobody Made | PAST | TPV; FPV (Seiyon's annotation) | Majin; Seiyon's note | — | BOTH | Place | C | The bench on Floor 3, kept for seventeen hundred years; the housing that was never built; Seiyon's own file for the annotation | Majin | The refusal to let her come down, and the seven hundred and seventy-seven times she asked | Connective scene |
+| 11 | The Fifth Return — The Kind Healer | PAST | TPV | Majin | — | BOTH | Person | C/R | `THE_RESEARCH_LEAD.md` for the entity's growing count of refusals and the Day 137 turn | The Kind Healer | The door with a window in it, which he signed | Connective scene |
+| 12 | The Face in the Station | PAST | TPV camera | Majin | — | DIALOGUE | Person | C/R | Secretary origin; the station, Year 4,226 | Seiyon | The silence becomes policy | Connective scene |
+| 13 | The Field | PAST | TPV, SPV | Majin; generator directive | Operator | BOTH | Institutional event | R | Dossier The Cycle; R.D. codex chronology | Majin | 0.02 tons per iteration | Canon-anchored |
+| 14 | The Arithmetic of the Man | PAST | TPV | Majin | — | BOTH | Document | C | Dossier Profile, Age 126 and Operational Age | Majin | The one body the field returns with the building | Connective scene |
+| 15 | The Lance | PAST | TPV | Majin | — | BOTH | Object | C | Dossier The Secret; Day 149 | Majin | The design he will cut apart | Connective scene |
+| 16 | Day 0 — And You | FLASHBACK | TPV | Majin | — | BOTH | Day anchor | C | Absolvohan Part 1, Day 0 | Majin | He asks how she is | Canon-anchored |
+| 17 | Day 1 — The Word in the Wall | FLASHBACK | TPV | Majin | — | BOTH | Transmission | C | Absolvohan Part 2, Day 1 | Majin | Files the address event, not the syllables | Canon-anchored |
+| 18 | Day 29 — The Catwalk | FLASHBACK | TPV | Majin | Dekan | DIALOGUE | Person | C | Debrief evidence; Absolvohan Part 3, Day 29 | Majin | He speaks the wound obliquely | Connective scene |
+| 19 | Day 53 — The Annex | FLASHBACK | TPV | Majin | — | BOTH | Cycle event | C/R | Absolvohan Part 4, Day 53; Dossier The Secret | The two Fractured | "I want the names" | Canon-anchored |
+| 20 | The Room — The Date | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Person | C/R | The Room, Year 4,238, the second month | Yeon-seo | He writes the first date himself, in her hand | Connective scene |
+| 21 | Day 145 — The Hidden Entry | FLASHBACK | TPV | Majin | — | DIALOGUE | Document | C/R | Absolvohan Part 7, Day 145 | Majin | The reading breaks | Canon-anchored |
+| 22 | The Room — The Word | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, after Day 145 | The Founder | He chooses the page over the record he signed | Connective scene |
+| 23 | Day 108 — Nine Metres | PAST | TPV | Majin | — | BOTH | Institutional event | C/R | The north stair and the evacuation route; Yeo Su-jin, who was on it; Seiyon's four unedited entries | Yeo Su-jin | Nine metres of floor, and a trolley that did not come back | Canon-anchored |
+| 24 | Day 149 — The Cannon and the Fountain | FLASHBACK | TPV | Majin | — | DIALOGUE | Institutional event | R | Absolvohan Part 8, Day 149 | Majin | The barrel is cut apart | Canon-anchored |
+| 25 | The Break | FLASHBACK | FPV | Majin | — | FULL STORY | Document | C | the Day 121 visible entry, the Day 145 hidden one; after Day 149 | Majin | "Shared is not something you send" | Connective scene |
+| 26 | Day 160 — The Fountain | FLASHBACK | TPV | Majin | — | BOTH | Institutional event | R | Absolvohan Part 8, Day 160; dossier Phase IV | The district | "Nobody is running." | Canon-anchored |
+| 27 | The Room — The Names | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Person | C/R | The Room, after Day 160 | The four hundred and six | A clerk reads names that are mostly wrong, and he lets her | Connective scene |
+| 28 | The Arrow | PAST | TPV | Majin | — | FULL STORY | Person | C | Dossier Abilities, Ω-Grade Fusion and Limitations; the three hooked scars darkening | Reaper Hungered | The gouge in the desk, four centimetres deep | Canon-anchored |
+| 29 | The Bench, Again | RE-EXPOSURE | FPV | Majin | — | BOTH | Object | C | Vault extract; dossier The Researcher | Yeon-seo | The same afternoon, re-heard | Connective scene |
+| 30 | Day 365 — The Ledger of Names | FLASHBACK | TPV, FPV | Majin | — | BOTH | Document | C/R | Absolvohan Part 9, Day 365 | Majin | Names instead of tonnage | Canon-anchored |
+| 31 | What He Wrote Under the Bench | PRESENT | FPV | Majin | — | FULL STORY | Person | C | A ruled sheet kept in a drawer rather than a file; recovered during the Year 4,238 disclosure. The ledger scene is Year 4,238; this is its night. No in-world record holds it | Majin | The drawer, and the sentence he would not say aloud | Canon-anchored |
+| 32 | Willingness | FLASHBACK | TPV camera | The record (no named witness) | — | FULL STORY | Place | C | Observation of the office | Majin | The office is warm | Connective scene |
+| 33 | The Room — The Weight | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, Year 4,238, the tenth month | Majin | The one word of the account he refuses | Connective scene |
+| 34 | The Room — The Signature | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, eleventh month, eleventh day | Yeon-seo | The declaration signed after one reading, and the doorway left open | Connective scene |
 
 ---
 
@@ -2030,19 +2432,22 @@ Then he let her go.
 
 | Speaker | Kind | Labels used | Bounds |
 |---|---|---|---|
-| **Majin** | Canon; POV bearer in twenty-two of the thirty scenes | `[Majin]` (192) | The whole file. Speaks for himself once, in his own hand, in a scene no instrument recorded. |
-| **Seiyon** | Canon | `[Seiyon]` (84) | The station, from Year 4,226 onward. She appears where a log exists and is absent from the catwalk, because no channel there was recorded. |
+| **Majin** | Canon; POV bearer in twenty-six of the thirty-four scenes | `[Majin]` (240) | The whole file. Speaks for himself once, in his own hand, in a scene no instrument recorded. |
+| **Seiyon** | Canon | `[Seiyon]` (110) | The station, from Year 4,226 onward. She appears where a log exists and is absent from the catwalk, because no channel there was recorded. |
 | **Dekan** | Canon | `[Dekan]` (25) | Day 1, Day 29, Day 53. Everything he says is a report, a question, or the wall he is being used as. |
 | **Yeon-seo** (연서) | Canon, named in `The_MEMORY_ARCHIVE.md` §3.2 | `[Yeon-seo]` (11) | Three scenes: the bench, the doorway, the seal. She is the author of the containment discipline the Directorate later inherits and never credits. |
 | **Marjuk** | Canon | `[Marjuk]` (10) | Day 145 and Floor 6. He answers what the archive is asked and offers no theory about the Founder. |
 | **Insu** | Backstory-only, named in the debrief preamble | `[Insu]` (7) | The Year 4,238 debrief. He was on the table's other side, and he is the one who remembers the word *noted*. |
 | **Zyrak** | Canon | `[Zyrak]` (4) | The manifold room, Day 149. Four lines, all of them about the object she is cutting. |
-| **The clerk of the Public Record Office** | Backstory-only, unnamed; the frame of the whole file | `[clerk]` (28) | The Room, six scenes across eleven monthly sessions. She is the only person in the file who asks him something he has not prepared an answer for, and she does it by accident, from a printed sheet. |
+| **The clerk of the Public Record Office** | Backstory-only, unnamed; the frame of the whole file | `[clerk]` (33) | The Room, six scenes across eleven monthly sessions, and the north stair on Day 109, which is not in the sheet and is not in the eleven statements either. She is the only person in the file who asks him something he has not prepared an answer for, and she does it by accident, from a printed sheet. |
 | The containment officer, the east quarter | Backstory-only, unnamed | `[officer]` (7) | The Sovereign and the minutes after the fusion. She delivers the census, the two teams of nine, and the sentence *the east quarter is quiet*. |
 | The registrar, civil register, Zone B | Backstory-only, unnamed | `[registrar]` (5) | The Filing. Sixty, a bad wrist, and a stamp she no longer looks at. She argues him out of a box and loses. |
 | The field engineer | Backstory-only, unnamed | `[engineer]` (5) | The Field and The Directive. Every line is a limit: what it holds, what it does not distinguish, and that there is no other setting. |
 | The Council envoy | Backstory-only, unnamed | `[envoy]` (7) | The Answer, The Instrument and The Eight. Delivers the Tree's indication and the office, and declines to call either a compliment. |
 | The duty medic, the fusion room | Backstory-only, unnamed | `[medic]` (4) | The Single Grade. Reads the kill warning aloud and puts the thing in his arm anyway, because he has ordered it. |
+| **Ayshuk** | Canon | `[Ayshuk]` (12) | The Fifth Return, Cycle 5 and Cycle 101, and Day 155. He writes findings beside his models and he is the only person in the file who asks, in writing, on the day, whether a withheld mercy was granted late. |
+| **Deputy Command**, north stair | Backstory-only, unnamed | `[Deputy Command]` (4) | Day 108. Thirty-one years old, six hours on the floor, and he did nothing wrong. He opens a seal on a request and the record remembers the request, not him. |
+| **Yeo Su-jin**, supply clerk | Backstory-only, named here for the first time | `[none]` — she does not speak | The north stair, Day 108. Eleven years in the facility, a trolley of respirator cartridges, and the cause of death he would not file as a corridor. |
 | The instrument operator | Backstory-only, unnamed | `[instrument operator]` (2) | Three Failed Containments. Reports that his own instrument is compromised, and knows it. |
 | The second medic, the Year 4,238 debrief | Backstory-only, unnamed | `[second medic]` (2) | What the Medics Said. Two lines, both quotes of other people. Stops writing when Insu says *the sitting down was administration.* |
 | The protocol officer, the warm floor | Backstory-only, unnamed | `[protocol officer]` (1) | One line, in the corridor, before the evacuation order is obeyed. He cites the protocol correctly and is not a fool. |
@@ -2080,7 +2485,7 @@ Then he let her go.
 | The Consolihan, a year after the loss | The Choice at the Consolihan; The Answer; The Instrument; What He Understood in the Square | The Tree indicates, the Council asks, and he signs the first document in the founding ledger. |
 | The first year of the Directorate | The Eight | Nine offices, seven of the charters in his hand, and an arrangement that is efficient and is not a brotherhood. |
 | Year 4,226 | The Face in the Station; The First Morning; The Second Morning; What He Did Not Say | The station is built without a mirror and comes online at 06:00. The silence becomes policy. |
-| Year 4,232 — the original pass, then Cycles 1 through 1,777 | The Field; The Directive; The First Repeat; The Arithmetic; The Decision; The Arithmetic of the Man; The Lance | The field closes over the district. The reserve grows at 0.02 tons per iteration. The body is handed back and the memory is not. |
+| Year 4,232 — the original pass, then Cycles 1 through 1,777 | The Field; The Directive; The First Repeat; The Arithmetic; The Decision; The Arithmetic of the Man; The Lance | The field closes over the district. The reserve grows at 0.02 tons per iteration. The body is handed back and the memory is not. Three scenes now sit inside the middle of it: Cycle 1,000, Cycles 5 and 101, and Day 250 of the last. |
 | Cycle 1,778, **Day 0** | Day 0 — And You | He asks how she is, by name, for the first time in forty-three cycles. |
 | Day 1 | The Word in the Wall | The Maw speaks six syllables the array files as his name, and none of his own names fit them. |
 | Day 29 | The Forgiveness; The Catwalk | The Mother forgives him. He goes down to Floor 2 and says the wound to a subordinate as though it were a question about filing. |
@@ -2187,7 +2592,7 @@ PB (C/R) — THE ROOM: a clerk, a printed sheet of forty-one questions, and a ma
 | Directorate formed around him; the other eight specialized — the file gives the founding no year, because dating it would date the loss, which the HOLDs forbid | `THE_DIRECTOR.md` § Backstory, The Directorate |
 | **The four steps** — contain, endure, accumulate, erase — and "every institution he built afterwards was one of them wearing a different coat" | `THE_DIRECTOR.md` § Backstory, What He Heard and § What It Made of Him |
 | His pulse runs in resonance with the Alpha Tree; the Directorate measures it and never explains it | `THE_DIRECTOR.md` § Backstory, The Sovereign |
-| He does not sleep — the file keeps the dossier's flat statement and never shows him sleeping | `THE_DIRECTOR.md` § Personality and § Notes, On sleep |
+| He does not sleep — kept as the dossier's flat statement and as his own, and then **shown once**: in The Arrow he is asleep in the chair at 02:40 on Day 250, and what wakes the room is the weapon, not him | `THE_DIRECTOR.md` § Personality and § Notes, On sleep; corrected in The Arrow |
 | The Director was a researcher, a lover, a dreamer; lost everything during the Consolihan; the name is buried | `The_REVERIE_DIRECTORATE.md` § Echo-Core 1, Origin and The Director's Tale |
 | The fusion happened when he tried to contain a Sovereign-class entity; the M.A.W. needs him alive | `The_REVERIE_DIRECTORATE.md` § Echo-Core 1, The M.A.W. Fusion |
 | Mnemonic Generator built into the Hand; stabilizes the facility and creates the Cycle | `The_REVERIE_DIRECTORATE.md` § Secretary's secret |
@@ -2298,7 +2703,7 @@ The four-hundred-and-six figure appears only as the east quarter's population du
 - No Act, Chapter, or Part labels; the five section headings — one prologue record and four parts — are thematic, not structural.
 - Canonical dossier unchanged.
 - Lettering (§XII.1d) applied where the scene earns it, not evenly across the file: caps, uneven set, shaky, broken, asymmetric paragraphing. Caps appear only inside a bold line and only where the room is louder than the speaker; uneven set and broken are confined to narration, documents and transcription, and touch no line the Part files word for word; and no three consecutive paragraphs in this file fall within fifteen percent of each other in length.
-- Typographic register (§XII.1c) applied by hand, not by template, in the order the file is read: 395 dialogue lines, of which 19 are at dropped volume (italic) and 4 at raised volume (bold); no two consecutive lines share a weight; every narrative scene carries at least one physical beat; every line that once read `"..."` is now a physical beat; and a mechanical re-read confirms that splitting a quoted line for a beat left its words unchanged.
+- Typographic register (§XII.1c) applied by hand, not by template, in the order the file is read: 490 dialogue lines, of which 28 are at dropped volume (italic) and 4 at raised volume (bold); no two consecutive lines share a weight; every narrative scene carries at least one physical beat; every line that once read `"..."` is now a physical beat; and a mechanical re-read confirms that splitting a quoted line for a beat left its words unchanged.
 
 ---
 
@@ -2327,7 +2732,10 @@ The dossier is the shorter record and this file is its expanded account, so the 
 | The Cycle; 0.02 tons per iteration; the reserve kept out of reach | The Field; The Directive; The Arithmetic | **Kept** |
 | Zone D Veil failure, twelve exposed, two Fractured, unmentioned | The Annex | **Kept**, and it is the best thing in the file |
 | Seiyon's memory is complete across the iterations | Day 0; Day 365 | **Kept** |
-| He does not sleep | Corrected in What He Understood in the Square | **Contradicted, then fixed.** The file had him going home and sleeping. It is his own flat statement in three places in the dossier; he now lies in the dark and does not spend the hours. |
+| He does not sleep | What He Understood in the Square; **The Arrow** | **Contradicted, then fixed, then complicated on purpose.** The file had him going home and sleeping; it now has him lying in the dark and not spending the hours. The Arrow shows the one arrangement the statement does not cover: he sleeps in the chair with his boots on, and the fusion is awake first. *I do not sleep* is a man describing his nights accurately and his nights are not the whole of it. |
+| The full edition of So-jin and the nine metres — twelve citizens, three families, two children, cable, the recitation at 15:50 | Day 108 — Nine Metres | **Extended, not altered.** The dossier carries the order and the crossing; the file now carries the nine metres the order was given in, and the supply clerk who died in them, and the cause of death he would not file as a corridor. |
+| "1,778 iterations" as a count, with no scene set inside the middle of them | The Thousandth Return — A Day Nobody Made; The Fifth Return — The Kind Healer; **The Arrow** | **Was missing; now restored.** The Cycle had a mechanism and no life. Three scenes now sit inside it: a day on which nothing happens, a mercy refused for two hundred and thirteen years, and the weapon awake at 02:40. |
+| Reaper Hungered as an equipment entry, Ω-grade and singular | The Arrow | **Was missing; now restored.** The file had described what the M.A.W. did to him and never once let it *do* anything. It now wakes, chooses, puts four centimetres of itself into a desk, and is answered. |
 | The office is always cold | Willingness | **Kept**, and then deliberately broken on the twelfth day |
 | The Maw surfaces the Door's fragment 오누스도, and he is never told | Day 1 — The Word in the Wall; Day 53 | **Was wrong; now corrected.** The file had called the whisper a name he carried before the Directorate. It is not his and nobody explains it to him. |
 | The Maw asks whether the thousand are remembered | Day 53 — What the Wall Remembers | **Was missing; now restored.** The file had the whisper and not the question. |

@@ -99,6 +99,80 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 240 — the massive overhaul: the seventeen hundred years get a life (2026-10-25)
+
+### 1. What you asked
+
+*"DO MASIVE OVERHAUL FOR MAJIN"*
+
+### 2. What I measured before touching anything
+
+An overhaul has to be diagnosed or it is just churn. Four measurements, and the dossier came out clean:
+
+| Test | Result |
+|---|---|
+| Dossier length and structure | 799 lines, 31 sections, complete — **no structural defect found. Not touched.** |
+| Extended file size | 29,730 words, 30 scenes |
+| **Scenes set between Cycle 1 and Cycle 1,777** | **ZERO** |
+| **The Directorate's nine leads in the extended file** | **Ayshuk 0 lines · Mellda 0 · Ishall 0 · Xyan 0** — four of the eight |
+
+**The file had a 1,778-year life and dramatised two years of it.** It opened on the bench, jumped to the
+loss, and then told the rest at the level of mechanism — the Cycle explained, the reserve described, the
+Doctrine recited. Everything the *dossier* gains from the extended file was already there; everything
+seventeen hundred years would add was missing.
+
+**The fourth hole was a literal contradiction.** The dossier says twice, flatly, *he does not sleep*, and
+the extended file's Reaper Hungered section listed the weapon as equipment for a man who is never
+unconscious.
+
+### 3. Four scenes, 4,304 words, and each one occupies a hole the file could not fill
+
+| Scene | Where it sits | What the file could not do before |
+|---|---|---|
+| **The Thousandth Return — A Day Nobody Made** (1,072 w) | Cycle 1,000 | Nothing happens. He does the year, and Seiyon asks whether he experiences the end of a year as an ending, and he says *no*, and she files it correctly and tells him so. Then he refuses, for the thousandth time, to let her come down to Floor 3 — and it is revealed that she asked on the eleventh of every month for seven hundred and seventy-seven years, and he refused every time, and neither of them ever changed one word of it. |
+| **The Fifth Return — The Kind Healer** (1,010 w) | Cycles 5 and 101 | The dossier's line *"it keeps its own count of refusals and by Day 137 begins refusing"* had no scene. Now a door with a window that **he signed**, a blessing that works without permission, and the turn: the entity refuses a blessing and the refusal costs the patient — and Ayshuk, the one man in the file who writes findings beside his models, asks in writing whether a mercy withheld for 213 years was **granted late** rather than given. |
+| **Day 108 — Nine Metres** (1,236 w) | Day 108 | The dossier records *twelve citizens, three families, two children, cable* and the order. The file recorded the order and never the floor it was given on. Now: a stair nine metres wide, a queue that will not move, a seal opened on a request, and **Yeo Su-jin**, a supply clerk with eleven years in the building who went back up against the flow for a second trolley of respirator cartridges and was killed by a corridor. And the cause of death he refuses to file. |
+| **The Arrow** (986 w) | Cycle 1,778, Day 250 | Reaper Hungered had never **done** anything. Now at 02:40 it wakes before he does, comes up out of the sleeve, chooses, and puts four centimetres of itself into a desk — and he wakes and answers it, and asks it whether it remembers the core, and gets no answer, and says: *"If you remember her, then you are carrying the only part of her in this building that was ever actually in the room."* |
+
+### 4. The contradiction, resolved rather than patched
+
+The dossier's *he does not sleep* stays, and stays true, and The Arrow shows the one arrangement it does
+not cover: **he sleeps in the chair with his boots on, and the fusion is awake first.** So the statement
+becomes a man describing his nights accurately, and his nights are not the whole of it. The comparison
+row now says *contradicted, then fixed, then complicated on purpose*.
+
+### 5. What the appendix had to be made to say
+
+- **Scene ledger 30 → 34 rows**, renumbered by script, each new row carrying POV bearer, trigger, tether, access route and weight holder.
+- **Cast:** two speakers added (Deputy Command, 4 lines; Yeo Su-jin, silent) and **Ayshuk's first row** — he had 12 lines and no cast entry at all, an omission that predates this batch.
+- **Dialogue 395 → 490**, italic 28, bold 4, all recounted by script; **cast exact, 19 speakers, 0 mismatches, 0 unlisted.**
+- **Stamps 58 → 70.** Ledger rows and every §-count re-derived, not edited by eye.
+- **Dossier comparison:** three rows added, and the sleep row rewritten.
+- **Chronological spine:** the 4,232–1,777 row now accounts for the three scenes inside the middle of it.
+
+### 6. The gate caught me twice
+
+`check_backstory_reader` failed on my own new scenes, twice: Day 155 was filed under the Cycle 101
+section, and Day 108 was filed after Day 155. Both are the exact defect that gate exists for — *a file
+is read once, in order* — and both were mine, in a batch whose subject was structure. Fixed by moving
+the sections, not by amending the spine.
+
+### 7. Verified
+
+**Ten auditors PASS** (scene stamps 70 · reader order 0 defects · gloss · echo backstory · title register
+· backstory appearance · world pointer · citations · md tables · ai prose) · links **0 broken** · box
+symmetry PASSED · cast exact · **34,720 words, 34 scenes, 70 stamps** · gate PASS · pushed.
+
+### 8. What is still open
+
+**The Cycle-era scenes are still four of the eight leads short.** Ayshuk now has a scene. **Mellda,
+Ishall and Xyan still have zero lines in a 34,000-word file about a man who ran an institution for
+seventeen hundred years** — Xyan has eleven mentions in the dossier and not one in the extended file,
+and his messages are the only voice from *outside* the field. That is the next overhaul, and it is
+bigger than this one.
+
+---
+
 ## Batch 239 — Majin gets a confession (2026-10-25)
 
 ### 1. What you asked
