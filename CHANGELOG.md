@@ -2,6 +2,39 @@
 
 This file records notable changes to the public Somnarak Wiki.
 
+## Unreleased — Majin gets a confession
+
+**The file had 27,719 words of testimony about him and not one page in his own voice.**
+
+Its own structure standard says *"Majin — FPV for his own file"* (§V.5). The body was third person
+almost throughout, so the reader learned Majin entirely from documents about Majin — a real literary
+strength, and the reason the story never felt like the thing the owner wanted it to feel like.
+
+Added **`What He Wrote Under the Bench`** — 1,444 words, FPV, stamped *Year 4,238, the night of the
+ledger, 23:40*, seated after **Day 365 — The Ledger of Names** so the file keeps its warm-room ending.
+Three ruled pages in a drawer rather than a file, written in the one room with no instrumentation
+because Seiyon cannot be allowed to read it.
+
+It follows the shape the owner supplied, in his nouns and his arithmetic:
+
+- **I haven't been myself** → *"I am not well. I have been writing this sentence for seventeen hundred years and it has not gone into a report once."*
+- **saying what I don't mean** → *"I tell her *report* when I mean *stay a moment*."*
+- **when it's good it's so good** → *"I have been happy maybe forty times. I can count them."*
+- **when it's bad** → *"I perform a hard man…"* — and the refusal of the easy reading: *"I am not describing grief. Grief is what happened in the core. This is what happened afterwards, in me, and it has a different signature."*
+- **again, again** → *"I have done this before."* — the drawer in his own head, six years before the fire.
+- **I'm the one with the lighter** → *"I got her killed and I have been very busy ever since so that I would not have to be the man who did."*
+- **the cycle** → **"I am the corridor."** The Floor 4 six-second loop he signed a memo about and never looked up.
+- **I'm nobody at all** → the last page: *"A man with a lighter does not get to describe the fire as an accident… Every year he has had it in his hand."*
+
+It also **refuses the lyric's ending**. The song says *again, again, again*; he says *"I am not going to
+say noted."* — the smallest refusal available to him, and the only one.
+
+**The dossier is untouched, deliberately:** the drawer is outside every record. The extended file's one
+privilege — that a reader can hold what the world cannot — is spent once.
+
+**Verified:** nine auditors PASS · 58 stamps · 395 dialogue lines unchanged · ledger 30 rows (new 27,
+tail renumbered) · cast bound now *twenty-two of thirty* scenes · gate PASS.
+
 ## Unreleased — the voice in the dialogue
 
 **§9 could make a line quiet. It could not make it sound like anything.**

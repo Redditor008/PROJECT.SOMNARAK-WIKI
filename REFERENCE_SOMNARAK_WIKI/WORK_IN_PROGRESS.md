@@ -99,6 +99,88 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 239 — Majin gets a confession (2026-10-25)
+
+### 1. What you asked
+
+A lyric, and six words: *"MAJIN STORY SHOULD FEEL LIKE THIS"*.
+
+### 2. What the lyric actually is
+
+Not a mood. **A structure**, and a specific one: *I haven't been myself* → *I say things I don't mean* →
+*when it's good it's SO GOOD, when it's bad it's SO BAD* → *maybe I really have gone mad* → *I drive
+everyone away* → **the fire, and I'm the one with the lighter** → *what happened to my heart* → *I'll
+fall apart again, again, again* → *you're never coming back and I'm not okay with that* → *I should
+never have got attached* → *I lost myself, I tried to scream and made no sound* → **it was no use
+running from the cycle** → *I'm nobody at all.*
+
+That is a first-person confession with **one lit image** (fire and the lighter), **one repeated verb**
+(*again*), and **seven admissions in order**, each one worse than the last.
+
+### 3. What the file had instead
+
+**27,719 words of testimony about him, in third person.** Superb, restrained, and always at arm's
+length. Measured:
+
+- The file's **own standard** (`00_BACKSTORY_EXTENDED_STRUCTURE_AND_FORM.md` §V.5) says *"Majin — FPV for his own file."* The body is **TPV almost throughout**. There is no scene where he is the narrator rather than the subject.
+- The lyric's opening — *I haven't been myself* — is answered on the page by a clerk asking, in the tenth month, whether he is well. **He answers with an anecdote.**
+- The design is *distanced*: the interesting literary device of this file is that **the reader learns Majin from a document about Majin**. That is a real strength and it is also the exact reason the story does not feel like the lyric. A man can be described from outside for twenty-eight thousand words and never once be on fire on the page.
+
+### 4. What was built
+
+**`### What He Wrote Under the Bench`** — 1,444 words, `PRESENT · FPV · FULL STORY`, stamped **Year
+4,238, the night of the ledger · 23:40**, seated after *Day 365 — The Ledger of Names* and before
+*Willingness*, so the file keeps its warm-room ending and never re-walks the arc.
+
+It is **three ruled pages in his own hand, kept in a drawer rather than a file**, delivered in the same
+scene as the ledger so the night is one night. He writes it where Seiyon cannot read it — the one room
+with no instrumentation, and he checked the ceiling for lenses twice, which is the tell.
+
+**The lyric mapped, point by point, in his voice and this world's nouns:**
+
+| The lyric | In the confession |
+|---|---|
+| *I haven't been myself* | *"I am not well. I have been writing this sentence for seventeen hundred years and it has not gone into a report once."* |
+| *saying things that I don't mean* | **One.** I lie. *"I tell her *report* when I mean *stay a moment*… I have never once said *I am sorry I asked you that*."* |
+| *when it's good, it's so good* | **Two.** *"I have been happy maybe forty times. I can count them."* |
+| *when it's bad, it's SO BAD* | **Three.** *"I am not a hard man, which is what the record says. I *perform* a hard man…"* — and refuses the convenient reading: *"I am not describing grief… Grief is what happened in the core. This is what happened afterwards, in me, and it has a different signature."* |
+| *again, again* | **Four.** *"I have done this before."* — the drawer in his own head, at the bench, six years early. |
+| *the one with the lighter* | **Five.** *"I got her killed and I have been very busy ever since so that I would not have to be the man who did."* |
+| *I lost myself / made no sound* | **Six.** *"I am the corridor."* — the Floor 4 six-second loop he signed a memo about, and did not look up. |
+| *you're never coming back* | **Seven.** The one he has never written: *"I am afraid that she did not know me."* |
+| *I'm nobody at all* | the last page: *"A man with a lighter does not get to describe the fire as an accident… Every year he has had it in his hand."* |
+
+### 5. The four things that make it his and not the song's
+
+1. **The count is his.** Not *"I'm falling apart again and again"* — *"I have been happy maybe forty times. I can count them. That is a terrible thing to be able to do at my age."* A man who counts.
+2. **The diagnosis is a defect in the instruments.** *"I can read a fractured entity off a gauge trace in under a second. I cannot read myself… It is a gap in the instruments and I built the instruments."*
+3. **The loop is a building.** The lyric's *cycle* becomes the corridor in Floor 4 where a man walks a six-second loop, which he signed a memo about. **He is the corridor** — the strongest single line in the section, and available only here.
+4. **He refuses the last lyric move.** The song ends *again, again, again*. The confession ends *"I am not going to say noted."* — the smallest possible refusal, and the only one this man is capable of.
+
+### 6. What it does to the dossier
+
+Nothing. The dossier is unchanged, and correctly: the drawer is **outside** every record. *"It is not in
+the appendix. It is not in the eleven statements. The Office has it, and the Office has not asked him
+about it."* The extended file's privilege — that a reader can hold what the world cannot — is used
+once, deliberately.
+
+### 7. Verified
+
+Nine auditors PASS · scene stamps **58** · cast exact, 15 speakers, **395** dialogue lines unchanged ·
+ledger **30 rows** (new row 27, the tail renumbered 28–30) · cast bound updated to **twenty-two of
+thirty** scenes · the new section is FPV, and the standard that requires an in-world POV bearer is
+satisfied by the drawer itself · no `.md`, no `§`, no tier name in the prose · `check_ai_prose` PASS ·
+box symmetry PASSED · gate PASS · pushed.
+
+### 8. The rule this earned
+
+**A story about a character who withholds must, once, let him be heard withholding.** Twenty-eight
+thousand words of third person taught the reader what he did; one page of first person taught them what
+it cost. The earlier finding — *"it does not feel like him"* — was not a voice problem. It was a **POV
+problem**: the file had no scene in which he was the narrator.
+
+---
+
 ## Batch 238 — the voice in the dialogue (2026-10-25)
 
 ### 1. What you asked

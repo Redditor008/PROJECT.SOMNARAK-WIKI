@@ -1811,6 +1811,84 @@ On the way up he passed the head of the service stair that goes down to the root
 
 ---
 
+### What He Wrote Under the Bench
+
+> **STAMP — Year 4,238, the night of the ledger · 23:40 · the Director's office**
+>
+> *In his own hand. Three pages, ruled, the kind kept in a drawer rather than a file. Not addressed to the Council, the Archive, or the Office. Not addressed to her either, because there is no her. Seiyon cannot read it: it is the one room in the facility with no instrumentation in it, and he did this to himself deliberately, on a night when he had already checked the ceiling for lenses twice.*
+
+I am not well.
+
+I have been writing this sentence for seventeen hundred years and it has not gone into a report once. So. On paper. While I can still hold the pen steady, which is a little more of a question every year.
+
+I do not know what is wrong with me. That is the worst of it. I have spent two lifetimes diagnosing things. I can read a fractured entity off a gauge trace in under a second. I cannot read myself, and I have stopped pretending that is humility. It is a gap in the instruments and I built the instruments.
+
+Here is what I can observe, because observation is still the only thing I am good at.
+
+**One.** I lie. I lie the most to the people closest to the truth, which means Seiyon, because she is in the room. I tell her *report* when I mean *stay a moment*. I tell her *operational* when I mean *I recognised what you said and it frightened me*. I have said the word *noted* more times than there are days, and the count stopped being interesting somewhere in the four hundredth year. I have never once said *I am sorry I asked you that*. She would file it. That is not why I don't say it. I don't say it because saying it would make it true, and while it is unsaid it is only a feeling, and feelings are not evidence.
+
+**Two.** When it is good, it is very good. I want to be honest about this or the rest of it is a performance. There are mornings — one in a thousand, maybe — when the reading is easy, and the barometric figure is where it should be, and she says something with her whole self in it, and I am a man at a bench with work worth a whole life. I have been happy maybe forty times. I can count them. That is a terrible thing to be able to do at my age and I am not going to pretend otherwise.
+
+**Three.** When it is bad.
+
+When it is bad I am not a hard man, which is what the record says. I *perform* a hard man, and I have been performing it so long that I am no longer certain what the man underneath is for. I shout at Dekan for a number I already have. I hold a pen until the nib goes through the sheet. I have taken things out on people whose names I know, and the next morning I have said *is there a problem* in a voice that invited them to say no.
+
+I am not describing grief. I want that in writing, because it would be convenient and it would be false. Grief is what happened in the core. This is what happened afterwards, in me, and it has a different signature.
+
+**Four.** I have done this before.
+
+That is the one I have not said out loud in any century. This — the counting, the flat voice, the drawer in my own head that I keep the affection in and take out once a month — is not new. It was there at the bench. It is why I trusted a lamp and did not trust a person. It is why the theory fit on one side of a page and why I kept the scrap and why I never once told her what the scrap was for.
+
+So when she said *you are trusting a lamp again*, she was not making a joke about optics. She had been watching me for six years and she had seen it before it had a Directorate to spend itself on. She knew I was a man who would take a thing that frightened him and turn it into a method, and she stayed anyway, and then she held a door shut.
+
+I am not going to write the next sentence neatly. I am going to write it the way it arrives.
+
+I got her killed and I have been very busy ever since so that I would not have to be the man who did.
+
+**Five.** I am still doing it.
+
+The ledger of names. The Names, the ones I made up out of feeling rather than evidence, so that no district could tell me the number was small. I told the Office it was a record. It is a tally of what I owe and it has never once been balanced and I will not let it be balanced, because the day it balances there is nothing left to carry, and I have spent seventeen hundred years being sure that if I put it down I would be lighter and they would be nowhere.
+
+I do not know which of those two I am more afraid of. I have gone looking for the answer. That is the honest size of me: a man who went looking for the answer.
+
+**Six.** The circle.
+
+Every year I decide to change. Every year I find a reason the year cannot carry it. The field is not stable. The seal is not tested. Day 160 is close. The Council. The Council. The Council. And the year closes with the same number of names on the same ledger and me at the same window having made, I would estimate, four decisions, of which three were about staffing.
+
+I have watched other people go round this. I have written containment standards about it. There is a corridor in Floor 4 where a man walks a six-second loop because the geometry is wrong, and I signed a memo about that corridor, and I did not look up.
+
+I am the corridor.
+
+**Seven.**
+
+There is a thing I have never written down and I am going to write it down once, in a drawer, where it will be found by nobody, and then I am going to close the drawer.
+
+I am afraid that she did not know me.
+
+Not the researcher — she knew the researcher better than anyone living. I mean that in the last four seconds of her life she was holding a ring shut in a room that had stopped being a room, and the last face she had to look at was mine, and what she saw was a man who had spent the whole previous week in a meeting about seal schedules. Not a man who loved her. A man with a method.
+
+I will never know. There is no instrument for it. I have built instruments for everything else.
+
+I read her handwriting today and it was warm. She was not trying to be remembered. That is the whole of it — she was not trying to be remembered, and I have spent seventeen hundred years making her impossible to forget, and I did that for me, and I have been calling it her.
+
+If she were here she would look at this page and say something ordinary, and the ordinary thing would take the whole page apart, and I would say *noted*.
+
+I am not going to say noted.
+
+---
+
+*Two more lines at the bottom of the third page, in a hand that has changed.*
+
+*A man with a lighter does not get to describe the fire as an accident. He was there. He had the thing in his hand. Every year he has had it in his hand.*
+
+*I am not writing this so that anyone will understand me. I am writing it so that the next man who sits at this desk has it in a file, in my hand, before he decides he is the first person to feel this way.*
+
+---
+
+*Filed nowhere. Recovered from a drawer in the Director's office in Year 4,238, during the disclosure, by a clerk who was looking for a pen. It is not in the appendix. It is not in the eleven statements. The Office has it, and the Office has not asked him about it, and he has not asked whether the Office has it.*
+
+---
+
 #### Willingness
 
 > **STAMP — Year 4,238, the year the Hand of Change opened · 09:00 · the Director's office**
@@ -1941,9 +2019,10 @@ Then he let her go.
 | 24 | The Room — The Names | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Person | C/R | The Room, after Day 160 | The four hundred and six | A clerk reads names that are mostly wrong, and he lets her | Connective scene |
 | 25 | The Bench, Again | RE-EXPOSURE | FPV | Majin | — | BOTH | Object | C | Vault extract; dossier The Researcher | Yeon-seo | The same afternoon, re-heard | Connective scene |
 | 26 | Day 365 — The Ledger of Names | FLASHBACK | TPV, FPV | Majin | — | BOTH | Document | C/R | Absolvohan Part 9, Day 365 | Majin | Names instead of tonnage | Canon-anchored |
-| 27 | Willingness | FLASHBACK | TPV camera | The record (no named witness) | — | FULL STORY | Place | C | Observation of the office | Majin | The office is warm | Connective scene |
-| 28 | The Room — The Weight | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, Year 4,238, the tenth month | Majin | The one word of the account he refuses | Connective scene |
-| 29 | The Room — The Signature | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, eleventh month, eleventh day | Yeon-seo | The declaration signed after one reading, and the doorway left open | Connective scene |
+| 27 | What He Wrote Under the Bench | PRESENT | FPV | Majin | — | FULL STORY | Person | C | A ruled sheet kept in a drawer rather than a file; recovered during the Year 4,238 disclosure. The ledger scene is Year 4,238; this is its night. No in-world record holds it | Majin | The drawer, and the sentence he would not say aloud | Canon-anchored |
+| 28 | Willingness | FLASHBACK | TPV camera | The record (no named witness) | — | FULL STORY | Place | C | Observation of the office | Majin | The office is warm | Connective scene |
+| 29 | The Room — The Weight | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, Year 4,238, the tenth month | Majin | The one word of the account he refuses | Connective scene |
+| 30 | The Room — The Signature | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, eleventh month, eleventh day | Yeon-seo | The declaration signed after one reading, and the doorway left open | Connective scene |
 
 ---
 
@@ -1951,7 +2030,7 @@ Then he let her go.
 
 | Speaker | Kind | Labels used | Bounds |
 |---|---|---|---|
-| **Majin** | Canon; POV bearer in twenty-one of the twenty-nine scenes | `[Majin]` (192) | The whole file |
+| **Majin** | Canon; POV bearer in twenty-two of the thirty scenes | `[Majin]` (192) | The whole file. Speaks for himself once, in his own hand, in a scene no instrument recorded. |
 | **Seiyon** | Canon | `[Seiyon]` (84) | The station, from Year 4,226 onward. She appears where a log exists and is absent from the catwalk, because no channel there was recorded. |
 | **Dekan** | Canon | `[Dekan]` (25) | Day 1, Day 29, Day 53. Everything he says is a report, a question, or the wall he is being used as. |
 | **Yeon-seo** (연서) | Canon, named in `The_MEMORY_ARCHIVE.md` §3.2 | `[Yeon-seo]` (11) | Three scenes: the bench, the doorway, the seal. She is the author of the containment discipline the Directorate later inherits and never credits. |
