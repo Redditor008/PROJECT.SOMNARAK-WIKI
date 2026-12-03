@@ -2,6 +2,42 @@
 
 This file records notable changes to the public Somnarak Wiki.
 
+## Unreleased — the only voice from outside
+
+**Three of the nine leads had no lines. The one that mattered was the man outside the wall.**
+
+In seventeen hundred years Majin never leaves the building; every voice in his story was a voice from
+inside it. **Xyan is the only voice from outside** — and the only person in the archive who was *right*
+about what Majin spent his life concealing. The dossier gives him four messages and a smile. The file
+gave him nothing, and was a closed room pretending to be a world.
+
+Added **`Day 55 — The Only Voice From Outside`** (1,347 words) — the scene the dossier's own line
+implies: *"Xyan's second message arrives on Day 55. Majin does not answer it."*
+
+- **The bench on Floor 7:** Ishall stands at the frame because the field reaches her chassis four
+  seconds before the arrays, and those four seconds are why the room exists. She plays the message the
+  way it came, and a four-second run of signal loss that the Corps files as *attrition*.
+- **The argument:** Mellda, who felt the message as a pressure change on the east wall — *"It is in the
+  log three thousand times and it does not mean observation received. It means we heard him and we are
+  pretending that hearing is the same as answering."*
+- **The four words:** asked why he will not answer — *"Because he might be."* … *"Might be what,
+  Director?"* — *"Right."*
+- **The count:** Ishall asked the required question every iteration for seventeen hundred years and was
+  refused every time. *"May I ask the question I am required to ask." — "No." — "You did not let me ask
+  it." — "I don't need to."*
+
+**Nothing canonical moves.** The message is still unanswered; the gates still open only on Day 355. The
+scene makes a silence audible as a decision rather than an absence.
+
+**Appendix:** ledger 34 → 35 · cast gained **Ishall (18)** and **Mellda (4)**, both previously zero, and
+Majin's bound rose to 258 · dialogue 490 → 530 · stamps 70 → 73.
+
+**A gate caught a real defect I introduced:** my new scene used *"the Cycle"* earlier in the file than
+the sentence that coins it, which un-coins a name. Reworded — the coinage stays where it is.
+
+**Verified:** ten auditors PASS · links 0 broken · box symmetry PASSED · 21 speakers, 0 unlisted ·
+**36,409 words, 35 scenes** · gate PASS.
+
 ## Unreleased — the massive overhaul: the seventeen hundred years get a life
 
 **The file had a 1,778-year life and dramatised two years of it.**

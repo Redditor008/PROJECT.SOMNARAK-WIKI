@@ -1517,6 +1517,132 @@ He did not write a year number. He wrote the event, because the event was the on
 
 > **STAMP — Cycle 1,778, the fifth month · 08:00 · Floor 6 and the Director's office**
 
+### Day 55 — The Only Voice From Outside
+
+> **STAMP — Cycle 1,778, Day 55 · 09:20 · Floor 7, the Shadow Corps station**
+>
+> *The dossier states it in one line: Xyan's second message arrives on Day 55, and Majin does not answer it. This is the room the line is about, and the order he gave instead, which held for seventeen hundred years.*
+
+Floor 7 does not look like a listening post. It looks like a store room that has been argued with — cable run along the ceiling in bundles, a steel bench, and one woman standing at it with both hands on the frame, because the frame is where the signal comes up.
+
+**Ishall** is an android and she does not need to stand. She stands because the signal arrives in the ground before it arrives in the instruments, and a body that is not trying to feel it will miss it. That is not a metaphor and it is in her own file: her chassis is tuned to Grudge and Void, and the Desolate's field reaches her about four seconds before it reaches Floor 8's arrays.
+
+The four seconds are why this room exists.
+
+> **[Ishall]** "Director. Signal from the outer face. It is fragmented. Han-wave, wide, and it has been degrading for approximately eleven hours before it reached us at all."
+
+> **[Majin]** "Name it."
+
+> **[Ishall]** "It is the Exile. Same signature as the first one. Floor 8 has it at seventy-one percent and I am not going to pretend the missing twenty-nine percent is 'and so on.'"
+
+> **[Majin]** "Then give me the seventy-one."
+
+She put her hand flat on the bench and repeated it the way it came — not read out, because reading it out would tidy it:
+
+> **[Ishall]** *"The Vaults are leak—"* — *"the vaults — under the east — the water is not water —"* — and then a run of four seconds that Floor 8 has since catalogued as *attrition*, which is the word the Corps uses when the signal is losing the man rather than the message.
+
+> **[Majin]** "How long has he been standing at that gate."
+
+> **[Ishall]** "The record does not have a number. He has been standing at it since he crossed."
+
+> **[Majin]** "Then the record has no number and you have one. What is yours."
+
+> **[Ishall]** *"...Longer than me, Director. Longer than this chassis."*
+
+Nobody in the room said anything for a while. The bench hummed. The cable over the door moved an inch and settled.
+
+> **[Ishall]** "May I ask the question I am required to ask."
+
+> **[Majin]** "You are required to ask whether we should answer."
+
+> **[Ishall]** "Yes."
+
+> **[Majin]** "No."
+
+> **[Ishall]** "That is a refusal, Director, and it is the correct procedure. It is not an answer to whether we should."
+
+---
+
+#### The Argument in Floor 7
+
+> **STAMP — Cycle 1,778, Day 55, later · 10:40 · Floor 7, the Shadow Corps station**
+
+He stayed for the argument. That is the part Ishall's own file records and this one has never carried: he did not refuse the request and leave the room. He refused it and then stood in the room for eighty minutes while two of his Echo-Cores told him what the refusal was.
+
+**Mellda** came up from the border at 10:20. She is the Border Lead and the border is a wall she is on the wrong side of by profession, and she had heard the signal from the far end of her own patrol, which means it had reached the perimeter as a pressure change and not as a message.
+
+> **[Mellda]** "Something said words out there this morning and the whole east wall felt it. That is not a leak. That is a man asking to come in."
+
+> **[Majin]** "It is a man reporting."
+
+> **[Mellda]** "He is not reporting. Nobody stands in the Desolate for the length of a career to file a report. He is *asking* — and we have known that since the first one, and you have been treating it as weather."
+
+> **[Ishall]** "Mellda."
+
+> **[Mellda]** "No. He put it in the register as *observation received.* I have read the phrase. It is in the log three thousand times and it does not mean observation received. It means *we heard him and we are pretending that hearing is the same as answering.*"
+
+Majin did not raise his voice. That is the whole of the next part, and it is why the argument ended the way it did.
+
+> **[Majin]** "If I answer him, I have to answer for him."
+
+> **[Mellda]** "Yes."
+
+> **[Majin]** "If I answer him, then the Council has to be told that there is a living man outside the Gate who is not a rumour, and a source upstream of us that is not a myth, and a Furnace that is burning and has been burning since before I was born. I would be handing the Eight nothing that can be filed and the city a fact it cannot survive."
+
+> **[Ishall]** "Director. With respect. That is a statement about what the city can survive. It is not a statement about what he can."
+
+He looked at the bench, and then at the wall behind it, which is the direction of the Gate and not the direction of the man.
+
+> **[Majin]** *"No answer. Standing order. The message is logged as received and unacknowledged, and this conversation does not go into the register."*
+
+> **[Ishall]** "It will be in my log."
+
+> **[Majin]** "I know."
+
+> **[Ishall]** "I am telling you, Director, that I am going to keep asking."
+
+> **[Majin]** "I know that too."
+
+---
+
+#### Day 97, and the Count After It
+
+> **STAMP — Cycle 1,778, Day 97 · 09:40 · Floor 7, the Shadow Corps station**
+
+> **[Ishall]** "Third message. *The Silence is breaking.* Decoded at ninety-four. He is stronger or the field is thinner, and I cannot tell you which, and I am not going to file a guess as a finding."
+
+> **[Majin]** "And the standing order stands."
+
+> **[Ishall]** "It stands. Director — may I ask the question I am required to ask."
+
+> **[Majin]** "No."
+
+> **[Ishall]** "You did not let me ask it."
+
+> **[Majin]** *"I don't need to."*
+
+She asked it anyway, every iteration, for seventeen hundred years, at the terminal on a steel bench with both hands on the frame.
+
+**Seventeen hundred years of a wall watching a man watch a wall.** The messages changed four times across the whole count — the Vaults, the Silence, a healing Hand, a Hand that will open — and he never once acknowledged one of them, and Floor 8 never once stopped decoding them, and Ishall never once stopped asking.
+
+And on Day 55 of the last iteration of that count, when the third was still eight hundred years away and the fourth had not been sent, the Director stood in Floor 7 and gave the only reason he ever gave for any of it, and it took four words, and it is the shortest thing he says in this entire file:
+
+> **[Majin]** *"Because he might be."*
+
+> **[Ishall]** "Might be what, Director?"
+
+> **[Majin]** "Right."
+
+> **[Ishall]** "Then answer him."
+
+> **[Majin]** "If he is right, then everything I built is a wall around a house with something in it. I have run that finding forward for four hundred years and it does not stop being true at the end of the run. So I keep him outside, and I keep the wall, and I call it stability, and I know what it is."
+
+He left. Ishall's log for that day carries one line, added after the door closed, and it is the only place in the archive where seventeen hundred years are written down in ten words:
+
+> **[Ishall]** *"He did not sound like a man who was wrong. He sounded like a man who had decided."*
+
+---
+
 ### Day 108 — Nine Metres
 
 > **STAMP — Cycle 1,778, Day 108 · 16:05 · the north stair, the evacuation route**
@@ -2410,21 +2536,22 @@ Then he let her go.
 | 17 | Day 1 — The Word in the Wall | FLASHBACK | TPV | Majin | — | BOTH | Transmission | C | Absolvohan Part 2, Day 1 | Majin | Files the address event, not the syllables | Canon-anchored |
 | 18 | Day 29 — The Catwalk | FLASHBACK | TPV | Majin | Dekan | DIALOGUE | Person | C | Debrief evidence; Absolvohan Part 3, Day 29 | Majin | He speaks the wound obliquely | Connective scene |
 | 19 | Day 53 — The Annex | FLASHBACK | TPV | Majin | — | BOTH | Cycle event | C/R | Absolvohan Part 4, Day 53; Dossier The Secret | The two Fractured | "I want the names" | Canon-anchored |
-| 20 | The Room — The Date | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Person | C/R | The Room, Year 4,238, the second month | Yeon-seo | He writes the first date himself, in her hand | Connective scene |
-| 21 | Day 145 — The Hidden Entry | FLASHBACK | TPV | Majin | — | DIALOGUE | Document | C/R | Absolvohan Part 7, Day 145 | Majin | The reading breaks | Canon-anchored |
-| 22 | The Room — The Word | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, after Day 145 | The Founder | He chooses the page over the record he signed | Connective scene |
-| 23 | Day 108 — Nine Metres | PAST | TPV | Majin | — | BOTH | Institutional event | C/R | The north stair and the evacuation route; Yeo Su-jin, who was on it; Seiyon's four unedited entries | Yeo Su-jin | Nine metres of floor, and a trolley that did not come back | Canon-anchored |
-| 24 | Day 149 — The Cannon and the Fountain | FLASHBACK | TPV | Majin | — | DIALOGUE | Institutional event | R | Absolvohan Part 8, Day 149 | Majin | The barrel is cut apart | Canon-anchored |
-| 25 | The Break | FLASHBACK | FPV | Majin | — | FULL STORY | Document | C | the Day 121 visible entry, the Day 145 hidden one; after Day 149 | Majin | "Shared is not something you send" | Connective scene |
-| 26 | Day 160 — The Fountain | FLASHBACK | TPV | Majin | — | BOTH | Institutional event | R | Absolvohan Part 8, Day 160; dossier Phase IV | The district | "Nobody is running." | Canon-anchored |
-| 27 | The Room — The Names | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Person | C/R | The Room, after Day 160 | The four hundred and six | A clerk reads names that are mostly wrong, and he lets her | Connective scene |
-| 28 | The Arrow | PAST | TPV | Majin | — | FULL STORY | Person | C | Dossier Abilities, Ω-Grade Fusion and Limitations; the three hooked scars darkening | Reaper Hungered | The gouge in the desk, four centimetres deep | Canon-anchored |
-| 29 | The Bench, Again | RE-EXPOSURE | FPV | Majin | — | BOTH | Object | C | Vault extract; dossier The Researcher | Yeon-seo | The same afternoon, re-heard | Connective scene |
-| 30 | Day 365 — The Ledger of Names | FLASHBACK | TPV, FPV | Majin | — | BOTH | Document | C/R | Absolvohan Part 9, Day 365 | Majin | Names instead of tonnage | Canon-anchored |
-| 31 | What He Wrote Under the Bench | PRESENT | FPV | Majin | — | FULL STORY | Person | C | A ruled sheet kept in a drawer rather than a file; recovered during the Year 4,238 disclosure. The ledger scene is Year 4,238; this is its night. No in-world record holds it | Majin | The drawer, and the sentence he would not say aloud | Canon-anchored |
-| 32 | Willingness | FLASHBACK | TPV camera | The record (no named witness) | — | FULL STORY | Place | C | Observation of the office | Majin | The office is warm | Connective scene |
-| 33 | The Room — The Weight | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, Year 4,238, the tenth month | Majin | The one word of the account he refuses | Connective scene |
-| 34 | The Room — The Signature | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, eleventh month, eleventh day | Yeon-seo | The declaration signed after one reading, and the doorway left open | Connective scene |
+| 20 | Day 55 — The Only Voice From Outside | PAST | TPV | Majin | — | BOTH | Person | C/R | `THE_EXILE.md` The Four Messages and § Xyan; `THE_OUTSIDER.md` for the receiver and her four-second edge; `THE_BORDER_LEAD.md` for Mellda at the east wall | Xyan | The bench with both hands on the frame, and a message logged as received and unacknowledged | Canon-anchored |
+| 21 | The Room — The Date | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Person | C/R | The Room, Year 4,238, the second month | Yeon-seo | He writes the first date himself, in her hand | Connective scene |
+| 22 | Day 145 — The Hidden Entry | FLASHBACK | TPV | Majin | — | DIALOGUE | Document | C/R | Absolvohan Part 7, Day 145 | Majin | The reading breaks | Canon-anchored |
+| 23 | The Room — The Word | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, after Day 145 | The Founder | He chooses the page over the record he signed | Connective scene |
+| 24 | Day 108 — Nine Metres | PAST | TPV | Majin | — | BOTH | Institutional event | C/R | The north stair and the evacuation route; Yeo Su-jin, who was on it; Seiyon's four unedited entries | Yeo Su-jin | Nine metres of floor, and a trolley that did not come back | Canon-anchored |
+| 25 | Day 149 — The Cannon and the Fountain | FLASHBACK | TPV | Majin | — | DIALOGUE | Institutional event | R | Absolvohan Part 8, Day 149 | Majin | The barrel is cut apart | Canon-anchored |
+| 26 | The Break | FLASHBACK | FPV | Majin | — | FULL STORY | Document | C | the Day 121 visible entry, the Day 145 hidden one; after Day 149 | Majin | "Shared is not something you send" | Connective scene |
+| 27 | Day 160 — The Fountain | FLASHBACK | TPV | Majin | — | BOTH | Institutional event | R | Absolvohan Part 8, Day 160; dossier Phase IV | The district | "Nobody is running." | Canon-anchored |
+| 28 | The Room — The Names | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Person | C/R | The Room, after Day 160 | The four hundred and six | A clerk reads names that are mostly wrong, and he lets her | Connective scene |
+| 29 | The Arrow | PAST | TPV | Majin | — | FULL STORY | Person | C | Dossier Abilities, Ω-Grade Fusion and Limitations; the three hooked scars darkening | Reaper Hungered | The gouge in the desk, four centimetres deep | Canon-anchored |
+| 30 | The Bench, Again | RE-EXPOSURE | FPV | Majin | — | BOTH | Object | C | Vault extract; dossier The Researcher | Yeon-seo | The same afternoon, re-heard | Connective scene |
+| 31 | Day 365 — The Ledger of Names | FLASHBACK | TPV, FPV | Majin | — | BOTH | Document | C/R | Absolvohan Part 9, Day 365 | Majin | Names instead of tonnage | Canon-anchored |
+| 32 | What He Wrote Under the Bench | PRESENT | FPV | Majin | — | FULL STORY | Person | C | A ruled sheet kept in a drawer rather than a file; recovered during the Year 4,238 disclosure. The ledger scene is Year 4,238; this is its night. No in-world record holds it | Majin | The drawer, and the sentence he would not say aloud | Canon-anchored |
+| 33 | Willingness | FLASHBACK | TPV camera | The record (no named witness) | — | FULL STORY | Place | C | Observation of the office | Majin | The office is warm | Connective scene |
+| 34 | The Room — The Weight | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, Year 4,238, the tenth month | Majin | The one word of the account he refuses | Connective scene |
+| 35 | The Room — The Signature | PRESENT | TPV camera | The clerk of the Public Record Office | Majin | DIALOGUE | Document | C/R | The Room, eleventh month, eleventh day | Yeon-seo | The declaration signed after one reading, and the doorway left open | Connective scene |
 
 ---
 
@@ -2432,7 +2559,7 @@ Then he let her go.
 
 | Speaker | Kind | Labels used | Bounds |
 |---|---|---|---|
-| **Majin** | Canon; POV bearer in twenty-six of the thirty-four scenes | `[Majin]` (240) | The whole file. Speaks for himself once, in his own hand, in a scene no instrument recorded. |
+| **Majin** | Canon; POV bearer in twenty-seven of the thirty-five scenes | `[Majin]` (258) | The whole file. Speaks for himself once, in his own hand, in a scene no instrument recorded. |
 | **Seiyon** | Canon | `[Seiyon]` (110) | The station, from Year 4,226 onward. She appears where a log exists and is absent from the catwalk, because no channel there was recorded. |
 | **Dekan** | Canon | `[Dekan]` (25) | Day 1, Day 29, Day 53. Everything he says is a report, a question, or the wall he is being used as. |
 | **Yeon-seo** (연서) | Canon, named in `The_MEMORY_ARCHIVE.md` §3.2 | `[Yeon-seo]` (11) | Three scenes: the bench, the doorway, the seal. She is the author of the containment discipline the Directorate later inherits and never credits. |
@@ -2445,6 +2572,8 @@ Then he let her go.
 | The field engineer | Backstory-only, unnamed | `[engineer]` (5) | The Field and The Directive. Every line is a limit: what it holds, what it does not distinguish, and that there is no other setting. |
 | The Council envoy | Backstory-only, unnamed | `[envoy]` (7) | The Answer, The Instrument and The Eight. Delivers the Tree's indication and the office, and declines to call either a compliment. |
 | The duty medic, the fusion room | Backstory-only, unnamed | `[medic]` (4) | The Single Grade. Reads the kill warning aloud and puts the thing in his arm anyway, because he has ordered it. |
+| **Ishall** | Canon | `[Ishall]` (18) | Day 55 and Day 97 of the final Cycle, and the seventeen hundred years between them. Android, Floor 7, four seconds ahead of the arrays. She asks the question he is required to be asked, every iteration, and he refuses it every iteration. |
+| **Mellda** | Canon | `[Mellda]` (4) | Day 55, the argument in Floor 7. She crossed sixteen floors to say that a pressure change on the east wall is a man asking to come in, and she did not lower her voice. |
 | **Ayshuk** | Canon | `[Ayshuk]` (12) | The Fifth Return, Cycle 5 and Cycle 101, and Day 155. He writes findings beside his models and he is the only person in the file who asks, in writing, on the day, whether a withheld mercy was granted late. |
 | **Deputy Command**, north stair | Backstory-only, unnamed | `[Deputy Command]` (4) | Day 108. Thirty-one years old, six hours on the floor, and he did nothing wrong. He opens a seal on a request and the record remembers the request, not him. |
 | **Yeo Su-jin**, supply clerk | Backstory-only, named here for the first time | `[none]` — she does not speak | The north stair, Day 108. Eleven years in the facility, a trolley of respirator cartridges, and the cause of death he would not file as a corridor. |
@@ -2490,6 +2619,7 @@ Then he let her go.
 | Day 1 | The Word in the Wall | The Maw speaks six syllables the array files as his name, and none of his own names fit them. |
 | Day 29 | The Forgiveness; The Catwalk | The Mother forgives him. He goes down to Floor 2 and says the wound to a subordinate as though it were a question about filing. |
 | Day 53 | What the Wall Remembers; The Annex | The Maw asks whether the thousand are remembered, and he answers with the rite. He asks for names instead of a summary, and files nothing. |
+| **Day 55** | Day 55 — The Only Voice From Outside | Xyan's second message reaches Floor 7. Ishall asks the required question; Mellda argues; the standing order is given and holds for seventeen hundred years. |
 | Day 145 | The Hidden Entry; Floor 6, After | The Founder's page says *shared*, and the word the record has been built on — *ended* — stops working. |
 | Day 149–150 | The Cannon and the Fountain; The Manifold Room; The Break | He orders the barrel cut and watches it. Alone at 04:00 the next morning, the word *shared* arrives. |
 | Day 160 | The Fountain | The wheel turns at midday, the gauge falls to zero, and fifteen percent transforms while eighty-five persists. |
@@ -2703,7 +2833,7 @@ The four-hundred-and-six figure appears only as the east quarter's population du
 - No Act, Chapter, or Part labels; the five section headings — one prologue record and four parts — are thematic, not structural.
 - Canonical dossier unchanged.
 - Lettering (§XII.1d) applied where the scene earns it, not evenly across the file: caps, uneven set, shaky, broken, asymmetric paragraphing. Caps appear only inside a bold line and only where the room is louder than the speaker; uneven set and broken are confined to narration, documents and transcription, and touch no line the Part files word for word; and no three consecutive paragraphs in this file fall within fifteen percent of each other in length.
-- Typographic register (§XII.1c) applied by hand, not by template, in the order the file is read: 490 dialogue lines, of which 28 are at dropped volume (italic) and 4 at raised volume (bold); no two consecutive lines share a weight; every narrative scene carries at least one physical beat; every line that once read `"..."` is now a physical beat; and a mechanical re-read confirms that splitting a quoted line for a beat left its words unchanged.
+- Typographic register (§XII.1c) applied by hand, not by template, in the order the file is read: 530 dialogue lines, of which 34 are at dropped volume (italic) and 4 at raised volume (bold); no two consecutive lines share a weight; every narrative scene carries at least one physical beat; every line that once read `"..."` is now a physical beat; and a mechanical re-read confirms that splitting a quoted line for a beat left its words unchanged.
 
 ---
 
@@ -2736,6 +2866,8 @@ The dossier is the shorter record and this file is its expanded account, so the 
 | The full edition of So-jin and the nine metres — twelve citizens, three families, two children, cable, the recitation at 15:50 | Day 108 — Nine Metres | **Extended, not altered.** The dossier carries the order and the crossing; the file now carries the nine metres the order was given in, and the supply clerk who died in them, and the cause of death he would not file as a corridor. |
 | "1,778 iterations" as a count, with no scene set inside the middle of them | The Thousandth Return — A Day Nobody Made; The Fifth Return — The Kind Healer; **The Arrow** | **Was missing; now restored.** The Cycle had a mechanism and no life. Three scenes now sit inside it: a day on which nothing happens, a mercy refused for two hundred and thirteen years, and the weapon awake at 02:40. |
 | Reaper Hungered as an equipment entry, Ω-grade and singular | The Arrow | **Was missing; now restored.** The file had described what the M.A.W. did to him and never once let it *do* anything. It now wakes, chooses, puts four centimetres of itself into a desk, and is answered. |
+| Xyan's second message, Day 55 — *"The Vaults are leaking"* — and "Majin does not answer it" | Day 55 — The Only Voice From Outside | **Kept, and given the room.** The dossier has the message and the silence. The file now has the bench it came through, the four seconds Ishall has on the arrays, the argument Mellda crossed sixteen floors to lose, and the standing order that held for seventeen hundred years. |
+| Ishall "carries Xyan's warnings to Majin and repeatedly asks whether they should answer"; Mellda at the border | Day 55 — The Only Voice From Outside | **Was missing; now restored.** Ishall had **no lines at all** in 34,000 words; Mellda had none. Both now speak, and the question Ishall asks is the one the whole Cycle is about. |
 | The office is always cold | Willingness | **Kept**, and then deliberately broken on the twelfth day |
 | The Maw surfaces the Door's fragment 오누스도, and he is never told | Day 1 — The Word in the Wall; Day 53 | **Was wrong; now corrected.** The file had called the whisper a name he carried before the Directorate. It is not his and nobody explains it to him. |
 | The Maw asks whether the thousand are remembered | Day 53 — What the Wall Remembers | **Was missing; now restored.** The file had the whisper and not the question. |

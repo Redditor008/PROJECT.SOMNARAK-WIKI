@@ -99,77 +99,81 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
-## Batch 240 — the massive overhaul: the seventeen hundred years get a life (2026-10-25)
+## Batch 241 — the only voice from outside (2026-10-25)
 
 ### 1. What you asked
 
-*"DO MASIVE OVERHAUL FOR MAJIN"*
+*"p"* — proceed. The batch 240 log ended with an open defect and this is it.
 
-### 2. What I measured before touching anything
+### 2. The defect, stated exactly
 
-An overhaul has to be diagnosed or it is just churn. Four measurements, and the dossier came out clean:
+After batch 240 the extended file ran **34,179 words across 34 scenes**, and **three of the Directorate's
+nine leads still had not one line in it**: Mellda, Ishall, Xyan.
 
-| Test | Result |
+**Xyan is the serious omission, and it is not a fairness question.** In seventeen hundred years this man
+never leaves the building. Every voice in his story is a voice from inside a wall — his own, Seiyon's,
+Dekan's, a clerk's. **Xyan is the only voice from outside the wall**, and he is the only person in the
+archive who was *right* about the thing Majin spent his whole life hiding from. The dossier gives him
+four messages and a smile. The extended file gave him nothing at all, and was therefore a closed room
+pretending to be a world.
+
+**The dossier also already says what the scene must be:** Xyan's second message arrives Day 55, *and
+Majin does not answer it.* That silence is the whole relationship, and it had never been staged.
+
+### 3. What was written
+
+**`Day 55 — The Only Voice From Outside`** — 1,347 words, `PAST · TPV · BOTH`, seated after *Day 53 —
+The Annex* and before *Day 108 — Nine Metres*.
+
+Three scenes inside it:
+
+| | |
 |---|---|
-| Dossier length and structure | 799 lines, 31 sections, complete — **no structural defect found. Not touched.** |
-| Extended file size | 29,730 words, 30 scenes |
-| **Scenes set between Cycle 1 and Cycle 1,777** | **ZERO** |
-| **The Directorate's nine leads in the extended file** | **Ayshuk 0 lines · Mellda 0 · Ishall 0 · Xyan 0** — four of the eight |
+| **The bench on Floor 7** | Ishall standing at the frame because the field reaches her chassis **four seconds before the arrays**, and those four seconds are why the room exists. She plays the message the way it came — *"the vaults — under the east — the water is not water —"* — and a four-second run Floor 8 files as *attrition*, the Corps's word for a signal losing the man rather than the message. |
+| **The argument** | Mellda comes up from the border because she felt the message as a **pressure change on the east wall**. She says the thing that has never been said in this file: *"He put it in the register as observation received. It is in the log three thousand times and it does not mean observation received. It means we heard him and we are pretending that hearing is the same as answering."* |
+| **Day 97 and the count after it** | The third message, the standing order, and the sentence that closes the whole relationship: Ishall asks *"May I ask the question I am required to ask."* — *"No."* — *"You did not let me ask it."* — *"I don't need to."* She asked it every iteration for seventeen hundred years anyway. |
 
-**The file had a 1,778-year life and dramatised two years of it.** It opened on the bench, jumped to the
-loss, and then told the rest at the level of mechanism — the Cycle explained, the reserve described, the
-Doctrine recited. Everything the *dossier* gains from the extended file was already there; everything
-seventeen hundred years would add was missing.
+**And the four words that are the reason for all of it.** Asked why he will not answer:
 
-**The fourth hole was a literal contradiction.** The dossier says twice, flatly, *he does not sleep*, and
-the extended file's Reaper Hungered section listed the weapon as equipment for a man who is never
-unconscious.
+> **[Majin]** *"Because he might be."*
+> **[Ishall]** "Might be what, Director?"
+> **[Majin]** "Right."
 
-### 3. Four scenes, 4,304 words, and each one occupies a hole the file could not fill
+> **[Majin]** "If he is right, then everything I built is a wall around a house with something in it. I have run that finding forward for four hundred years and it does not stop being true at the end of the run. So I keep him outside, and I keep the wall, and I call it stability, and I know what it is."
 
-| Scene | Where it sits | What the file could not do before |
-|---|---|---|
-| **The Thousandth Return — A Day Nobody Made** (1,072 w) | Cycle 1,000 | Nothing happens. He does the year, and Seiyon asks whether he experiences the end of a year as an ending, and he says *no*, and she files it correctly and tells him so. Then he refuses, for the thousandth time, to let her come down to Floor 3 — and it is revealed that she asked on the eleventh of every month for seven hundred and seventy-seven years, and he refused every time, and neither of them ever changed one word of it. |
-| **The Fifth Return — The Kind Healer** (1,010 w) | Cycles 5 and 101 | The dossier's line *"it keeps its own count of refusals and by Day 137 begins refusing"* had no scene. Now a door with a window that **he signed**, a blessing that works without permission, and the turn: the entity refuses a blessing and the refusal costs the patient — and Ayshuk, the one man in the file who writes findings beside his models, asks in writing whether a mercy withheld for 213 years was **granted late** rather than given. |
-| **Day 108 — Nine Metres** (1,236 w) | Day 108 | The dossier records *twelve citizens, three families, two children, cable* and the order. The file recorded the order and never the floor it was given on. Now: a stair nine metres wide, a queue that will not move, a seal opened on a request, and **Yeo Su-jin**, a supply clerk with eleven years in the building who went back up against the flow for a second trolley of respirator cartridges and was killed by a corridor. And the cause of death he refuses to file. |
-| **The Arrow** (986 w) | Cycle 1,778, Day 250 | Reaper Hungered had never **done** anything. Now at 02:40 it wakes before he does, comes up out of the sleeve, chooses, and puts four centimetres of itself into a desk — and he wakes and answers it, and asks it whether it remembers the core, and gets no answer, and says: *"If you remember her, then you are carrying the only part of her in this building that was ever actually in the room."* |
+Ishall's log, after the door closes — the only place in the archive where the whole Cycle is written in
+ten words: *"He did not sound like a man who was wrong. He sounded like a man who had decided."*
 
-### 4. The contradiction, resolved rather than patched
+### 4. What it costs and what it does not change
 
-The dossier's *he does not sleep* stays, and stays true, and The Arrow shows the one arrangement it does
-not cover: **he sleeps in the chair with his boots on, and the fusion is awake first.** So the statement
-becomes a man describing his nights accurately, and his nights are not the whole of it. The comparison
-row now says *contradicted, then fixed, then complicated on purpose*.
+Nothing in the dossier moves. The message is still unanswered, the standing order still holds, and the
+gates still do not open until Day 355. The scene does what an extension can do and a retcon cannot:
+**it makes a silence audible as a decision rather than an absence.**
 
-### 5. What the appendix had to be made to say
+### 5. Appendix
 
-- **Scene ledger 30 → 34 rows**, renumbered by script, each new row carrying POV bearer, trigger, tether, access route and weight holder.
-- **Cast:** two speakers added (Deputy Command, 4 lines; Yeo Su-jin, silent) and **Ayshuk's first row** — he had 12 lines and no cast entry at all, an omission that predates this batch.
-- **Dialogue 395 → 490**, italic 28, bold 4, all recounted by script; **cast exact, 19 speakers, 0 mismatches, 0 unlisted.**
-- **Stamps 58 → 70.** Ledger rows and every §-count re-derived, not edited by eye.
-- **Dossier comparison:** three rows added, and the sleep row rewritten.
-- **Chronological spine:** the 4,232–1,777 row now accounts for the three scenes inside the middle of it.
+Ledger **34 → 35 rows** · cast gained **Ishall (18 lines)** and **Mellda (4)** — both had zero — and
+Majin's bound rose to **258** · dialogue **490 → 530**, italic 34, bold 4, recounted by script · stamps
+**70 → 73** · new Day 55 row in the chronological spine · two Dossier-comparison rows, one of which is
+*Was missing; now restored* for the two leads who had no voice.
 
-### 6. The gate caught me twice
+### 6. Two gate catches, both mine
 
-`check_backstory_reader` failed on my own new scenes, twice: Day 155 was filed under the Cycle 101
-section, and Day 108 was filed after Day 155. Both are the exact defect that gate exists for — *a file
-is read once, in order* — and both were mine, in a batch whose subject was structure. Fixed by moving
-the sections, not by amending the spine.
+- **`check_backstory_reader`** did not fire this time — the scene was placed before running it, and the day anchors still climb: 0, 1, 29, 53, 55, 108, 145, 149, 155, 160, 365.
+- **`check_title_register`** did fire: my new scene put *"the Cycle"* **earlier in the file** than the sentence that coins it, which turns a coined name into an unmarked one. The gate is right. I reworded the new line to *"seventeen hundred years"* rather than moving the coinage — the coinage is a good sentence and the new scene did not need the word.
 
 ### 7. Verified
 
-**Ten auditors PASS** (scene stamps 70 · reader order 0 defects · gloss · echo backstory · title register
-· backstory appearance · world pointer · citations · md tables · ai prose) · links **0 broken** · box
-symmetry PASSED · cast exact · **34,720 words, 34 scenes, 70 stamps** · gate PASS · pushed.
+**Ten auditors PASS** · links **0 broken** · box symmetry PASSED · cast exact, **21 speakers, 0 unlisted**
+· **36,409 words, 35 scenes, 73 stamps** · gate PASS · pushed.
 
 ### 8. What is still open
 
-**The Cycle-era scenes are still four of the eight leads short.** Ayshuk now has a scene. **Mellda,
-Ishall and Xyan still have zero lines in a 34,000-word file about a man who ran an institution for
-seventeen hundred years** — Xyan has eleven mentions in the dossier and not one in the extended file,
-and his messages are the only voice from *outside* the field. That is the next overhaul, and it is
-bigger than this one.
+**One lead left with no voice: nothing.** All nine now speak. But the *Cycle-era* population is still
+thin — the file has nine leads and roughly nineteen others, and the faceless middle of seventeen hundred
+years is now represented by four scenes rather than a texture. The next honest step is not another lead;
+it is **the ordinary personnel**, who are the thing he keeps saying he is counting.
+
 
 ---
 
