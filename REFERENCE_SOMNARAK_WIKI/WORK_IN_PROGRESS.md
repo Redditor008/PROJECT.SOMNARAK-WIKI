@@ -99,6 +99,64 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 250 — expansion of both documents (2026-10-25)
+
+### 1. What you said
+
+*"YOU CAN EXPAND MORE ON BOTH AND EVEN ADD NEW THING AND IF YOU CONFUSE ASK IN DETAIL WHAT YOU NEED ME
+TO BASICALLY WRITTEN FOR YOU TO HAVE MORE KNOWLEDGE THAT IS A SPECIFIC KNOWLEDGE OR EVEN BROADER
+KNOWLEDGE"*
+
+### 2. Schema — three new sections, two new worked examples
+
+**§8 The five statuses — and the empty one.** `Active · Settled · Contained · Unverified · Missing ·
+—`. They had been listed in Part I and **never defined**. Now each carries *means / who may write it /
+what it forbids*: `Settled` may not be reopened as Active without an annex; `Contained` may not say
+how; **`Missing` is never closed**; `—` means nobody has looked, which is not the same as `Unverified`.
+And status is not a warning: a settled Risen has not become harmless — it has become **unbelieved**.
+
+**§9 How the record is written — nine rules**, each with *not this / this*: past and present tense only
+(never *will*) · no number the district did not count · the tell is one visible sentence · never
+explain the face · the break is one sentence · quote the district and do not tidy it · **no word for
+another world** (*haunted*, *abnormality*, *entity*) · a record never argues with itself in the same
+part · if it is not known, say so.
+
+**Two more worked examples**, because the schema had only ever shown `NS`:
+- **`RA-MY-07` The Debtor's Nail** — a `MY` record carrying its **use mode** (Discharged; *the nail, and
+  the doorframe, and the room behind it*).
+- **`EM-AB-03` The Room That Counts** — an `AB` record carrying **where it is** and **why the pointing
+  fails** (*there is no object to point at; the thing that is wrong is the length*).
+- Added the missing Part II field **Why the pointing fails** (`AB only`) — the example was using a
+  field name the table had never listed.
+
+### 3. Foundation — the ground (§5A)
+
+**Districts**: a district is *a place that keeps its own ledger* — two districts differ because they
+count differently, and the counting is the politics. **The ward** is the unit inside a district; the
+schema's Ward Nine / Two / Four are the *shape* of a ward name, not a list.
+
+**Clerks**: attend, file, count, **do not decide**. A filed record is not theirs to change. **There is
+no academy of clerks** — each district trains its own, badly, which is why the ledgers disagree.
+
+**Four practices, none a cure**: *saying nothing* (the rumour grows in the silence) · *marking* (a
+chalk mark at a reach's edge — believed protective, and is not) · *settling* (wait a season; can fail) ·
+*giving back* (carry the Borne's object back where it broke — it is warm).
+
+**And the prohibition**: a district may not make a known Aberrant part of its account of itself —
+advertising a Borne is not containing it, **it is telling it**.
+
+### 4. Repairs made along the way
+
+Three doubled `---` seams from wholesale inserts (now checked mechanically each time) · a "six
+statuses" heading over a five-row table · two stale `§` cross-references · the missing AB field.
+
+### 5. Verified
+
+`check_md_tables` PASS · box double-checker **PASSED** · symmetry **PASSED** · schema 424 → 526 lines,
+12 sections · foundation 164 → 217 lines · gate PASS · pushed.
+
+---
+
 ## Batch 249 — the letters identify the Aberrant (learned from L Corp) (2026-10-25)
 
 ### 1. What you said

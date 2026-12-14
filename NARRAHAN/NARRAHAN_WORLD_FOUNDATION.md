@@ -135,6 +135,59 @@ sits there and does nothing, and the city is embarrassed about it, and it is sti
 
 ---
 
+## 5A. The ground — districts, clerks, and what people do about it
+
+The four faces and the seven shapes are the world's physics. This is its **furniture** — the things a
+record has to be written inside.
+
+### Districts
+
+**A district is a place that keeps its own ledger.** It is not a ward on a map and not a name on a
+gate; it is the smallest unit that writes down its own dead. Two districts are different because they
+count differently, and the counting is the politics: a district that counts its broken as *settled*
+does not have to answer for them.
+
+**The ward is the unit inside a district** — a stair, a market, a street that ends. A record is filed
+against a ward. The examples in the schema use **Ward Nine** (the low market) and **Ward Two** (the
+counting house) and **Ward Four** (the north stair): those are the shape of a ward name, not a list of
+the world's wards.
+
+**Districts are not yet named, and are not numbered here.** What a district pair would be, and how
+many of them there are, is the largest piece of the world that is still the owner's to give.
+
+### Clerks
+
+**A clerk is the person who writes the record, and the record is the only thing a clerk owns.**
+A clerk is not an investigator, not a soldier, not a scholar of the faces. A clerk:
+
+- **attends**, and writes what a person who was there would have written;
+- **files**, and a filed record is not theirs to change — corrections go in an annex (§6 of the schema);
+- **counts**, and a count is only ever the count the district gave;
+- **does not decide.** Whether a thing is *Settled* is the district's word, not the clerk's.
+
+**There is no academy of clerks.** A district trains its own, badly, briefly, and in its own habits —
+which is why the ledgers disagree.
+
+### What people do about it — four practices, none of them a cure
+
+| Practice | What it is | What it costs |
+|---|---|---|
+| **Saying nothing** | the district does not name the thing that carries the rumour. Sometimes it works. | the rumour grows in the silence |
+| **Marking** | a chalk mark at the edge of a reach — *a thing is here*. Not a seal: a warning, and a whole vocabulary of marks | the mark is believed to be protective and is not |
+| **Settling** | the district waits, keeps away, and waits long enough for the thing to come to rest | the season it takes, and it can fail |
+| **Giving back** | when the Aberrant is a Borne, its object is carried back to where it broke and left there | it usually cannot be carried back, and it is warm |
+
+**None of the four is a procedure and none is written down in one place.** What a district does is what
+its clerks were taught, and that is the reason districts disagree.
+
+### What a person is forbidden to do
+
+**A district may not make a known Aberrant part of its account of itself.** A ward that advertises its
+Borne — *come and see the kettle* — is not containing it. It is **telling** it, and the telling is what
+an Aberrant grows on. A record may say this happened. A record may not advise it.
+
+---
+
 ## 6. The three open questions of the reboot
 
 These are the holes the old edition never closed. They are written down here, unanswered, on

@@ -50,7 +50,7 @@ records.
 | **Shape** | 1–7, by the shape's name (Broken, Overflow, Borne, Risen, Whispered, Hollowed, Kept) |
 | **District** | where it is filed and where it is dangerous |
 | **First record** | date + the document that first names it |
-| **Status** | Active · Settled · Contained · Unverified · Missing |
+| **Status** | Active · Settled · Contained · Unverified · Missing · `—` (see §8) |
 
 **May never hold:** how it behaves, what it looks like, who it was, what the district believes.
 Those belong in II, III and IV.
@@ -72,6 +72,7 @@ observable.*
 | **Ceiling** | the most it has ever been recorded doing |
 | **Idle state** | *NS only* — what it looks like when nothing is happening |
 | **Where it is** | *AB only* — the place, wording or span it occupies |
+| **Why the pointing fails** | *AB only* — one sentence: why neither the first nor the second test passes |
 | **Use mode** | *MY only* — Worn, Held or Discharged, and what it costs |
 
 **May never hold:** the face's name restated in a sentence (*"it is sad because…"* — the face is
@@ -160,7 +161,7 @@ that are legal:
 | `MY` | Borne (3) with a use mode · Risen (4) told through an object | Overflow (2) · Hollowed (6) |
 
 **Law of not rank.** **The types are not sizes.** A Subject is not more dangerous than an object. The
-kettle in §9 is filed `NS` and has killed nobody. The types answer one question only: *what can be
+kettle in §11 is filed `NS` and has killed nobody. The types answer one question only: *what can be
 done about it, and by whom.*
 
 **What the type requires of Part II.** A record is not filed until Part II carries what its type
@@ -259,8 +260,6 @@ swap, and every example moves with it.
 
 ---
 
----
-
 ## 6. The two other writings — the annex and the registry number
 
 Read the placeholders before anything else, because they are what got this wrong once already:
@@ -353,7 +352,56 @@ a record, not a record. Face, shape, type, district and the number are fields of
 
 ---
 
-## 8. The validation checklist — eight questions before a record is filed
+## 8. The five statuses — and the empty one — what a record says about where the thing is now
+
+Part I carries a **Status**, and until this section it was a list of words nobody had defined. Each
+one is a claim about **where the Aberrant is**, not about how dangerous it is.
+
+| Status | Means | Who may write it | What it forbids |
+|---|---|---|---|
+| **Active** | it is doing something now, and the district has seen it do it | any clerk who has seen it | writing *Settled* in the same record |
+| **Settled** | it has come to rest and stopped acting; it is still there | the district, after a full season with no event | reopening the record as *Active* — that needs an annex |
+| **Contained** | the district is keeping it from acting, and the keeping is the record | the district that holds it | saying *how* — containment method belongs in the annex, not the record |
+| **Unverified** | the file exists and the thing may not | the clerk who took the report | claiming it did anything in Part II |
+| **Missing** | it was recorded, and now nobody can find it | any clerk, with the date it was last seen | closing the record. **A missing record is never closed.** |
+
+**And the empty one.** Six legal entries in the field, five of them words: **`—`** means nobody has
+looked yet, and it is not the same as *Unverified* — *Unverified* means somebody looked and could not
+confirm. A record that says `—` is a record that has not been started.
+
+**Status is not a warning.** A *Settled* Aberrant that is a Risen has not become harmless — it has
+become **unbelieved** (see Part IV), and the two are not the same thing. The status says where the
+thing is. What it would do is Part II, and what the district thinks of it is Part IV.
+
+---
+
+## 9. How the record is written — nine rules
+
+The schema says what goes where. These say how it sounds. **A record is written by a clerk who is
+tired, in a district that is not grateful, and it is read by someone who may have to go there.**
+
+| # | Rule | Not this | This |
+|---|---|---|---|
+| 1 | **The record is written in the past tense and the present tense only.** It never writes *will*. | *it will take anyone who picks it up* | *it has taken two men who picked it up* |
+| 2 | **No number the district did not count.** A count is a record artefact. | *roughly a dozen* | *the ledger counts eleven* |
+| 3 | **The tell is one sentence, and it is a thing you can see.** | *an unsettling presence* | *the lid is warm at noon* |
+| 4 | **Never explain the face.** Part II shows it; naming it is Part I's job. | *because she was so sad* | *it sets the cup down and does not lift it again* |
+| 5 | **The break is one sentence.** If it needs two, it is two records. | *(a paragraph)* | *the morning the stall was sold — she did not come out* |
+| 6 | **Quote the district, do not tidy it.** Errors stay in the quotation. | *they believe it was a drowning woman* | *"it was the woman from the canal" — she drowned, they say* |
+| 7 | **No word for another world.** Not *haunted*, not *abnormality*, not *entity*. | *the haunted kettle* | *the kettle* |
+| 8 | **The record never argues with itself in the same part.** Disagreement is Part IV's work. | *(two versions in Part II)* | *(one version in II; the other in IV)* |
+| 9 | **If it is not known, say it is not known.** *Unwitnessed*, *—*, *the record cannot say*. | *(left blank)* | *Unwitnessed.* |
+
+**Rule 1 is the one that does most of the work.** A record reports what happened. It has no opinion
+about what will happen, and the moment it predicts it stops being a record.
+
+**Rule 7 is the one that gets broken most.** Every other world's vocabulary is a habit; the words
+that belong to this world are the four faces, the seven shapes, the four types, and the plain names of
+objects. Anything else is a trespass.
+
+---
+
+## 10. The validation checklist — eight questions before a record is filed
 
 | # | Question | Passes when |
 |---|---|---|
@@ -368,7 +416,7 @@ a record, not a record. Face, shape, type, district and the number are fields of
 
 ---
 
-## 9. One worked example, all four parts at once
+## 11. One worked example, all four parts at once
 
 ```text
 MO-NS-14 — The Kettle That Was Not Ours
@@ -402,9 +450,59 @@ the kettle. `MO-NS-1402` is the same record in the registry form, its number wri
 **Only one placeholder per part is filled in this example on purpose.** The schema is not a form to
 be completed by the numbers; it is four rooms, and the record says what the district knows.
 
+### Two more, so the type-carried fields can be seen working
+
+**A Mythic — `RA-MY-07`, "The Debtor's Nail".** Type `MY`, so Part II must carry a **use mode**:
+
+```text
+PART I — THE FILING
+  Type: Mythic (MY). Face: Rage (RA). Shape: 3 (Borne). District: the counting house, Ward Two.
+  Status: Contained.
+
+PART II — THE SHAPE
+  An iron nail, black, in a wooden tray the size of a hand.
+  The tell: it is cold in the hand and heats when a debt is named aloud.
+  Use mode: Discharged. The nail is driven once into a doorframe and is spent.
+  What it costs: the nail, and the doorframe, and the room behind it.
+
+PART III — THE BREAKING
+  Was: a collector of debts, forty years, whose ledger was found perfect.
+  The break: the afternoon he was refused.
+
+PART IV — THE STORY
+  The telling: whoever drives the nail gets what they are owed.
+  What it gets wrong: the nail grants the first debt named, not the one intended.
+```
+
+**An Abstract — `EM-AB-03`, "The Room That Counts".** Type `AB`, so Part II must carry **where it is**
+and say why the pointing fails:
+
+```text
+PART I — THE FILING
+  Type: Abstract (AB). Face: Emptiness (EM). Shape: 6 (Hollowed). District: the north stair, Ward Four.
+  Status: Active.
+
+PART II — THE SHAPE
+  A landing on the north stair, third turn, that is one step longer than the stair allows.
+  The tell: the counting of steps comes out wrong, always by one.
+  Where it is: the landing only — a place, not a thing in the place.
+  Why the pointing fails: there is no object to point at; the thing that is wrong is the length.
+  Reach: the stair.
+
+PART III — THE BREAKING
+  Was: a child sent to count the steps, in the year the stair was rebuilt.
+
+PART IV — THE STORY
+  The telling: someone is still walking the stair, and will finish it.
+  What it gets wrong: the stair has been walked every day since; the counting is what never ends.
+```
+
+**These two exist to show the type fields doing their work** — the `MY` record without a use mode and
+the `AB` record without a "why the pointing fails" are both invalid under §3.
+
 ---
 
-## 10. What this schema deliberately does not have
+## 12. What this schema deliberately does not have
 
 - **No power table.** The old edition scored every incident on a ten-point threat scale. An Aberrant
   is not stronger or weaker than another — it is **more or less believed**, and Part IV is where that
