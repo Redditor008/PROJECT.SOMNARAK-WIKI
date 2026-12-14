@@ -99,6 +99,99 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 243 — the Narra record schema: four dividers, nothing twice (2026-10-25)
+
+### 1. What you asked
+
+*"Schema Also Need An Update The Current One Is Messy And Instead Of Continues With No Divider In One
+.md File There Should Be Four Divider So Four Different Section And No Repeat In Any Section. Also Link
+Me So I Can Read It To Tell You What To Add Or Expand Before You Can Continue Fixing P.S."*
+
+### 2. Where the mess came from
+
+`TEMPLATES/SE/01_SORROW_ENTITY_DOSSIER_TEMPLATE.md` runs **366 lines with 31 `##` headings**, and the
+structure runs on without a break: Classification → Operational Parameters → Combat Record → Appearance
+→ Origin → Behavior → Handling → Breach Behaviour → M.A.W. Equipment → Observation → Story Log → Final
+Observation → Flavor → Narratio → Testimonium → Registrum → Apex → Trivia → Document Information →
+Validation. **Twenty-odd sections, no divider, and the same fact restated in four of them** — which is
+exactly the complaint.
+
+### 3. What a divider is, and why it is not a box
+
+```text
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PART I — THE FILING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PART II — THE SHAPE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PART III — THE BREAKING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PART IV — THE STORY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+```
+
+**72 columns of `━`**, a label, and a rule under it — **four labels, seven rules**. It is not a box
+(no `+`, no `|`), so the repo's two box auditors do not read it as a broken table, and it is not a `#`
+heading, so the document outline stays clean. It is a **hard change of register**: a reader who loses
+their place looks for the next `━`.
+
+**Four. Always four. Never three, never five** — a record that needs a fifth part is two records.
+
+### 4. The four parts, and what each may never hold
+
+| Part | Holds | May never hold |
+|---|---|---|
+| **I — THE FILING** | designation `NH-{{FACE}}{{SHAPE}}-{{NNN}}`, name, **one** face, shape, district, first record, status | how it behaves, what it looked like, who it was, what the district believes |
+| **II — THE SHAPE** | the tell, the form, the reach, behaviour, effect, escalation, ceiling | the face restated in a sentence — **II shows it, it does not name it** |
+| **III — THE BREAKING** | was, carried, the break, what was left, witness | what it does now; the district's version |
+| **IV — THE STORY** | the telling, what it gets wrong, the district's ledger, what is open, who filed | any fact already in I–III |
+
+**`Unwitnessed` is a legal entry in III**, and the most common one.
+
+### 5. The law of no repeat — the reason the dividers are worth having
+
+**A fact is filed once, in the part that owns it; every other mention points at it by name.**
+
+And the test is mechanical: *read the four parts in order. If any sentence in II, III or IV could be
+deleted without losing something the record nowhere else says, it is a repeat.*
+
+**Two things the law does not forbid** — because both are the record working, not failing:
+- **a deliberate contradiction** (the district's version in IV against the fact in III),
+- **a short pointer** (*"see the break"*).
+
+### 6. The designation grammar
+
+```text
+NH-{{FACE}}{{SHAPE}}-{{NNN}}     NH-S3-014
+                                 NH = Narrahan
+                                 S Sorrow · L Love · R Rage · E Emptiness
+                                 shape 1–7
+                                 NNN = district file number, never reused
+```
+
+**One face, one shape, one number. There is no `NH-SL-014`** — if two faces look present, the record is
+filed under the one doing the work and the other is recorded in II as part of the effect.
+
+### 7. What the schema deliberately has no room for
+
+**No power table** (the old edition scored every incident on a ten-point scale; an Aberrant is not
+stronger than another, it is **more or less believed**, and IV is where that is recorded) · **no
+equipment section** (nothing in this world is issued to contain through items) · **no rank ladder**
+(the seven shapes are forms, not tiers) · **no appendix bolted on below** — which is the divider change
+that matters: the old file ran two more loops after its appendix and repeated itself.
+
+### 8. Verified
+
+`check_md_tables` PASS · `text_box_double_checker` **PASSED** · `check_box_symmetry` **PASSED** — the
+divider is not read as a broken box, which is the specific risk of inventing a rule character ·
+gate PASS · pushed.
+
+### 9. Per your instruction, stopped here
+
+**Not continuing to fix P.S.** The schema is published for reading first, as you asked.
+
+---
+
 ## Batch 242 — PROJECT NARRAHAN: the reboot's founding canon (2026-10-25)
 
 ### 1. What you asked

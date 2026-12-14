@@ -6,7 +6,7 @@ the **standing orders** — the ones that became permanent law. This file holds 
 the reformations, the sweeps, the audits, and the one-off corrections, indexed so that no command
 lives only in a chat log.
 
-**Batches run 1 to 242.** The numbered record is complete from batch 52; batches 1–51 are recorded
+**Batches run 1 to 243.** The numbered record is complete from batch 52; batches 1–51 are recorded
 by subject in `WORK_IN_PROGRESS_VOL_01.md`, `VOL_02.md` and the earliest `CHANGELOG` entries, before
 numbering settled.
 
@@ -516,6 +516,7 @@ category and a way of writing** · **`R-55` a file is read once, in order** · *
 | **The reading** | 215 | the owner read the backstories as a reader; Majin's break found and fixed; the missing climax written; a file now has to be read in the order it states |
 | **The person** | 216 | Majin's own page rebuilt: a 365-word classification replaced by a life story, the mishearing given a mechanism, and the present explained by the past |
 | **The names** | 220 | every title marked by what it is; the legend printed in all nine files; the Hand of Change coined where a reader stands in it; and the arithmetic of a 126-year-old man who has lived 1,778 years |
+| **The Narra record schema** | 243 | The old dossier template ran 366 lines and 31 headings with no divider and the same fact in four sections. Wrote the reboot's schema: **four `━` dividers, four parts** — Filing, Shape, Breaking, Story — each barred from the others' facts, one face per record, `NH-{{FACE}}{{SHAPE}}-{{NNN}}`, and **a law of no repeat** with a mechanical test. No power table, no equipment, no rank ladder, no appendix. Published for reading; P.S. fixes stopped per instruction. |
 | **PROJECT NARRAHAN — founding canon** | 242 | Named the reboot and wrote its first canon into `NARRAHAN/`. **Narrahan** (나래한, *narae* "wing" + house -han), a manifestation a **Narra**. The world's first material is **Maeum** (마음), rising from **Saem** (샘) in **four faces** — Sorrow carries, Love keeps, Rage answers, Emptiness stops. An **Aberrant** is the breaking point: the vessel stops letting it out. **Seven shapes**, three of which have no body because a story is a vessel too. Old edition untouched. |
 | **The only voice from outside** | 241 | Closed the gap batch 240 logged: Ishall, Mellda and Xyan had **zero lines**. Xyan was the one that mattered — the only voice from outside a wall Majin never left. Added Day 55, where the Vaults message arrives and is never answered: the bench with four seconds' advantage, Mellda's argument from the east wall, and the four words that explain seventeen hundred years — *because he might be right*. All nine leads now speak. |
 | **Massive overhaul — Majin** | 240 | Measured first: the dossier is clean and was left alone. The extended file had a 1,778-year life and dramatised two years of it — **zero scenes between Cycle 1 and Cycle 1,777**, four of the eight leads with **zero lines**, and a weapon that had never acted. Four scenes added (4,304 words): the thousandth return, the Kind Healer's 213 refusals, Day 108's nine metres, and Reaper Hungered awake at 02:40. Ledger 30→34, cast 15→19, dialogue 395→490, stamps 58→70. The sleep contradiction is complicated on purpose, not patched. |
