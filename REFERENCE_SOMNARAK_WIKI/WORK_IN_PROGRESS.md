@@ -99,6 +99,77 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 242 — PROJECT NARRAHAN: the reboot's founding canon (2026-10-25)
+
+### 1. What you asked
+
+Name the reboot, then this: the four emotions that made the world, the one-word name for the thing
+born at the breaking point, and the seven shapes it can take. **"This the current brand new LORE."**
+
+### 2. The name
+
+**PROJECT NARRAHAN** — 나래한. *narae* (나래, "wing", native Korean — no direct-translation mashup, so it
+survives the naming law that killed `Iyagihan`) + the house terminal **-han** that `Somnarak`,
+`Absolvohan` and `Consolihan` all carry. **A manifestation is a Narra.** Both collide with nothing in
+the 2,300-file old corpus — checked by grep, 0 hits each.
+
+### 3. The substance
+
+**Maeum** (마음) is the world's first material — one word that means heart, mind and feeling, because
+the world does not distinguish them. **Saem** (샘, "a spring, a well") is where it comes up.
+
+**One spring, four faces.** The four are not four gods and not four substances:
+
+| Face | Korean | Makes a person | Makes a place |
+|---|---|---|---|
+| **Sorrow** | 슬픔 | **carry** | pool |
+| **Love** | 사랑 | **keep** | hold |
+| **Rage** | 분노 | **answer** | turn |
+| **Emptiness** | 공허 | **stop** | hollow |
+
+**And the law that keeps it from being a virtue chart:** love is the most dangerous face, because it
+is the only one that *keeps* — and a thing that keeps will keep you.
+
+### 4. The anomaly: Aberrant
+
+**Aberrant** — one word, noun and adjective. A living person is a vessel: Maeum goes in, moves, goes
+out, and the person keeps their shape. **An Aberrant is what happens when the vessel stops being able
+to let it out.** The feeling concentrates until the body is no longer the most accurate expression of
+what is inside, and something else takes over the job.
+
+Three rules, so the mechanic cannot be gamed: **always one of the four** (no fifth) · **cannot be
+induced from outside** (torture makes a person in pain, not an Aberrant — the breaking point is
+reached, not delivered) · **cannot be reversed** (only contained, settled, or in a few unverified
+recordings, released).
+
+### 5. The seven shapes
+
+Broken (a person, still walking) · Overflow (emotion with no vessel, loose in a place) · **Borne** (a
+curse or an object carrying it) · **Risen** (a myth become real, doing exactly what the story said,
+including the parts nobody told) · **Whispered** (a rumour that has gained a spirit — evidence is other
+people's fear) · Hollowed (a place emptied of its wanting) · **Kept** (the rarest: a love-born thing
+that has taken a person and will not give them back — polite, and it explains itself, and it is not
+lying).
+
+**Shapes 3, 4 and 5 are the whole point of the reboot.** Three of the seven have no body at all, and
+the reason is the same in all three cases: **a story is a vessel too.** That is what "myth and story
+becoming anomalies" means mechanically, and it is the answer to every hole the old edition left.
+
+**Shape is not rank** — a Risen that a city has stopped telling is *harmless* and still recorded.
+
+### 6. What this does not do
+
+It does not touch `SOMNARAK-WORLD`. The old edition stays as the archived first canon; this is the
+next one, in its own directory, owing nothing to the old schema. **Three open questions** are written
+down unanswered on purpose, because the last edition's real disease was answering everything:
+where Saem comes from · whether a Risen can be stopped · who decides a breaking point.
+
+### 7. Verified
+
+`check_md_tables` PASS · box symmetry PASSED · 141 lines, 20 tables · gate PASS · pushed.
+
+---
+
 ## Batch 241 — the only voice from outside (2026-10-25)
 
 ### 1. What you asked
