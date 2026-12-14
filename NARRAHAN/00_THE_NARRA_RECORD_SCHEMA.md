@@ -43,7 +43,7 @@ records.
 
 | Field | Entry |
 |---|---|
-| **Designation** | `AA-BB-XX` — two letters, two letters, a number. See §5 |
+| **Designation** | `AA-BB-XX` — two letters, two letters, two digits. See §5 |
 | **Name** | the name the district uses — not what it was called before |
 | **Type** | `SU` · `NS` · `AB` · `MY` — Subject, Non-Subject, Abstract, Mythic (see §3) |
 | **Face** | Sorrow · Love · Rage · Emptiness — **one**, never two |
@@ -238,63 +238,81 @@ you want the other, it is a one-line swap and every example moves with it.
 
 ---
 
-## 6. The annex suffix — two other ways to write a file
+## 6. The two other writings — the annex and the registry number
 
-The plain designation, `AA-BB-XX`, is the **record**. Two more writings exist, and neither is a
-different kind of Aberrant — they are **the other paperwork a district keeps**. Both keep the plain
-designation and add a suffix.
+Read the placeholders before anything else, because they are what got this wrong once already:
 
 ```text
-AA-BB-XX-#              WN-NS-14-2          the annex:        a second document
-AA-BB-XXXX              WN-NS-INQT         the four-letter:  what it is, in four letters
+# = a LETTER          X = a NUMBER
+AA-BB-XX            WN-NS-14            the record:       two letters, two letters, two digits
+AA-BB-XX-#          WN-NS-14-A          the annex:        a letter added, the same record
+AA-BB-XXXX          WN-NS-1402          the registry:     the number taken out to four digits
 ```
 
+The plain designation, `AA-BB-XX`, is **the record**. The other two writings are not different kinds of
+Aberrant — they are **the other paperwork a district keeps**. Both keep the record's own pairs.
+
 **Law of the suffix.** A suffixed designation **always names a file that exists.** It is not a new
-record, not a new number, and **never appears in the Part I field** — Part I carries the plain
-`AA-BB-XX` and nothing else. The suffix lives in the footer and the file name, and a reader who has
-only the suffix can find the record it belongs to.
+record and **never appears in the Part I field** — Part I carries the record's own designation and
+nothing else. The suffix lives in the footer and the file name, and a reader who has only the suffix can
+find the record it belongs to.
 
-### The annex — `AA-BB-XX-#`
+### The annex — `AA-BB-XX-#` : one LETTER, not a digit
 
-*A second, third, fourth document about the same record.* One dash and **one digit**, in the order the
-documents were added: `-1`, `-2`, `-3`. **The main record is never `-0`** — it has no suffix at all.
+*A further document about the same record.* One dash and **one letter**, because the symbol says
+letter. **The letter is the annex's own mark, and the same letter is never used twice on the same
+record.**
 
 | Suffix | Is | Who files it |
 |---|---|---|
-| `-1` | the first annex: the thing the record could not fit | the clerk who closed the record |
-| `-2` | the second annex: a later finding, or a second witness | whoever found it, under the record's own number |
-| `-3` | the third annex: a disagreement with the record — **including an annex that corrects it** | the district, over its own name |
+| `-A` | the first annex: the thing the record could not fit | the clerk who closed the record |
+| `-B` | the second annex: a later finding, or a second witness | whoever found it, under the record's own number |
+| `-C` | the third annex: a disagreement with the record — **including an annex that corrects it** | the district, over its own name |
 
 **Rules.** An annex carries **no new number, no new type, no new district** — it borrows all three. It
 may **correct** the record it hangs from, and when it does the correction is recorded **in the annex**,
-never by editing the main file. **An annex never carries a suffix of its own** — there is no `-2-1`.
+never by editing the main file. **An annex never carries a suffix of its own** — there is no `-A-B`.
+And **the letters run A, B, C — never a digit**: a digit after the dash would be a number, and the
+number is already on the record.
 
-### The four-letter writing — `AA-BB-XXXX`
+### The registry writing — `AA-BB-XXXX` : four DIGITS
 
-*A description written in four letters.* The plain designation says **what shelf**; the four-letter
-says **what it is** — and it replaces the number entirely, because in this writing there is no number:
-the description **is** the identifier.
+*The same record's number, written out at length.* The symbol says number, so this writing is
+**numerals — four of them, never letters.** It is not a description and not a name; it is the file's
+number taken out to full length, for the registry that keeps every shelf in one list.
+
+```text
+WN-NS-14            the record          the number on its own shelf
+WN-NS-1402          the registry        the same number, written to four digits
+```
 
 | Rule | What it means |
 |---|---|
-| **Exactly four letters** | no more, no fewer, no digits, no hyphen inside |
-| **Uppercase, Latin, pronounceable as a word if possible** | a clerk should be able to say it |
+| **Exactly four digits** | no more, no fewer, no letters, no hyphen inside the run |
+| **The number is the same number** | the two digits on the record, then the two the registry uses to mark the shelf the record sits on |
 | **One per record, and it never changes** | not when the record is corrected, not when a district is redrawn |
-| **Different from the type letters** | the four-letter must not equal `SU`, `NS`, `AB`, `MY` or begin with them |
-| **No collision across the folder** | two records may never share four letters |
-
-**Examples of the form** (placeholders — the vocabulary is yours to write): `AA-NN-INQT` ·
-`AA-NN-WTNS` · `AA-NN-LDGR`.
+| **Different from the type letters** | never a word, never `SU`, `NS`, `AB`, `MY` — those are letters and this is a number |
+| **No collision across the folder** | two records may never share four digits |
 
 **Which one is used when.** The plain `AA-BB-XX` is the **file's own name**. The annex is used when a
-document is *about* a record. The four-letter is used when a document must say what the thing **is**
-in the designation itself.
+document is *about* a record. The four-digit registry form is used when a district's record is listed
+in the registry beside every other district's — **the registry writes numbers, so the registry gets
+numbers.**
 
-**What the Part I field says in a four-letter record.** One rule, stated once: **Part I carries the
-designation the record was written in.** A file written `AA-BB-XX` has `AA-BB-XX` in the field; a file
-written `AA-BB-XXXX` has `AA-BB-XXXX` in the field; **a suffixed annex never has a field at all** — an
-annex is a document about a record, not a record. Face, shape, type, district and the number are
-fields of their own and are unaffected by which writing the cover uses.
+**What the Part I field says.** One rule, stated once: **Part I carries the designation the record was
+written in.** A file written `AA-BB-XX` has `AA-BB-XX` in the field; a file written `AA-BB-XXXX` has
+`AA-BB-XXXX` in the field; **a suffixed annex never has a field at all** — an annex is a document about
+a record, not a record. Face, shape, type, district and the number are fields of their own.
+
+### The two symbols, written down once so they cannot be swapped again
+
+| Symbol | Is | Example |
+|---|---|---|
+| `#` | **a letter** — one Latin capital | `A`, `B`, `C` |
+| `X` | **a number** — one digit | `1`, `4` |
+
+**A letter never becomes a digit and a digit never becomes a letter.** The annex takes a letter
+(`#`); the registry takes digits (`X`).
 
 ---
 
@@ -323,7 +341,7 @@ fields of their own and are unaffected by which writing the cover uses.
 | 5 | Is the break witnessed or marked unwitnessed? | one of the two, and never blank |
 | 6 | Does IV say something the record cannot? | the district is wrong in writing |
 | 7 | Is the type declared, and does Part II carry what it requires? | `SU`·`NS`·`AB`·`MY` in Part I, and the matching field in Part II |
-| 8 | If the cover is suffixed, is the record it names real? | an annex names a file that exists; a four-letter is unique and is not a type |
+| 8 | If the cover is suffixed, is the record it names real? | an annex names a file that exists; a registry number is unique and is never a type code |
 
 ---
 
@@ -355,8 +373,8 @@ PART IV — THE STORY
   Open: whether it can be carried out of the ward.
 ```
 
-**The same file in the other two writings.** `WN-NS-14-1` is the first annex — a later finding about
-the kettle. `WN-NS-INQT` is the same record written in four letters instead of a number.
+**The same file in the other two writings.** `WN-NS-14-A` is the first annex — a later finding about
+the kettle. `WN-NS-1402` is the same record in the registry form, its number written to four digits.
 
 **Only one placeholder per part is filled in this example on purpose.** The schema is not a form to
 be completed by the numbers; it is four rooms, and the record says what the district knows.

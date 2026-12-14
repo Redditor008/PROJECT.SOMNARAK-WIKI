@@ -99,6 +99,55 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 248 — `#` is a LETTER, `X` is a NUMBER (2026-10-25)
+
+### 1. The reminder, and the error it caught
+
+*"Remember The Different Between X And # Meaning."*
+
+**`#` = a letter. `X` = a number.** That is the owner's convention, stated in the batch-246 correction
+(*"## = Latter And XX Is Numbering"*), and I had **swapped it in batch 247**:
+
+- I made the annex suffix **`-2`, a digit** → should be **`-A`, a letter**, because the suffix slot
+  (`#`) is a letter.
+- I made the "four-letter writing" **`AA-BB-XXXX` with letters (`INQT`)** → should be **four DIGITS**
+  (`1402`), because the `XXXX` slot is numbers. **A four-letter code was a category error.**
+
+### 2. What §6 says now
+
+```text
+# = a LETTER          X = a NUMBER
+AA-BB-XX            WN-NS-14            the record:     two letters, two letters, two digits
+AA-BB-XX-#          WN-NS-14-A          the annex:      a letter added, the same record
+AA-BB-XXXX          WN-NS-1402          the registry:   the number taken out to four digits
+```
+
+**The annex** takes one **letter** — `-A`, `-B`, `-C`; same letter never twice on one record; **never a
+digit** (a digit after the dash would be a number, and the number is already on the record); no nested
+suffix (no `-A-B`).
+
+**The registry writing** takes **four digits** — the record's own two, then the two the registry uses to
+mark the shelf; never letters, never a word, never `SU`/`NS`/`AB`/`MY`. It is **not** a description and
+**not** a name: it is the file's number at full length for the registry list.
+
+### 3. Pinned so it cannot be swapped again
+
+New closing table in §6 — **`#` = a letter (`A`, `B`, `C`) · `X` = a number (`1`, `4`)** — with the line
+*A letter never becomes a digit and a digit never becomes a letter.*
+
+### 4. Also fixed
+
+Doubled `---` separator at the §7 seam (second time this has happened — both while inserting a section
+wholesale); removed (`---\n\n---` count 0). Registry rule reworded so it no longer reads as a
+contradiction with the record's own number.
+
+### 5. Verified
+
+`check_md_tables` PASS · box double-checker **PASSED** · symmetry **PASSED** · example re-pointed
+(`WN-NS-14-A`, `WN-NS-1402`) · checklist row 8 reworded · gate PASS · pushed.
+
+---
+
 ## Batch 247 — the two other writings: annex and four-letter (2026-10-25)
 
 ### 1. What you said
