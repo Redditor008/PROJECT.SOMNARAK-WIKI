@@ -89,6 +89,25 @@ same point a person can.
 
 ---
 
+## 3A. The four types
+
+The **shape** (§3) is what the feeling did. The **type** is what the thing *is* — a different question,
+asked of every Aberrant, and the one that decides who is sent and what can be done.
+
+| Type | Code | Is | The test |
+|---|---|---|---|
+| **Subject** | `SU` | a living thing that moves on its own | it moves on its own, and when it stops it is still alive |
+| **Non-Subject** | `NS` | an object carrying a feeling; it may move, but at rest it is a thing | point at it while nothing is happening: you are pointing at a thing |
+| **Abstract** | `AB` | neither — a place, a condition, a rule, a rumour, a span of time; an Aberrant of **shape or mechanic** | you cannot point at it — you can only say where it is |
+| **Mythic** | `MY` | an object that is **used**; the relic and tool class | is there a thing in your hand, and is the using of it how it acts? |
+
+**Abstract is defined by failing the first two tests**, not by being strange. **A Mythic may be fuelled
+by a story; a Risen *is* a story** — nothing in your hand, nothing to pick up. And **the types are not
+sizes**: a Subject is not more dangerous than an object. The kettle is filed `NS` and has killed
+nobody.
+
+---
+
 ## 4. Shape is not rank
 
 **Nothing in this document says a myth is stronger than a person.** The shapes are the *form* the

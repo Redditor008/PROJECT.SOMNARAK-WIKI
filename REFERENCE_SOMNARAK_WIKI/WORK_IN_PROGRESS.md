@@ -99,6 +99,56 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 244 — the four types: SU · NS · AB · MY (2026-10-25)
+
+### 1. What you gave
+
+*"maybe expand and also this is the four type of aberrant when they will be needed later… Subject
+Aberrant / Non-Subject / Abstract / Mythic"* — four types, mapped to the old edition's own categories.
+
+### 2. Written as a classification with tests, not four descriptions
+
+| Type | Code | Is | The test |
+|---|---|---|---|
+| **Subject** | `SU` | living thing — human, animal, monster, plant, anything that moves on its own | it moves on its own, and when it stops it is still alive |
+| **Non-Subject** | `NS` | inanimate thing carrying a feeling; may move, may seem alive | **point at it while nothing is happening: you are pointing at a thing** |
+| **Abstract** | `AB` | neither — a place, condition, rule, rumour, span of time; shape or **mechanic** | **you cannot point at it — only say where it is** |
+| **Mythic** | `MY` | an object that is **used**; the relic/tool class | **is there a thing in your hand, and is the using of it how it acts?** |
+
+**Law of the first glance** — `AB` is defined by **failing the first two tests**, not by being strange.
+A record may not file `AB` until Part II states *why the pointing fails.*
+
+### 3. The one collision, settled
+
+**"Mythic" reads as "made of myth", but means relic/tool.** Law of **Mythic ≠ Risen**: a Risen *is* a
+story become real (nothing in your hand, nothing to pick up); a Mythic *is* an object you use, and it
+may well be **fuelled by a story** — *the blade of the man who did it* — but the test is the hand. The
+story goes in **Part IV as the telling.**
+
+### 4. Use mode — the old relic triad kept and renamed plainly
+
+**Worn** (Indumentum, I-Relic: acts while it is on you, costs *being on you*) · **Held** (Offertorium,
+O-Relic: acts only while the hold is kept, costs the hold) · **Discharged** (Arcanum, A-Relic: one
+trigger once, costs **it is spent**). A `MY` record must state one and what it costs.
+
+### 5. Everything that followed from it
+
+- Designation **gains the type**: `NH-{{TYPE}}-{{FACE}}{{SHAPE}}-{{NNN}}` → **`NH-NS-S3-014`**; the
+  kettle in the worked example re-filed to match, with its new **idle state** line.
+- Part I gains **Type**; Part II gains three type-carried fields — **Idle state** (`NS`), **Where it
+  is** (`AB`), **Use mode** (`MY`).
+- New **law of shape**: what each type may and may not file (no `SU` Whispered, no `AB` Broken).
+- New **law of not rank**: the types are not sizes — *the kettle is `NS` and has killed nobody.*
+- Checklist 6 → **7 questions**; a new **no fifth type** clause in §9; §3A mirrors the table into
+  `NARRAHAN_WORLD_FOUNDATION.md` so the canon and the schema cannot drift.
+
+### 6. Verified
+
+`check_md_tables` PASS · box double-checker **PASSED** · box symmetry **PASSED** · schema
+225 → 303 lines, 8 → **10** numbered sections · gate PASS · pushed.
+
+---
+
 ## Batch 243 — the Narra record schema: four dividers, nothing twice (2026-10-25)
 
 ### 1. What you asked

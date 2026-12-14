@@ -43,8 +43,9 @@ records.
 
 | Field | Entry |
 |---|---|
-| **Designation** | `NH-{{FACE}}{{SHAPE}}-{{NNN}}` |
+| **Designation** | `NH-{{TYPE}}-{{FACE}}{{SHAPE}}-{{NNN}}` — see §5 |
 | **Name** | the name the district uses — not what it was called before |
+| **Type** | `SU` · `NS` · `AB` · `MY` — Subject, Non-Subject, Abstract, Mythic (see §3) |
 | **Face** | Sorrow · Love · Rage · Emptiness — **one**, never two |
 | **Shape** | 1–7, by the shape's name (Broken, Overflow, Borne, Risen, Whispered, Hollowed, Kept) |
 | **District** | where it is filed and where it is dangerous |
@@ -69,6 +70,9 @@ observable.*
 | **Effect** | what happens to a person inside its reach |
 | **Escalation** | what makes it worse, and what it does then |
 | **Ceiling** | the most it has ever been recorded doing |
+| **Idle state** | *NS only* — what it looks like when nothing is happening |
+| **Where it is** | *AB only* — the place, wording or span it occupies |
+| **Use mode** | *MY only* — Worn, Held or Discharged, and what it costs |
 
 **May never hold:** the face's name restated in a sentence (*"it is sad because…"* — the face is
 Part I's field, and Part II shows it instead of saying it), who it was before, or what anybody
@@ -109,7 +113,69 @@ is the most common one.
 
 ---
 
-## 3. The law of no repeat
+## 3. The four types — what kind of thing it is to stand in front of
+
+The **shape** (1–7) says what the emotion did. The **type** says *what the thing is* — and therefore
+what can be done about it. Both are required in Part I; **neither replaces the other.**
+
+| Type | Code | Is | The test | What can be done |
+|---|---|---|---|---|
+| **Subject** | `SU` | a living thing — human, animal, monster, plant, anything that moves on its own | **it moves on its own, and when it stops it is still alive** | you can speak to it, and it can answer |
+| **Non-Subject** | `NS` | an inanimate thing carrying a feeling — it may move, it may even seem alive, but at rest it looks like an object | **point at it while nothing is happening: you are pointing at a thing** | you can move it — and you will be tempted to |
+| **Abstract** | `AB` | at first glance SU or NS, and then neither — an Aberrant **of shape or of mechanic**: a place, a condition, a rule, a rumour, a span of time | **you cannot point at it — you can only say where it is** | you can only describe it, and stay out of it |
+| **Mythic** | `MY` | an object that is **used** — the relic and tool class; its whole behaviour is a use mode | **is there a thing in your hand, and is the using of it how it acts?** | you can use it. **That is the danger.** |
+
+**Law of the first glance.** *Abstract* is defined by **failing the first two tests**, not by being
+strange. Point at it and it is alive → `SU`. Point at it and it is a thing → `NS`. Point at it and
+the pointing fails → `AB`. A record may not file `AB` until it has written, in Part II, **why the
+pointing fails.**
+
+**Law of the idle state.** A Non-Subject may move, may seem alive, may even answer a question. What
+files it is **what it looks like when nothing is happening**. That is why `Idle state` is a Part II
+field for `NS` only.
+
+**Law of the use mode.** A Mythic must state **one** of the three modes below. This is the old
+edition's relic triad, kept because it worked, and given plain names:
+
+| Mode | Old name | How it is used | When it acts | What it costs |
+|---|---|---|---|---|
+| **Worn** | Indumentum (I-Relic) | worn, held or mounted on the body | continuously, while it is on you | it is on you |
+| **Held** | Offertorium (O-Relic) | unbroken touch, a steady gaze, or a spoken invocation | only while the hold is kept | the hold — let go and it stops |
+| **Discharged** | Arcanum (A-Relic) | one trigger, once | immediately, once | **it is spent** |
+
+**Law of Mythic ≠ Risen.** This is the one collision in the vocabulary and it is settled here. A
+**Risen** *is* a story that has become real: there is nothing in your hand, and you cannot pick it
+up. A **Mythic** *is* an object you use: it may well be **fuelled by a story** — *the blade of the man
+who did it* — but **if there is a thing in your hand and the using of it is how it acts, the type is
+`MY`**, and the story is written up in **Part IV as the telling**.
+
+**Law of shape.** The type does not choose the shape, but it rules some out. These are the filings
+that are legal:
+
+| Type | May file these shapes | May never be |
+|---|---|---|
+| `SU` | Broken (1) · Kept (7) · Risen (4) when the myth took a body | Whispered (5) · Hollowed (6) |
+| `NS` | Borne (3) · Kept (7) when the thing keeps a person · Whispered (5) when the thing is only believed | Broken (1) |
+| `AB` | Overflow (2) · Risen (4) · Whispered (5) · Hollowed (6) | Broken (1) |
+| `MY` | Borne (3) with a use mode · Risen (4) told through an object | Overflow (2) · Hollowed (6) |
+
+**Law of not rank.** **The types are not sizes.** A Subject is not more dangerous than an object. The
+kettle in §8 is filed `NS` and has killed nobody. The types answer one question only: *what can be
+done about it, and by whom.*
+
+**What the type requires of Part II.** A record is not filed until Part II carries what its type
+demands:
+
+| Type | Part II must carry |
+|---|---|
+| `SU` | **Form** as a body, and a **tell** the body performs |
+| `NS` | **Form** as an object, plus an **idle state** |
+| `AB` | a **where it is** — and why the first two tests failed |
+| `MY` | a **use mode** — Worn, Held or Discharged — and what it costs |
+
+---
+
+## 4. The law of no repeat
 
 This is the rule that makes the four dividers worth having.
 
@@ -132,24 +198,31 @@ in IV and the record has the other in III — is not a repeat; it is the record 
 
 ---
 
-## 4. The designation grammar
+## 5. The designation grammar
 
 ```text
-NH-{{FACE}}{{SHAPE}}-{{NNN}}        NH-S3-014
-                                    NH = Narrahan
-                                    S  = Sorrow   L = Love   R = Rage   E = Emptiness
-                                    3  = shape number 1–7
-                                    014 = the district's file number, in the order it was opened
+NH-{{TYPE}}-{{FACE}}{{SHAPE}}-{{NNN}}     NH-NS-S3-014
+                                          NH  = Narrahan
+                                          NS  = SU Subject · NS Non-Subject
+                                                AB Abstract · MY Mythic
+                                          S   = Sorrow  L Love  R Rage  E Emptiness
+                                          3   = shape number 1–7
+                                          014 = the district's file number, in the order
+                                                it was opened
 ```
 
-**One face, one shape, one number.** A thing that appears to be two faces is filed under the one that
-is doing the work, and the other is recorded in II as part of the effect. There is no `NH-SL-014`.
+**Type first, then face and shape.** The type is the first thing a clerk needs — it decides who is
+sent, and what can be done when they arrive.
+
+**One type, one face, one shape, one number.** A thing that appears to be two faces is filed under the
+one doing the work, and the other is recorded in II as part of the effect. There is no `NH-NS-SL-014`,
+and no `NH-SL-014`.
 
 **The number is never reused** — not when a record is closed, not when a district is redrawn.
 
 ---
 
-## 5. The shape numbers
+## 6. The shape numbers
 
 | # | Shape | The one-line test |
 |---|---|---|
@@ -163,7 +236,7 @@ is doing the work, and the other is recorded in II as part of the effect. There 
 
 ---
 
-## 6. The validation checklist — six questions before a record is filed
+## 7. The validation checklist — seven questions before a record is filed
 
 | # | Question | Passes when |
 |---|---|---|
@@ -173,16 +246,18 @@ is doing the work, and the other is recorded in II as part of the effect. There 
 | 4 | Is the face singular? | one of four, and II shows it rather than naming it |
 | 5 | Is the break witnessed or marked unwitnessed? | one of the two, and never blank |
 | 6 | Does IV say something the record cannot? | the district is wrong in writing |
+| 7 | Is the type declared, and does Part II carry what it requires? | `SU`·`NS`·`AB`·`MY` in Part I, and the matching field in Part II |
 
 ---
 
-## 7. One worked example, all four parts at once
+## 8. One worked example, all four parts at once
 
 ```text
-NH-S3-014 — The Kettle That Was Not Ours
+NH-NS-S3-014 — The Kettle That Was Not Ours
 
 PART I — THE FILING
-  Face: Sorrow. Shape: 3 (Borne). District: the low market, Ward Nine.
+  Type: Non-Subject (NS). Face: Sorrow. Shape: 3 (Borne).
+  District: the low market, Ward Nine.
   First record: the winter ledger of the ninth year. Status: Settled.
 
 PART II — THE SHAPE
@@ -190,6 +265,7 @@ PART II — THE SHAPE
   The tell: it is warm when nobody has boiled it.
   Reach: the width of the stall. Effect: whoever picks it up sets it down again
   and cannot say what they wanted.
+  Idle state: dull copper, no steam, and the lid does not rattle.
 
 PART III — THE BREAKING
   Was: a woman who kept the stall for forty-one years.
@@ -207,7 +283,7 @@ be completed by the numbers; it is four rooms, and the record says what the dist
 
 ---
 
-## 8. What this schema deliberately does not have
+## 9. What this schema deliberately does not have
 
 - **No power table.** The old edition scored every incident on a ten-point threat scale. An Aberrant
   is not stronger or weaker than another — it is **more or less believed**, and Part IV is where that
@@ -215,6 +291,9 @@ be completed by the numbers; it is four rooms, and the record says what the dist
 - **No equipment section.** Nothing in this world is issued to contain through items. Containment is
   the record's business, not a section of the record.
 - **No rank ladder.** The seven shapes are forms, not tiers.
+- **No fifth type.** `SU`, `NS`, `AB`, `MY` and nothing else. A thing that reads as two types is
+  filed under the one that answers the test — and the other is recorded as part of the effect.
+- **No type that is a rank.** `AB` is not `SU` refused; `MY` is not `NS` promoted. See §3.
 - **No appendix in the same file.** Notes, corrections and disagreements live in the filing, not in a
   second half bolted on below. **This is the divider change: the old edition ran two more loops
   after its appendix and repeated everything it had already said.**
