@@ -6,7 +6,7 @@ the **standing orders** — the ones that became permanent law. This file holds 
 the reformations, the sweeps, the audits, and the one-off corrections, indexed so that no command
 lives only in a chat log.
 
-**Batches run 1 to 245.** The numbered record is complete from batch 52; batches 1–51 are recorded
+**Batches run 1 to 246.** The numbered record is complete from batch 52; batches 1–51 are recorded
 by subject in `WORK_IN_PROGRESS_VOL_01.md`, `VOL_02.md` and the earliest `CHANGELOG` entries, before
 numbering settled.
 
@@ -516,6 +516,7 @@ category and a way of writing** · **`R-55` a file is read once, in order** · *
 | **The reading** | 215 | the owner read the backstories as a reader; Majin's break found and fixed; the missing climax written; a file now has to be read in the order it states |
 | **The person** | 216 | Majin's own page rebuilt: a 365-word classification replaced by a life story, the mishearing given a mechanism, and the present explained by the past |
 | **The names** | 220 | every title marked by what it is; the legend printed in all nine files; the Hand of Change coined where a reader stands in it; and the arithmetic of a 126-year-old man who has lived 1,778 years |
+| **Designation corrected to letters-letters-number** | 246 | Owner's pattern `##-##-XX` read as **letters, letters, number**, not digits. New grammar: **district (2 letters) – type (`SU` `NS` `AB` `MY`) – number (2 digits)** → `WN-NS-14`. Class-mark apparatus deleted; face and shape stay inside the file. District pairs left as placeholder; pair order (district-first vs type-first) noted as a one-line swap. |
 | **Six-character designation** | 245 | Cut the designation to **`##-##-XX`** — file, district, two-letter class mark. **`NH-` removed** along with every letter for type, face and shape: the folder is the project and the rest is inside the file. Class-mark table left deliberately unwritten — three schemes (status / district house / author) put to the owner rather than guessed. |
 | **The four types** | 244 | Added the four Aberrant types as a classification with tests: **SU** Subject · **NS** Non-Subject · **AB** Abstract (filed by *failing* the first two tests) · **MY** Mythic (the used object; Worn / Held / Discharged, the old relic triad in plain names). Settled **Mythic ≠ Risen** — a Mythic may be fuelled by a story, but the test is the hand. Designation gains the type (`NH-NS-S3-014`); Part I and II gain the fields; new law of shape and law of not rank; checklist to seven questions. |
 | **The Narra record schema** | 243 | The old dossier template ran 366 lines and 31 headings with no divider and the same fact in four sections. Wrote the reboot's schema: **four `━` dividers, four parts** — Filing, Shape, Breaking, Story — each barred from the others' facts, one face per record, `NH-{{FACE}}{{SHAPE}}-{{NNN}}`, and **a law of no repeat** with a mechanical test. No power table, no equipment, no rank ladder, no appendix. Published for reading; P.S. fixes stopped per instruction. |

@@ -99,6 +99,60 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 246 — the designation read right way round: letters, letters, number (2026-10-25)
+
+### 1. The correction
+
+*"## = Latter And XX Is Numbering"* — and *"Rethink Again Because The First Question Is Wrong."*
+
+I had read the pattern backwards: **two digits, two digits, two letters.** The owner's pattern is
+**two letters, two letters, a number.** That inverts the whole thing — it is not a shelf address with a
+class mark bolted on; **it is a classification with a number at the end**, and the "class mark" idea is
+dead because the letters now *are* the classification.
+
+### 2. The grammar, as corrected
+
+```text
+AA-BB-XX            WN-NS-14
+                    AA  = the district: two letters, the district's own pair
+                    BB  = the type:    SU Subject · NS Non-Subject
+                                       AB Abstract · MY Mythic
+                    XX  = the number:  two digits, the record's number on that shelf
+```
+
+**Read left to right: where it is → what it is → which one.** Six characters, two hyphens, **no
+prefix**: no `NH-`, no `SE-`, no project initial — *the folder is the project.*
+
+- **District** — the district's own pair, the same pair it uses on its ledgers. **Not assigned yet**:
+  they wait on the districts being named. `WN` in the worked example is the *shape* of a pair (Ward
+  Nine), not an assignment.
+- **Type** — only the four: `SU` `NS` `AB` `MY`. In the code *and* as a Part I field, because the type
+  decides who is sent.
+- **Number** — `XX`, two digits `01`–`99`, **never reused**; a shelf past `99` starts a second shelf and
+  the number never grows to three digits.
+
+**Face and shape are not in the designation.** All of that is inside the file — which is what the
+owner said in the first place (*"all other things will be mention inside the file"*).
+
+### 3. What was deleted
+
+The whole **class-mark apparatus** (three schemes awaiting a pick) is gone — it existed only because I
+had read the two `##` as digits and then had to invent something for `XX` to mean. Also deleted: the
+"scheme A/B/C" table, the `KR`/`SD`/`MW` marks, and the "file number / district number" reading.
+
+### 4. Left open, deliberately
+
+**The order of the two letter pairs.** This file uses **district then type**; the other reading is
+**type then district** (L Corp's `T-09-78` order: letter, then number). A one-line swap, and every
+example moves with it. Also open: the **district pairs** themselves.
+
+### 5. Verified
+
+Worked example re-pointed `WN-NS-14` · Part I row `AA-BB-XX` · `check_md_tables` PASS · box
+double-checker **PASSED** · symmetry **PASSED** · schema 303 → 318 lines · gate PASS · pushed.
+
+---
+
 ## Batch 245 — the designation is six characters (2026-10-25)
 
 ### 1. What you said

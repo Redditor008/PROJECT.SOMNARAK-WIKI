@@ -43,7 +43,7 @@ records.
 
 | Field | Entry |
 |---|---|
-| **Designation** | `##-##-XX` — two digits, two digits, two letters. See §5 |
+| **Designation** | `AA-BB-XX` — two letters, two letters, a number. See §5 |
 | **Name** | the name the district uses — not what it was called before |
 | **Type** | `SU` · `NS` · `AB` · `MY` — Subject, Non-Subject, Abstract, Mythic (see §3) |
 | **Face** | Sorrow · Love · Rage · Emptiness — **one**, never two |
@@ -201,45 +201,40 @@ in IV and the record has the other in III — is not a repeat; it is the record 
 ## 5. The designation grammar
 
 ```text
-##-##-XX            14-09-XX
-                    ##  = the file: two digits, the order the record was opened
-                    ##  = the district: two digits, where it is filed
-                    XX  = two letters, a class mark
+AA-BB-XX            WN-NS-14
+                    AA  = the district: two letters, the district's own pair
+                    BB  = the type:    SU Subject · NS Non-Subject
+                                       AB Abstract · MY Mythic
+                    XX  = the number:  two digits, the record's number on that shelf
 ```
 
-**Six characters and two hyphens. Nothing else is in the designation.** It is a shelf position — the
-shortest string a clerk can read out loud and be understood. There is no prefix, no project initial,
-and no letter for the type, the face or the shape, because **all of that is already written inside
-the file.** A designation that tried to carry the world's whole taxonomy was a code a clerk had to be
-taught; this one is a label on a shelf.
+**Six characters and two hyphens. Nothing else is in the designation.** It is a shelf position read
+left to right: **where it is → what it is → which one.** There is no prefix, no project initial and no
+`NH-` — **the folder is the project.** `SE-` and everything like it is gone: the old edition made a
+clerk learn a code before they could open a file.
 
-- **First pair — the file.** Two digits, zero-padded: `01` to `99`. **The number is never reused** —
-  not when a record is closed, not when a district is redrawn.
-- **Second pair — the district.** Two digits, the same two digits that district uses on its ledgers.
-- **The two letters — the class mark.** Two letters, and **only two letters ever.** The class mark is
-  a filing convenience, not the classification: **the classification is the Type in Part I, and the
-  designation does not repeat it.** `SU`, `NS`, `AB`, `MY` are never in a code.
+- **First pair — the district.** Two letters: the district's own pair, the same pair it uses on its
+  ledgers. **The district pairs are not assigned yet** — they wait on the districts being named. The
+  worked example uses `WN` for **Ward Nine**; that is the shape of a district pair, not an assignment.
+- **Second pair — the type.** Two letters, and **only the four**: `SU`, `NS`, `AB`, `MY` (§3). The
+  type is the first thing a clerk needs — it decides who is sent and what can be done — so it is in
+  the code, and Part I repeats it as a field.
+- **The number — `XX`.** Two digits, zero-padded, `01`–`99`: the record's number on that shelf. **It
+  is never reused** — not when a record is closed, not when a district is redrawn, not when a type is
+  corrected. A shelf that runs past `99` starts a second shelf; the number never grows to three digits.
 
-**The class-mark table is not written yet, and it is the one thing in this schema that needs your
-voice.** Three possible schemes are on the table; each answers a different question, and the letters
-mean nothing until one of them is chosen.
+**Face and shape are not in the designation.** They are in Part I with everything else. A designation
+that tried to carry the whole taxonomy was a code a clerk had to be taught; this one is a label.
 
-| Scheme | The letters say | Example | What it costs |
-|---|---|---|---|
-| **A — the status** | whether the record is live, settled, or unwitnessed | `14-09-SD` | a settled record can never go back to live |
-| **B — the district's house** | which office filed it, so two districts never share a shelf | `14-09-WN` | says nothing about the thing itself |
-| **C — the hand that wrote it** | who wrote the record, and what they were not allowed to ask | `14-09-KM` | turns the shelf into a personnel file |
+**One of everything.** One district, one type, one number. A thing that appears to be two faces is
+filed under the one doing the work, and the other is recorded in II as part of the effect — so no
+designation names two things.
 
-**Whichever is chosen, the law holds:** two letters only, no prefix, no project initial, and the
-classification is never in the code.
-
-**No `NH-`, no project initial, no prefix of any kind.** The project name is not in the designation —
-**the folder is the project.** The old edition put `SE-` in front of every code and then had to
-explain the prefix on every file; that prefix is gone.
-
-**One of everything.** One file number, one district, one class mark. A thing that appears to be two
-faces is filed under the one doing the work, and the other is recorded in II as part of the effect —
-so there is no designation that names two things, and none that names a type.
+**One thing is open on purpose, and one thing is a placeholder.** The **district pairs** are a
+placeholder: they wait on the districts being named. The **order of the two letter pairs** is left open
+until you decide it — **district then type** is a shelf address (*where, what, which*), and **type then
+district** is L Corp's order (`T-09-78`: letter, then number). This file uses district-then-type; if
+you want the other, it is a one-line swap and every example moves with it.
 
 ---
 
@@ -274,7 +269,7 @@ so there is no designation that names two things, and none that names a type.
 ## 8. One worked example, all four parts at once
 
 ```text
-14-09-XX — The Kettle That Was Not Ours
+WN-NS-14 — The Kettle That Was Not Ours
 
 PART I — THE FILING
   Type: Non-Subject (NS). Face: Sorrow. Shape: 3 (Borne).
