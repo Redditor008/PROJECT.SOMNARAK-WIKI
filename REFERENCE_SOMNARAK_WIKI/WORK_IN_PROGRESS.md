@@ -99,6 +99,55 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 247 — the two other writings: annex and four-letter (2026-10-25)
+
+### 1. What you said
+
+*"Now A Special Suffice That Is `##-##-XX-#` And `##-##-XXXX` This Other Two Type Of Writing Aberrant
+Docs"* — the plain `AA-BB-XX` is the record; two further writings are for documents.
+
+### 2. The grammar
+
+```text
+AA-BB-XX-#              WN-NS-14-2          the annex:        a second document about a record
+AA-BB-XXXX              WN-NS-INQT         the four-letter:  what it is, in four letters
+```
+
+**Law of the suffix.** A suffixed designation **always names a file that exists**; it is not a new
+record and **never has a Part I field of its own** — an annex is a document *about* a record.
+
+### 3. The annex — one dash, one digit
+
+`-1` the first annex (what the record could not fit, filed by the clerk who closed it) · `-2` a later
+finding or second witness · `-3` a disagreement with the record, **including a correction of it**.
+**No `-0`** — the main record never carries a suffix. **An annex borrows the number, the type and the
+district** and introduces none of its own; **a correction is recorded in the annex, never by editing the
+main file**; **no annex carries a suffix of its own** (no `-2-1`).
+
+### 4. The four-letter — `AA-BB-XXXX`
+
+Exactly four letters, no digits, no hyphen inside; uppercase Latin; **one per record, never changed**;
+**must not equal or begin with `SU`/`NS`/`AB`/`MY`**; no two records share four letters. In this
+writing **the description is the identifier** — it replaces the number on the cover, and the number
+moves inside to Part I as a field.
+
+### 5. Two contradictions caught while writing
+
+1. A first pass said a four-letter record "has no number on its cover" while the earlier law said Part I
+   carries the plain `AA-BB-XX` — **resolved by one rule**: *Part I carries the designation the record
+   was written in*; a suffixed annex has no field at all.
+2. A doubled `---` separator was left at the new §7 boundary — removed (`---\n\n---` count 0).
+
+Checklist **7 → 8 questions** (a suffix must name a file that exists), and the worked example now shows
+the same kettle in all three writings: `WN-NS-14`, `WN-NS-14-1`, `WN-NS-INQT`.
+
+### 6. Verified
+
+`check_md_tables` PASS · box double-checker **PASSED** · symmetry **PASSED** · schema 318 → 384 lines,
+9 → 10 numbered sections · gate PASS · pushed.
+
+---
+
 ## Batch 246 — the designation read right way round: letters, letters, number (2026-10-25)
 
 ### 1. The correction

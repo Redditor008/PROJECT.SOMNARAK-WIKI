@@ -160,7 +160,7 @@ that are legal:
 | `MY` | Borne (3) with a use mode · Risen (4) told through an object | Overflow (2) · Hollowed (6) |
 
 **Law of not rank.** **The types are not sizes.** A Subject is not more dangerous than an object. The
-kettle in §8 is filed `NS` and has killed nobody. The types answer one question only: *what can be
+kettle in §9 is filed `NS` and has killed nobody. The types answer one question only: *what can be
 done about it, and by whom.*
 
 **What the type requires of Part II.** A record is not filed until Part II carries what its type
@@ -238,7 +238,67 @@ you want the other, it is a one-line swap and every example moves with it.
 
 ---
 
-## 6. The shape numbers
+## 6. The annex suffix — two other ways to write a file
+
+The plain designation, `AA-BB-XX`, is the **record**. Two more writings exist, and neither is a
+different kind of Aberrant — they are **the other paperwork a district keeps**. Both keep the plain
+designation and add a suffix.
+
+```text
+AA-BB-XX-#              WN-NS-14-2          the annex:        a second document
+AA-BB-XXXX              WN-NS-INQT         the four-letter:  what it is, in four letters
+```
+
+**Law of the suffix.** A suffixed designation **always names a file that exists.** It is not a new
+record, not a new number, and **never appears in the Part I field** — Part I carries the plain
+`AA-BB-XX` and nothing else. The suffix lives in the footer and the file name, and a reader who has
+only the suffix can find the record it belongs to.
+
+### The annex — `AA-BB-XX-#`
+
+*A second, third, fourth document about the same record.* One dash and **one digit**, in the order the
+documents were added: `-1`, `-2`, `-3`. **The main record is never `-0`** — it has no suffix at all.
+
+| Suffix | Is | Who files it |
+|---|---|---|
+| `-1` | the first annex: the thing the record could not fit | the clerk who closed the record |
+| `-2` | the second annex: a later finding, or a second witness | whoever found it, under the record's own number |
+| `-3` | the third annex: a disagreement with the record — **including an annex that corrects it** | the district, over its own name |
+
+**Rules.** An annex carries **no new number, no new type, no new district** — it borrows all three. It
+may **correct** the record it hangs from, and when it does the correction is recorded **in the annex**,
+never by editing the main file. **An annex never carries a suffix of its own** — there is no `-2-1`.
+
+### The four-letter writing — `AA-BB-XXXX`
+
+*A description written in four letters.* The plain designation says **what shelf**; the four-letter
+says **what it is** — and it replaces the number entirely, because in this writing there is no number:
+the description **is** the identifier.
+
+| Rule | What it means |
+|---|---|
+| **Exactly four letters** | no more, no fewer, no digits, no hyphen inside |
+| **Uppercase, Latin, pronounceable as a word if possible** | a clerk should be able to say it |
+| **One per record, and it never changes** | not when the record is corrected, not when a district is redrawn |
+| **Different from the type letters** | the four-letter must not equal `SU`, `NS`, `AB`, `MY` or begin with them |
+| **No collision across the folder** | two records may never share four letters |
+
+**Examples of the form** (placeholders — the vocabulary is yours to write): `AA-NN-INQT` ·
+`AA-NN-WTNS` · `AA-NN-LDGR`.
+
+**Which one is used when.** The plain `AA-BB-XX` is the **file's own name**. The annex is used when a
+document is *about* a record. The four-letter is used when a document must say what the thing **is**
+in the designation itself.
+
+**What the Part I field says in a four-letter record.** One rule, stated once: **Part I carries the
+designation the record was written in.** A file written `AA-BB-XX` has `AA-BB-XX` in the field; a file
+written `AA-BB-XXXX` has `AA-BB-XXXX` in the field; **a suffixed annex never has a field at all** — an
+annex is a document about a record, not a record. Face, shape, type, district and the number are
+fields of their own and are unaffected by which writing the cover uses.
+
+---
+
+## 7. The shape numbers
 
 | # | Shape | The one-line test |
 |---|---|---|
@@ -252,7 +312,7 @@ you want the other, it is a one-line swap and every example moves with it.
 
 ---
 
-## 7. The validation checklist — seven questions before a record is filed
+## 8. The validation checklist — eight questions before a record is filed
 
 | # | Question | Passes when |
 |---|---|---|
@@ -263,10 +323,11 @@ you want the other, it is a one-line swap and every example moves with it.
 | 5 | Is the break witnessed or marked unwitnessed? | one of the two, and never blank |
 | 6 | Does IV say something the record cannot? | the district is wrong in writing |
 | 7 | Is the type declared, and does Part II carry what it requires? | `SU`·`NS`·`AB`·`MY` in Part I, and the matching field in Part II |
+| 8 | If the cover is suffixed, is the record it names real? | an annex names a file that exists; a four-letter is unique and is not a type |
 
 ---
 
-## 8. One worked example, all four parts at once
+## 9. One worked example, all four parts at once
 
 ```text
 WN-NS-14 — The Kettle That Was Not Ours
@@ -294,12 +355,15 @@ PART IV — THE STORY
   Open: whether it can be carried out of the ward.
 ```
 
+**The same file in the other two writings.** `WN-NS-14-1` is the first annex — a later finding about
+the kettle. `WN-NS-INQT` is the same record written in four letters instead of a number.
+
 **Only one placeholder per part is filled in this example on purpose.** The schema is not a form to
 be completed by the numbers; it is four rooms, and the record says what the district knows.
 
 ---
 
-## 9. What this schema deliberately does not have
+## 10. What this schema deliberately does not have
 
 - **No power table.** The old edition scored every incident on a ten-point threat scale. An Aberrant
   is not stronger or weaker than another — it is **more or less believed**, and Part IV is where that
