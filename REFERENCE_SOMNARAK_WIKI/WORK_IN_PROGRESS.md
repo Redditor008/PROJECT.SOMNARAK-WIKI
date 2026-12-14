@@ -99,6 +99,52 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 245 — the designation is six characters (2026-10-25)
+
+### 1. What you said
+
+*"designation can only be this long `##-##-XX` Because All Other Things Will Be Mention Inside The File
+Also NH Doesnt Needed Learn From Scp And L Corp OR A.C.T From My Other Project, Everything Else In The
+Folder Can Be Expand And If You Have Problem Just Ask Question And If It About Detail Ask It With
+Detail"*
+
+### 2. What was cut
+
+The designation was `NH-{{TYPE}}-{{FACE}}{{SHAPE}}-{{NNN}}` — **24 characters of taxonomy in a shelf
+label.** That is the old edition's mistake repeated: `SE-C-IIIβ-014` made a clerk learn a code before
+they could read a file, and the `SE-` prefix then had to be explained on every page.
+
+**Now: `##-##-XX`. Six characters, two hyphens.**
+
+| Segment | Is | Range |
+|---|---|---|
+| first `##` | the file — the order the record was opened | `01`–`99`, never reused |
+| second `##` | the district — the same two digits that district uses on its ledgers | `01`–`99` |
+| `XX` | the class mark — two letters, a filing convenience | — |
+
+**`NH` is gone.** No prefix, no project initial, no letters for type, face or shape — **all of that is
+already in Part I.** The project name is not in the designation: **the folder is the project.**
+
+### 3. The one thing I would not invent
+
+I first wrote three Korean-initial class marks (`KR` kept / `SD` settled / `MW` unwitnessed), then
+removed them: the etymons were sloppy and I do not get to coin the world's filing vocabulary on a
+probably-wrong transliteration. **The class-mark table is now three named schemes awaiting your pick:**
+
+- **A — the status** (`14-09-SD`): live, settled, unwitnessed. Cost: a settled record can never be
+  live again.
+- **B — the district's house**: which office filed it, so no two districts share a shelf.
+- **C — the hand that wrote it**: who wrote the record, and what they were not allowed to ask.
+
+Whichever is chosen the law holds: **two letters only, no prefix, classification never in the code.**
+
+### 4. Verified
+
+Examples re-pointed to `14-09-XX` (kettle + grammar block) · `check_md_tables` PASS · box
+double-checker **PASSED** · symmetry **PASSED** · gate PASS · pushed.
+
+---
+
 ## Batch 244 — the four types: SU · NS · AB · MY (2026-10-25)
 
 ### 1. What you gave

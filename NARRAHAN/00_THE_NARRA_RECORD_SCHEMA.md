@@ -43,7 +43,7 @@ records.
 
 | Field | Entry |
 |---|---|
-| **Designation** | `NH-{{TYPE}}-{{FACE}}{{SHAPE}}-{{NNN}}` — see §5 |
+| **Designation** | `##-##-XX` — two digits, two digits, two letters. See §5 |
 | **Name** | the name the district uses — not what it was called before |
 | **Type** | `SU` · `NS` · `AB` · `MY` — Subject, Non-Subject, Abstract, Mythic (see §3) |
 | **Face** | Sorrow · Love · Rage · Emptiness — **one**, never two |
@@ -201,24 +201,45 @@ in IV and the record has the other in III — is not a repeat; it is the record 
 ## 5. The designation grammar
 
 ```text
-NH-{{TYPE}}-{{FACE}}{{SHAPE}}-{{NNN}}     NH-NS-S3-014
-                                          NH  = Narrahan
-                                          NS  = SU Subject · NS Non-Subject
-                                                AB Abstract · MY Mythic
-                                          S   = Sorrow  L Love  R Rage  E Emptiness
-                                          3   = shape number 1–7
-                                          014 = the district's file number, in the order
-                                                it was opened
+##-##-XX            14-09-XX
+                    ##  = the file: two digits, the order the record was opened
+                    ##  = the district: two digits, where it is filed
+                    XX  = two letters, a class mark
 ```
 
-**Type first, then face and shape.** The type is the first thing a clerk needs — it decides who is
-sent, and what can be done when they arrive.
+**Six characters and two hyphens. Nothing else is in the designation.** It is a shelf position — the
+shortest string a clerk can read out loud and be understood. There is no prefix, no project initial,
+and no letter for the type, the face or the shape, because **all of that is already written inside
+the file.** A designation that tried to carry the world's whole taxonomy was a code a clerk had to be
+taught; this one is a label on a shelf.
 
-**One type, one face, one shape, one number.** A thing that appears to be two faces is filed under the
-one doing the work, and the other is recorded in II as part of the effect. There is no `NH-NS-SL-014`,
-and no `NH-SL-014`.
+- **First pair — the file.** Two digits, zero-padded: `01` to `99`. **The number is never reused** —
+  not when a record is closed, not when a district is redrawn.
+- **Second pair — the district.** Two digits, the same two digits that district uses on its ledgers.
+- **The two letters — the class mark.** Two letters, and **only two letters ever.** The class mark is
+  a filing convenience, not the classification: **the classification is the Type in Part I, and the
+  designation does not repeat it.** `SU`, `NS`, `AB`, `MY` are never in a code.
 
-**The number is never reused** — not when a record is closed, not when a district is redrawn.
+**The class-mark table is not written yet, and it is the one thing in this schema that needs your
+voice.** Three possible schemes are on the table; each answers a different question, and the letters
+mean nothing until one of them is chosen.
+
+| Scheme | The letters say | Example | What it costs |
+|---|---|---|---|
+| **A — the status** | whether the record is live, settled, or unwitnessed | `14-09-SD` | a settled record can never go back to live |
+| **B — the district's house** | which office filed it, so two districts never share a shelf | `14-09-WN` | says nothing about the thing itself |
+| **C — the hand that wrote it** | who wrote the record, and what they were not allowed to ask | `14-09-KM` | turns the shelf into a personnel file |
+
+**Whichever is chosen, the law holds:** two letters only, no prefix, no project initial, and the
+classification is never in the code.
+
+**No `NH-`, no project initial, no prefix of any kind.** The project name is not in the designation —
+**the folder is the project.** The old edition put `SE-` in front of every code and then had to
+explain the prefix on every file; that prefix is gone.
+
+**One of everything.** One file number, one district, one class mark. A thing that appears to be two
+faces is filed under the one doing the work, and the other is recorded in II as part of the effect —
+so there is no designation that names two things, and none that names a type.
 
 ---
 
@@ -253,7 +274,7 @@ and no `NH-SL-014`.
 ## 8. One worked example, all four parts at once
 
 ```text
-NH-NS-S3-014 — The Kettle That Was Not Ours
+14-09-XX — The Kettle That Was Not Ours
 
 PART I — THE FILING
   Type: Non-Subject (NS). Face: Sorrow. Shape: 3 (Borne).
