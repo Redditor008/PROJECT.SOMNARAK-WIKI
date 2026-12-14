@@ -31,7 +31,7 @@ under four tensions, and the tension decides which face it wears.
 will kill them.
 
 **The law of four.** A town that has only ever known sorrow cannot produce a rage-born thing, and a
-district where nobody has ever been loved enough cannot produce a love-born one. The four are
+sector where nobody has ever been loved enough cannot produce a love-born one. The four are
 unevenly distributed and that unevenness is the world's politics.
 
 **And they are not virtues.** This is the first thing the world gets wrong about them. Sorrow is
@@ -80,7 +80,7 @@ shape is not a different kind of thing. It is what the feeling found to be its f
 | 1 | **The Broken** | a person, still walking, no longer driving | the body is right and the **eyes are doing the wrong work** |
 | 2 | **The Overflow** | pure manifestation — the emotion with no vessel left, loose in a place | it has **weather**: heat, cold, pressure, a sound |
 | 3 | **The Borne** | a **curse** or an **object** carrying the feeling; a thing you can pick up | it is **warm**, and it was not before |
-| 4 | **The Risen** | a **myth** that has become real — the story every district told, now standing in the street | it does what the story said, **exactly**, including the parts nobody told |
+| 4 | **The Risen** | a **myth** that has become real — the story every sector told, now standing in the street | it does what the story said, **exactly**, including the parts nobody told |
 | 5 | **The Whispered** | a **rumour** that has gained a spirit — the thing everyone is sure is on the ninth floor | its evidence is **other people's fear**, and it grows when you repeat it |
 | 6 | **The Hollowed** | a place, emptied of its wanting; people go in and cannot say why they left | you stop wanting things while you are in it |
 | 7 | **The Kept** | the rarest and the worst: an Aberrant made by **love** that has taken a person and will not give them back | it is **polite**, and it explains itself, and it is not lying |
@@ -115,7 +115,7 @@ nobody.
 ## 4. Shape is not rank
 
 **Nothing in this document says a myth is stronger than a person.** The shapes are the *form* the
-feeling took. A Whispered that is one district's rumour is exactly as dangerous as the rumour is
+feeling took. A Whispered that is one sector's rumour is exactly as dangerous as the rumour is
 believed, and no more; a Risen that everyone in a city has stopped telling is **harmless** — it
 sits there and does nothing, and the city is embarrassed about it, and it is still recorded.
 
@@ -124,9 +124,9 @@ sits there and does nothing, and the city is embarrassed about it, and it is sti
 ## 5. What the world calls itself, and what it does not know
 
 - **The world has always known Maeum exists.** It is not a secret and it is not a discovery. What
-  the world does not know is **how many faces it has**. Most districts know two: the one they were
+  the world does not know is **how many faces it has**. Most sectors know two: the one they were
   born under and the one they are frightened of.
-- **Aberrants are recorded, not understood.** Every district has a **ledger** of its dead and its
+- **Aberrants are recorded, not understood.** Every sector has a **ledger** of its dead and its
   broken; the ledgers do not agree with one another, and the disagreement is the plot.
 - **The world has no single word for the seven shapes.** Scholars use *shape*. People say what it
   is: *"he's broken"*, *"the house is warm"*, *"there's a thing in the ninth floor"*.
@@ -135,25 +135,27 @@ sits there and does nothing, and the city is embarrassed about it, and it is sti
 
 ---
 
-## 5A. The ground — districts, clerks, and what people do about it
+## 5A. The ground — sectors, clerks, and what people do about it
 
 The four faces and the seven shapes are the world's physics. This is its **furniture** — the things a
 record has to be written inside.
 
-### Districts
+### Sectors
 
-**A district is a place that keeps its own ledger.** It is not a ward on a map and not a name on a
-gate; it is the smallest unit that writes down its own dead. Two districts are different because they
-count differently, and the counting is the politics: a district that counts its broken as *settled*
+**A sector is a place that keeps its own ledger.** It is not a ward on a map and not a name on a
+gate; it is the smallest unit that writes down its own dead. Two sectors are different because they
+count differently, and the counting is the politics: a sector that counts its broken as *settled*
 does not have to answer for them.
 
-**The ward is the unit inside a district** — a stair, a market, a street that ends. A record is filed
+**The ward is the unit inside a sector** — a stair, a market, a street that ends. A record is filed
 against a ward. The examples in the schema use **Ward Nine** (the low market) and **Ward Two** (the
 counting house) and **Ward Four** (the north stair): those are the shape of a ward name, not a list of
 the world's wards.
 
-**Districts are not yet named, and are not numbered here.** What a district pair would be, and how
-many of them there are, is the largest piece of the world that is still the owner's to give.
+**The city is ten sectors, and Sector 00 is in the middle.** Each sector maintains one part of the
+ecosystem, and no two are the same at a deeper look. **Sector 00 is the Wellhead — the only sector
+where Saem surfaces — and the Council of the Mouth sits there.** The full table, the seats and the Council
+are in [`01_THE_TEN_SECTORS.md`](01_THE_TEN_SECTORS.md); this file only needs the shape.
 
 ### Clerks
 
@@ -162,27 +164,27 @@ A clerk is not an investigator, not a soldier, not a scholar of the faces. A cle
 
 - **attends**, and writes what a person who was there would have written;
 - **files**, and a filed record is not theirs to change — corrections go in an annex (§6 of the schema);
-- **counts**, and a count is only ever the count the district gave;
-- **does not decide.** Whether a thing is *Settled* is the district's word, not the clerk's.
+- **counts**, and a count is only ever the count the sector gave;
+- **does not decide.** Whether a thing is *Settled* is the sector's word, not the clerk's.
 
-**There is no academy of clerks.** A district trains its own, badly, briefly, and in its own habits —
+**There is no academy of clerks.** A sector trains its own, badly, briefly, and in its own habits —
 which is why the ledgers disagree.
 
 ### What people do about it — four practices, none of them a cure
 
 | Practice | What it is | What it costs |
 |---|---|---|
-| **Saying nothing** | the district does not name the thing that carries the rumour. Sometimes it works. | the rumour grows in the silence |
+| **Saying nothing** | the sector does not name the thing that carries the rumour. Sometimes it works. | the rumour grows in the silence |
 | **Marking** | a chalk mark at the edge of a reach — *a thing is here*. Not a seal: a warning, and a whole vocabulary of marks | the mark is believed to be protective and is not |
-| **Settling** | the district waits, keeps away, and waits long enough for the thing to come to rest | the season it takes, and it can fail |
+| **Settling** | the sector waits, keeps away, and waits long enough for the thing to come to rest | the season it takes, and it can fail |
 | **Giving back** | when the Aberrant is a Borne, its object is carried back to where it broke and left there | it usually cannot be carried back, and it is warm |
 
-**None of the four is a procedure and none is written down in one place.** What a district does is what
-its clerks were taught, and that is the reason districts disagree.
+**None of the four is a procedure and none is written down in one place.** What a sector does is what
+its clerks were taught, and that is the reason sectors disagree.
 
 ### What a person is forbidden to do
 
-**A district may not make a known Aberrant part of its account of itself.** A ward that advertises its
+**A sector may not make a known Aberrant part of its account of itself.** A ward that advertises its
 Borne — *come and see the kettle* — is not containing it. It is **telling** it, and the telling is what
 an Aberrant grows on. A record may say this happened. A record may not advise it.
 
@@ -196,7 +198,7 @@ purpose.
 1. **Where does Saem come from?** Nobody has been to the source and come back. The four faces are
    the ends of four lines, and every line has another end.
 2. **Can a Risen be killed?** A thing made of a story cannot be hurt in the ordinary way, and the
-   districts that have tried have all failed differently. What *stops* one is unexplored.
+   sectors that have tried have all failed differently. What *stops* one is unexplored.
 3. **Who decides a breaking point?** If it cannot be induced and cannot be seen coming, then it
    is either the most private fact in a life or it is written somewhere — and the people who
    study these things do not agree with each other about which.

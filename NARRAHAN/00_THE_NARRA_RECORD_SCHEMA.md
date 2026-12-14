@@ -44,15 +44,15 @@ records.
 | Field | Entry |
 |---|---|
 | **Designation** | `AA-BB-XX` — two letters, two letters, two digits. See §5 |
-| **Name** | the name the district uses — not what it was called before |
+| **Name** | the name the sector uses — not what it was called before |
 | **Type** | `SU` · `NS` · `AB` · `MY` — Subject, Non-Subject, Abstract, Mythic (see §3) |
 | **Face** | Sorrow · Love · Rage · Emptiness — **one**, never two |
 | **Shape** | 1–7, by the shape's name (Broken, Overflow, Borne, Risen, Whispered, Hollowed, Kept) |
-| **District** | where it is filed and where it is dangerous |
+| **Sector** | which of the ten, by number and name; and the ward inside it |
 | **First record** | date + the document that first names it |
 | **Status** | Active · Settled · Contained · Unverified · Missing · `—` (see §8) |
 
-**May never hold:** how it behaves, what it looks like, who it was, what the district believes.
+**May never hold:** how it behaves, what it looks like, who it was, what the sector believes.
 Those belong in II, III and IV.
 
 ---
@@ -65,7 +65,7 @@ observable.*
 |---|---|
 | **The tell** | the one sign that identifies the face before anything else is known |
 | **Form** | what the body, object, place or story actually is |
-| **Reach** | how far its effect extends — a room, a road, a district, a rumour |
+| **Reach** | how far its effect extends — a room, a road, a sector, a rumour |
 | **Behaviour** | what it does, in order, when it is doing something |
 | **Effect** | what happens to a person inside its reach |
 | **Escalation** | what makes it worse, and what it does then |
@@ -89,10 +89,10 @@ believes about it.
 | **Was** | the human being, by name if the ledger has one |
 | **Carried** | the face they were born under, and for how long |
 | **The break** | the event — a date, a place, and one sentence of what happened |
-| **What was left** | what the district found afterwards |
+| **What was left** | what the sector found afterwards |
 | **Witness** | the one person or record that saw it happen |
 
-**May never hold:** what the Aberrant does now (II), or the district's version of the story (IV).
+**May never hold:** what the Aberrant does now (II), or the sector's version of the story (IV).
 **If nobody saw it break, the field says so in those words.** *Unwitnessed* is a legal entry, and it
 is the most common one.
 
@@ -103,9 +103,9 @@ is the most common one.
 
 | Field | Entry |
 |---|---|
-| **The telling** | the district's version, as the district tells it |
+| **The telling** | the sector's version, as the sector tells it |
 | **What it gets wrong** | one sentence, against Part III |
-| **The ledger** | the district's own count, and whether it agrees with the record's |
+| **The ledger** | the sector's own count, and whether it agrees with the record's |
 | **Open** | what the record cannot say and does not pretend to |
 | **Filed by** | who wrote this, and what they were not allowed to ask |
 
@@ -193,7 +193,7 @@ This is the rule that makes the four dividers worth having.
 losing something the record nowhere else says, **it is a repeat** — cut it, or move the fact to the
 part that owns it.
 
-**Two things the law does not forbid.** A **deliberate contradiction** — the district says one thing
+**Two things the law does not forbid.** A **deliberate contradiction** — the sector says one thing
 in IV and the record has the other in III — is not a repeat; it is the record working. And a
 **short pointer** (*"see the break"*) is not a repeat; it is a signpost.
 
@@ -227,10 +227,10 @@ could open a file.
 - **Second pair — the type.** Two letters, and only the four: `SU`, `NS`, `AB`, `MY` (§3). The type
   decides who is sent and what can be done when they arrive.
 - **The number — `XX`.** Two digits, zero-padded, `01`–`99`: the record's number. **It is never
-  reused** — not when a record is closed, not when a district is redrawn, not when a type is
+  reused** — not when a record is closed, not when a sector is redrawn, not when a type is
   corrected. A shelf that runs past `99` starts a second shelf; the number never grows to three digits.
 
-**Why the district is no longer in the code.** It was the pair doing no work. The district is a fact
+**Why the sector is no longer in the code.** It was the pair doing no work. The sector is a fact
 about *filing* — it lives in Part I as a field, beside the date and the witness. **A designation names
 what the thing is; the part-one fields say where it was found.** Every letter in the code now answers
 "what is this" — face, then type — which is exactly what L Corp's letters answer.
@@ -272,7 +272,7 @@ AA-BB-XXXX          MO-NS-1402          the registry:     the number taken out t
 ```
 
 The plain designation, `AA-BB-XX`, is **the record**. The other two writings are not different kinds of
-Aberrant — they are **the other paperwork a district keeps**. Both keep the record's own pairs.
+Aberrant — they are **the other paperwork a sector keeps**. Both keep the record's own pairs.
 
 **Law of the suffix.** A suffixed designation **always names a file that exists.** It is not a new
 record and **never appears in the Part I field** — Part I carries the record's own designation and
@@ -289,9 +289,9 @@ record.**
 |---|---|---|
 | `-A` | the first annex: the thing the record could not fit | the clerk who closed the record |
 | `-B` | the second annex: a later finding, or a second witness | whoever found it, under the record's own number |
-| `-C` | the third annex: a disagreement with the record — **including an annex that corrects it** | the district, over its own name |
+| `-C` | the third annex: a disagreement with the record — **including an annex that corrects it** | the sector, over its own name |
 
-**Rules.** An annex carries **no new number, no new type, no new district** — it borrows all three. It
+**Rules.** An annex carries **no new number, no new type, no new sector** — it borrows all three. It
 may **correct** the record it hangs from, and when it does the correction is recorded **in the annex**,
 never by editing the main file. **An annex never carries a suffix of its own** — there is no `-A-B`.
 And **the letters run A, B, C — never a digit**: a digit after the dash would be a number, and the
@@ -312,19 +312,19 @@ MO-NS-1402          the registry        the same number, written to four digits
 |---|---|
 | **Exactly four digits** | no more, no fewer, no letters, no hyphen inside the run |
 | **The number is the same number** | the two digits on the record, then the two the registry uses to mark the shelf the record sits on |
-| **One per record, and it never changes** | not when the record is corrected, not when a district is redrawn |
+| **One per record, and it never changes** | not when the record is corrected, not when a sector is redrawn |
 | **Different from the type letters** | never a word, never `SU`, `NS`, `AB`, `MY` — those are letters and this is a number |
 | **No collision across the folder** | two records may never share four digits |
 
 **Which one is used when.** The plain `AA-BB-XX` is the **file's own name**. The annex is used when a
-document is *about* a record. The four-digit registry form is used when a district's record is listed
-in the registry beside every other district's — **the registry writes numbers, so the registry gets
+document is *about* a record. The four-digit registry form is used when a sector's record is listed
+in the registry beside every other sector's — **the registry writes numbers, so the registry gets
 numbers.**
 
 **What the Part I field says.** One rule, stated once: **Part I carries the designation the record was
 written in.** A file written `AA-BB-XX` has `AA-BB-XX` in the field; a file written `AA-BB-XXXX` has
 `AA-BB-XXXX` in the field; **a suffixed annex never has a field at all** — an annex is a document about
-a record, not a record. Face, shape, type, district and the number are fields of their own.
+a record, not a record. Face, shape, type, sector and the number are fields of their own.
 
 ### The two symbols, written down once so they cannot be swapped again
 
@@ -359,9 +359,9 @@ one is a claim about **where the Aberrant is**, not about how dangerous it is.
 
 | Status | Means | Who may write it | What it forbids |
 |---|---|---|---|
-| **Active** | it is doing something now, and the district has seen it do it | any clerk who has seen it | writing *Settled* in the same record |
-| **Settled** | it has come to rest and stopped acting; it is still there | the district, after a full season with no event | reopening the record as *Active* — that needs an annex |
-| **Contained** | the district is keeping it from acting, and the keeping is the record | the district that holds it | saying *how* — containment method belongs in the annex, not the record |
+| **Active** | it is doing something now, and the sector has seen it do it | any clerk who has seen it | writing *Settled* in the same record |
+| **Settled** | it has come to rest and stopped acting; it is still there | the sector, after a full season with no event | reopening the record as *Active* — that needs an annex |
+| **Contained** | the sector is keeping it from acting, and the keeping is the record | the sector that holds it | saying *how* — containment method belongs in the annex, not the record |
 | **Unverified** | the file exists and the thing may not | the clerk who took the report | claiming it did anything in Part II |
 | **Missing** | it was recorded, and now nobody can find it | any clerk, with the date it was last seen | closing the record. **A missing record is never closed.** |
 
@@ -371,23 +371,23 @@ confirm. A record that says `—` is a record that has not been started.
 
 **Status is not a warning.** A *Settled* Aberrant that is a Risen has not become harmless — it has
 become **unbelieved** (see Part IV), and the two are not the same thing. The status says where the
-thing is. What it would do is Part II, and what the district thinks of it is Part IV.
+thing is. What it would do is Part II, and what the sector thinks of it is Part IV.
 
 ---
 
 ## 9. How the record is written — nine rules
 
 The schema says what goes where. These say how it sounds. **A record is written by a clerk who is
-tired, in a district that is not grateful, and it is read by someone who may have to go there.**
+tired, in a sector that is not grateful, and it is read by someone who may have to go there.**
 
 | # | Rule | Not this | This |
 |---|---|---|---|
 | 1 | **The record is written in the past tense and the present tense only.** It never writes *will*. | *it will take anyone who picks it up* | *it has taken two men who picked it up* |
-| 2 | **No number the district did not count.** A count is a record artefact. | *roughly a dozen* | *the ledger counts eleven* |
+| 2 | **No number the sector did not count.** A count is a record artefact. | *roughly a dozen* | *the ledger counts eleven* |
 | 3 | **The tell is one sentence, and it is a thing you can see.** | *an unsettling presence* | *the lid is warm at noon* |
 | 4 | **Never explain the face.** Part II shows it; naming it is Part I's job. | *because she was so sad* | *it sets the cup down and does not lift it again* |
 | 5 | **The break is one sentence.** If it needs two, it is two records. | *(a paragraph)* | *the morning the stall was sold — she did not come out* |
-| 6 | **Quote the district, do not tidy it.** Errors stay in the quotation. | *they believe it was a drowning woman* | *"it was the woman from the canal" — she drowned, they say* |
+| 6 | **Quote the sector, do not tidy it.** Errors stay in the quotation. | *they believe it was a drowning woman* | *"it was the woman from the canal" — she drowned, they say* |
 | 7 | **No word for another world.** Not *haunted*, not *abnormality*, not *entity*. | *the haunted kettle* | *the kettle* |
 | 8 | **The record never argues with itself in the same part.** Disagreement is Part IV's work. | *(two versions in Part II)* | *(one version in II; the other in IV)* |
 | 9 | **If it is not known, say it is not known.** *Unwitnessed*, *—*, *the record cannot say*. | *(left blank)* | *Unwitnessed.* |
@@ -410,7 +410,7 @@ objects. Anything else is a trespass.
 | 3 | Is any fact said twice? | each fact appears in one part; others point |
 | 4 | Is the face singular? | one of four, and II shows it rather than naming it |
 | 5 | Is the break witnessed or marked unwitnessed? | one of the two, and never blank |
-| 6 | Does IV say something the record cannot? | the district is wrong in writing |
+| 6 | Does IV say something the record cannot? | the sector is wrong in writing |
 | 7 | Is the type declared, and does Part II carry what it requires? | `SU`·`NS`·`AB`·`MY` in Part I, and the matching field in Part II |
 | 8 | If the cover is suffixed, is the record it names real? | an annex names a file that exists; a registry number is unique and is never a type code |
 
@@ -423,7 +423,7 @@ MO-NS-14 — The Kettle That Was Not Ours
 
 PART I — THE FILING
   Type: Non-Subject (NS). Face: Sorrow (SO). Shape: 3 (Borne).
-  District: the low market, Ward Nine.
+  Sector: 02 the Kitchenrow, Ward Nine — the low market.
   First record: the winter ledger of the ninth year. Status: Settled.
 
 PART II — THE SHAPE
@@ -448,7 +448,7 @@ PART IV — THE STORY
 the kettle. `MO-NS-1402` is the same record in the registry form, its number written to four digits.
 
 **Only one placeholder per part is filled in this example on purpose.** The schema is not a form to
-be completed by the numbers; it is four rooms, and the record says what the district knows.
+be completed by the numbers; it is four rooms, and the record says what the sector knows.
 
 ### Two more, so the type-carried fields can be seen working
 
@@ -456,7 +456,7 @@ be completed by the numbers; it is four rooms, and the record says what the dist
 
 ```text
 PART I — THE FILING
-  Type: Mythic (MY). Face: Rage (RA). Shape: 3 (Borne). District: the counting house, Ward Two.
+  Type: Mythic (MY). Face: Rage (RA). Shape: 3 (Borne). Sector: 06 the Coinrow, Ward Two.
   Status: Contained.
 
 PART II — THE SHAPE
@@ -479,7 +479,7 @@ and say why the pointing fails:
 
 ```text
 PART I — THE FILING
-  Type: Abstract (AB). Face: Emptiness (EM). Shape: 6 (Hollowed). District: the north stair, Ward Four.
+  Type: Abstract (AB). Face: Emptiness (EM). Shape: 6 (Hollowed). Sector: 03 the Roofline, Ward Four.
   Status: Active.
 
 PART II — THE SHAPE

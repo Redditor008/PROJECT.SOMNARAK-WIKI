@@ -99,6 +99,80 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 251 — the ten sectors, and the Council of the Mouth (2026-10-25)
+
+### 1. What you gave
+
+**Narrahan is divided into ten sectors.** Each sector maintains **one part of the city's ecosystem**,
+each has its own **specialty and style**, and **no sector is ever the same at a deeper look.**
+**Sector 00 is in the middle** and holds the Council — *"If L Corp used body and PS used X, think what
+good Council Narrahan should have; they will have almost the same structure as L Corp and PS."*
+
+### 2. The unit changed: district → sector
+
+**This supersedes the "district" placeholder from batch 250.** Both documents were re-cut: the unit
+that keeps the ledger is the **sector**; the **ward** is still the unit inside it. The foundation's
+line *"sectors are not yet named"* was false the moment this lore arrived and now points at the new
+file. All three worked examples were re-pointed at real sectors.
+
+### 3. `01_THE_TEN_SECTORS.md` — new, 110 lines
+
+| # | Sector | Korean | Maintains | Dominant face |
+|---|---|---|---|---|
+| **00** | **the Wellhead** | 샘머리 *Saemmeori* | the source | all four |
+| 01 | the Waterline | 물길 | water | Sorrow |
+| 02 | the Kitchenrow | 밥집 | food | Love |
+| 03 | the Roofline | 지붕길 | shelter | Sorrow |
+| 04 | the Kilns | 불구덩 | heat and fuel | Rage |
+| 05 | the Clothwalk | 옷길 | cloth | Love |
+| 06 | the Coinrow | 돈길 | trade | Rage |
+| 07 | the Long Road | 먼길 | movement | Emptiness |
+| 08 | the Wall | 성벽 | boundary | Emptiness |
+| 09 | the Gravewell | 무덤 | the dead | Sorrow |
+
+**Every sector has a style that is the deeper look** — the Waterline's water-carriers hold the only map
+of the whole city; the Kitchenrow keeps nothing overnight; the Roofline counts addresses in flights;
+the Clothwalk remembers the name of who wore each cloth; the Coinrow keeps a double ledger; the Wall
+has never decided what goes out. **The dominant face is a habit, not a law.**
+
+### 4. The Council of the Mouth — 샘의 어귀, *Saem-ui Eogwi*
+
+**The name is the two lineages meeting.** L Corp named its seats after **the body**; the old Council
+named itself after **the breath** (*Sighs*). **A mouth is the one place the city has both** — the
+body's opening and the thing the breath comes out of. And a well has a mouth: **the Council sits on
+the mouth of the well.** Sector 00's seat is **the Mouthseat**, the only seat that speaks last.
+
+**The structure takes one thing from each:** from **L Corp**, one seat per part of the city (ten
+sectors, ten seats, a seat is a post not a rank); from **the Council of Sighs**, it is the body above
+the record — it charters, it may refuse, its word is last.
+
+**Ten seats, held by the Drawn** — *drawn up out of Saem*; not elected, not appointed; the person the
+sector's work has already changed. The city does not use their name. **A seat outlives its holder; a
+Drawn does not** — an empty seat is legal and is written `—`.
+
+**What the Council may and may not do** (the limiter that keeps it from eating the record):
+
+| May | May not |
+|---|---|
+| charter or refuse a sector's ledger | write, edit or close a record |
+| void a sector's status word and send it back | settle an Aberrant on its own word |
+| seat a Drawn, or leave the seat empty | choose who a sector sends |
+| close a settled record for good | reopen a closed record |
+
+**The Council is the mouth of the well, not its hand.**
+
+### 5. What stays unwritten
+
+The sectors' **two-letter pairs** (not needed: the sector is not in the designation) · **which sectors
+border which** (only the Wellhead's centrality is fixed) · **how many live in each**.
+
+### 6. Verified
+
+`check_md_tables` PASS · box double-checker **PASSED** · symmetry **PASSED** · sector table 10 rows, 7
+cells each · no `district` left in either document · gate PASS · pushed.
+
+---
+
 ## Batch 250 — expansion of both documents (2026-10-25)
 
 ### 1. What you said
