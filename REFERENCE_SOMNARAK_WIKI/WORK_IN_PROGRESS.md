@@ -99,6 +99,63 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 249 — the letters identify the Aberrant (learned from L Corp) (2026-10-25)
+
+### 1. What you said
+
+*"What If Like L Corp Any And All Latter Is Have Used On Knowing What Aberrant It Is So Learn L Corp
+Designation"*
+
+### 2. What L Corp actually does — read, not assumed
+
+From the Cogitopedia and Limbus wiki pages (fetched this batch): L Corp's code is `Letter-XX-YY` —
+**first letter = origin class** (`F` fairytale · `T` trauma · `O` original · `D` donor; Limbus adds
+`M` mythical and `S` sin), **second number = shape class** (`01` humanoid, `02` animal, `04` inanimate
+object, `06` abstract, `09` tool — inferred by the community, not confirmed), **third = unique id**,
+and in the legacy build a **suffix letter** for risk level. **The point: every position tells you
+something, so a clerk classifies an Aberrant from the code alone.**
+
+### 3. What was wrong here
+
+The second letter pair was the **district** — the one pair that answered *where*, not *what*. So half
+the code did no identifying work. **The district is now a Part I field only** ("where it is filed and
+where it is dangerous"), beside the date and the witness.
+
+### 4. The grammar now
+
+```text
+AA-BB-XX            MO-NS-14
+                    AA  = the face:    SO Sorrow · LO Love · RA Rage · EM Emptiness
+                    BB  = the type:    SU Subject · NS Non-Subject · AB Abstract · MY Mythic
+                    XX  = the number:  two digits, 01–99, never reused
+```
+
+**Read left to right: which face → which type → which one.** Both pairs identify the Aberrant; the
+number is only the id.
+
+**The L Corp mapping, written into the file so it cannot be mistaken for decoration:**
+
+| L Corp | Narrahan | Note |
+|---|---|---|
+| `F` `T` `O` `D` — origin class, one letter | `SO` `LO` `RA` `EM` — the face, two letters | the origin **is** the face |
+| second number — shape class | `SU` `NS` `AB` `MY` — the type, two letters | what it is to stand in front of |
+| third number — unique id | `XX` — the record's number | the only id |
+| legacy suffix letter — risk level | `-#` — the annex letter | a different job; see §6 |
+
+### 5. Knock-ons
+
+Face codes added to `NARRAHAN_WORLD_FOUNDATION.md`'s face table (`SO` · `LO` · `RA` · `EM`), so the canon
+and the schema agree. Every example moved: `WN-NS-14` → `MO-NS-14`, annex `MO-NS-14-A`, registry
+`MO-NS-1402`. Shape and district both stay out of the code, and the worked example's Part I now spells
+the face and its code: *Face: Sorrow (SO)*.
+
+### 6. Verified
+
+`check_md_tables` PASS · box double-checker **PASSED** · symmetry **PASSED** · no `WN` left in the
+schema · gate PASS · pushed.
+
+---
+
 ## Batch 248 — `#` is a LETTER, `X` is a NUMBER (2026-10-25)
 
 ### 1. The reminder, and the error it caught

@@ -6,7 +6,7 @@ the **standing orders** — the ones that became permanent law. This file holds 
 the reformations, the sweeps, the audits, and the one-off corrections, indexed so that no command
 lives only in a chat log.
 
-**Batches run 1 to 248.** The numbered record is complete from batch 52; batches 1–51 are recorded
+**Batches run 1 to 249.** The numbered record is complete from batch 52; batches 1–51 are recorded
 by subject in `WORK_IN_PROGRESS_VOL_01.md`, `VOL_02.md` and the earliest `CHANGELOG` entries, before
 numbering settled.
 
@@ -516,6 +516,7 @@ category and a way of writing** · **`R-55` a file is read once, in order** · *
 | **The reading** | 215 | the owner read the backstories as a reader; Majin's break found and fixed; the missing climax written; a file now has to be read in the order it states |
 | **The person** | 216 | Majin's own page rebuilt: a 365-word classification replaced by a life story, the mishearing given a mechanism, and the present explained by the past |
 | **The names** | 220 | every title marked by what it is; the legend printed in all nine files; the Hand of Change coined where a reader stands in it; and the arithmetic of a 126-year-old man who has lived 1,778 years |
+| **Letters identify the Aberrant (L Corp lesson)** | 249 | Read L Corp's code (`F/T/O/D` origin letter, shape-class number, unique id, legacy risk suffix) and rebuilt the pairs so both letter positions identify: **face (`SO` `LO` `RA` `EM`) – type (`SU` `NS` `AB` `MY`) – number** → `MO-NS-14`. District demoted to a Part I field only. L Corp mapping table written in; face codes added to the foundation. |
 | **`#` = letter, `X` = number** | 248 | Owner's reminder caught a swapped convention in the batch-247 suffixes. **Annex = `AA-BB-XX-#`** with a **letter** (`-A`, `-B`, `-C`, no digits); **registry = `AA-BB-XXXX`** with **four digits** (`1402`), the earlier four-letter code being a category error. Convention pinned in a closing table: `#` letter, `X` number, never interchanged. |
 | **The two other writings** | 247 | Added the suffix forms: **annex `AA-BB-XX-#`** (digit, no `-0`, borrows number/type/district, may correct the record in the annex, no nested suffix) and **four-letter `AA-BB-XXXX`** (four uppercase letters, replaces the number on the cover, must not be or begin with a type code, unique per record). Checklist to eight questions; the kettle example now shown in all three writings. |
 | **Designation corrected to letters-letters-number** | 246 | Owner's pattern `##-##-XX` read as **letters, letters, number**, not digits. New grammar: **district (2 letters) – type (`SU` `NS` `AB` `MY`) – number (2 digits)** → `WN-NS-14`. Class-mark apparatus deleted; face and shape stay inside the file. District pairs left as placeholder; pair order (district-first vs type-first) noted as a one-line swap. |

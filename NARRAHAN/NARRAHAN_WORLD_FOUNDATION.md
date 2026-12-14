@@ -19,12 +19,16 @@ records call the place it comes from **Saem** (샘 — *saem*, "a spring, a well
 **Saem is one spring with four faces.** Not four substances, not four gods: one thing that comes up
 under four tensions, and the tension decides which face it wears.
 
-| Face | Korean | What it does to a person | What it does to a place |
-|---|---|---|---|
-| **Sorrow** | 슬픔 *seulpeum* | makes them **carry** — the weight that will not be put down | gathers, stands still, **pools** |
-| **Love** | 사랑 *sarang* | makes them **keep** — the thing they will not give up | holds, binds, **keeps what it is given** |
-| **Rage** | 분노 *bunno* | makes them **answer** — the debt they will not forgive | turns, breaks, **gives back what it was dealt** |
-| **Emptiness** | 공허 *gongheo* | makes them **stop** — the place where wanting used to be | hollows, thins, **takes the wanting out of a room** |
+| Face | Code | Korean | What it does to a person | What it does to a place |
+|---|---|---|---|---|
+| **Sorrow** | `SO` | 슬픔 *seulpeum* | makes them **carry** — the weight that will not be put down | gathers, stands still, **pools** |
+| **Love** | `LO` | 사랑 *sarang* | makes them **keep** — the thing they will not give up | holds, binds, **keeps what it is given** |
+| **Rage** | `RA` | 분노 *bunno* | makes them **answer** — the debt they will not forgive | turns, breaks, **gives back what it was dealt** |
+| **Emptiness** | `EM` | 공허 *gongheo* | makes them **stop** — the place where wanting used to be | hollows, thins, **takes the wanting out of a room** |
+
+**The code pair is the face's name**, and it is the first pair in every designation: `SO` · `LO` · `RA` ·
+`EM`. A clerk reads those two letters before anything else, because the face is the first thing that
+will kill them.
 
 **The law of four.** A town that has only ever known sorrow cannot produce a rage-born thing, and a
 district where nobody has ever been loved enough cannot produce a love-born one. The four are

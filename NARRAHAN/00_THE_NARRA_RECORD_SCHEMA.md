@@ -198,43 +198,66 @@ in IV and the record has the other in III — is not a repeat; it is the record 
 
 ---
 
-## 5. The designation grammar
+## 5. The designation grammar — both letters do work
+
+The design follows L Corp's, and the point of L Corp's is simple: **you read the code and you already
+know what kind of thing it is before you open the file.** Their first letter is the origin class
+(`F` fairytale, `T` trauma, `O` original), their second number is the shape class, and the last is the
+unique id. **Every position tells you something.** So both letter pairs here tell you something, and
+the number is only the id.
 
 ```text
-AA-BB-XX            WN-NS-14
-                    AA  = the district: two letters, the district's own pair
+AA-BB-XX            MO-NS-14
+                    AA  = the face:    SO Sorrow · LO Love · RA Rage · EM Emptiness
                     BB  = the type:    SU Subject · NS Non-Subject
                                        AB Abstract · MY Mythic
-                    XX  = the number:  two digits, the record's number on that shelf
+                    XX  = the number:  two digits, the record's number on its shelf
 ```
 
-**Six characters and two hyphens. Nothing else is in the designation.** It is a shelf position read
-left to right: **where it is → what it is → which one.** There is no prefix, no project initial and no
-`NH-` — **the folder is the project.** `SE-` and everything like it is gone: the old edition made a
-clerk learn a code before they could open a file.
+**Six characters and two hyphens. Nothing else is in the designation.** Read left to right: **which
+face → which type → which one.** No prefix, no project initial, no `NH-` — **the folder is the
+project.** `SE-` and everything like it is gone: the old edition made a clerk learn a code before they
+could open a file.
 
-- **First pair — the district.** Two letters: the district's own pair, the same pair it uses on its
-  ledgers. **The district pairs are not assigned yet** — they wait on the districts being named. The
-  worked example uses `WN` for **Ward Nine**; that is the shape of a district pair, not an assignment.
-- **Second pair — the type.** Two letters, and **only the four**: `SU`, `NS`, `AB`, `MY` (§3). The
-  type is the first thing a clerk needs — it decides who is sent and what can be done — so it is in
-  the code, and Part I repeats it as a field.
-- **The number — `XX`.** Two digits, zero-padded, `01`–`99`: the record's number on that shelf. **It
-  is never reused** — not when a record is closed, not when a district is redrawn, not when a type is
+- **First pair — the face.** Two letters, and only the four: `SO` Sorrow · `LO` Love · `RA` Rage ·
+  `EM` Emptiness. This is the pair L Corp uses for *where it came from*; here the origin **is** the
+  face, so the origin letters are the face letters. It is the first thing a clerk reads, because the
+  face is the first thing that will kill them.
+- **Second pair — the type.** Two letters, and only the four: `SU`, `NS`, `AB`, `MY` (§3). The type
+  decides who is sent and what can be done when they arrive.
+- **The number — `XX`.** Two digits, zero-padded, `01`–`99`: the record's number. **It is never
+  reused** — not when a record is closed, not when a district is redrawn, not when a type is
   corrected. A shelf that runs past `99` starts a second shelf; the number never grows to three digits.
 
-**Face and shape are not in the designation.** They are in Part I with everything else. A designation
-that tried to carry the whole taxonomy was a code a clerk had to be taught; this one is a label.
+**Why the district is no longer in the code.** It was the pair doing no work. The district is a fact
+about *filing* — it lives in Part I as a field, beside the date and the witness. **A designation names
+what the thing is; the part-one fields say where it was found.** Every letter in the code now answers
+"what is this" — face, then type — which is exactly what L Corp's letters answer.
 
-**One of everything.** One district, one type, one number. A thing that appears to be two faces is
-filed under the one doing the work, and the other is recorded in II as part of the effect — so no
+**How this reads against L Corp's own code.** Their format is `letter-number-number` — origin class,
+shape class, unique id — and the point is that a clerk can classify an Aberrant from the code alone.
+The mapping here is deliberate, not decorative:
+
+| L Corp | Narrahan | Note |
+|---|---|---|
+| `F` `T` `O` `D` — origin class, one letter | `SO` `LO` `RA` `EM` — the face, two letters | the origin **is** the face |
+| second number — shape class | `SU` `NS` `AB` `MY` — the type, two letters | what it is to stand in front of |
+| third number — unique id | `XX` — the record's number | the only id |
+| legacy suffix letter — risk level | `-#` — the annex letter | a different job; see §6 |
+
+**Shape is not in the designation either.** It is in Part I with everything else. A code that carries
+face and type already tells a clerk what they are walking into; the shape is the detail the file
+exists to record.
+
+**One of everything.** One face, one type, one number. A thing that appears to be two faces is filed
+under the one doing the work, and the other is recorded in II as part of the effect — so no
 designation names two things.
 
-**One thing is open on purpose, and one thing is a placeholder.** The **district pairs** are a
-placeholder: they wait on the districts being named. The **order of the two letter pairs** is left open
-until you decide it — **district then type** is a shelf address (*where, what, which*), and **type then
-district** is L Corp's order (`T-09-78`: letter, then number). This file uses district-then-type; if
-you want the other, it is a one-line swap and every example moves with it.
+**The one thing still open** is the **order of the two letter pairs**: face-then-type (what this file
+uses — *which, what, which one*) or type-then-face (L Corp's order, letter-then-number). A one-line
+swap, and every example moves with it.
+
+---
 
 ---
 
@@ -244,9 +267,9 @@ Read the placeholders before anything else, because they are what got this wrong
 
 ```text
 # = a LETTER          X = a NUMBER
-AA-BB-XX            WN-NS-14            the record:       two letters, two letters, two digits
-AA-BB-XX-#          WN-NS-14-A          the annex:        a letter added, the same record
-AA-BB-XXXX          WN-NS-1402          the registry:     the number taken out to four digits
+AA-BB-XX            MO-NS-14            the record:       two letters, two letters, two digits
+AA-BB-XX-#          MO-NS-14-A          the annex:        a letter added, the same record
+AA-BB-XXXX          MO-NS-1402          the registry:     the number taken out to four digits
 ```
 
 The plain designation, `AA-BB-XX`, is **the record**. The other two writings are not different kinds of
@@ -282,8 +305,8 @@ number is already on the record.
 number taken out to full length, for the registry that keeps every shelf in one list.
 
 ```text
-WN-NS-14            the record          the number on its own shelf
-WN-NS-1402          the registry        the same number, written to four digits
+MO-NS-14            the record          the number on its own shelf
+MO-NS-1402          the registry        the same number, written to four digits
 ```
 
 | Rule | What it means |
@@ -348,10 +371,10 @@ a record, not a record. Face, shape, type, district and the number are fields of
 ## 9. One worked example, all four parts at once
 
 ```text
-WN-NS-14 — The Kettle That Was Not Ours
+MO-NS-14 — The Kettle That Was Not Ours
 
 PART I — THE FILING
-  Type: Non-Subject (NS). Face: Sorrow. Shape: 3 (Borne).
+  Type: Non-Subject (NS). Face: Sorrow (SO). Shape: 3 (Borne).
   District: the low market, Ward Nine.
   First record: the winter ledger of the ninth year. Status: Settled.
 
@@ -373,8 +396,8 @@ PART IV — THE STORY
   Open: whether it can be carried out of the ward.
 ```
 
-**The same file in the other two writings.** `WN-NS-14-A` is the first annex — a later finding about
-the kettle. `WN-NS-1402` is the same record in the registry form, its number written to four digits.
+**The same file in the other two writings.** `MO-NS-14-A` is the first annex — a later finding about
+the kettle. `MO-NS-1402` is the same record in the registry form, its number written to four digits.
 
 **Only one placeholder per part is filled in this example on purpose.** The schema is not a form to
 be completed by the numbers; it is four rooms, and the record says what the district knows.
