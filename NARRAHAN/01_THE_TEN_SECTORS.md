@@ -1,4 +1,4 @@
-# PROJECT NARRAHAN — THE TEN SECTORS, AND THE COUNCIL OF THE MOUTH
+# PROJECT NARRAHAN — THE TEN SECTORS, AND THE COUNCIL OF SIGHS
 
 **What this is.** The city's shape. Ten sectors, Sector 00 in the middle, and the body that sits there.
 This is the file that replaces the word *district* in every earlier document: **the unit is the
@@ -28,6 +28,22 @@ another's work.
 **Sector 00 is in the middle**, and it is the only sector that does not maintain a part of the
 ecosystem. It maintains the thing the ecosystem stands on.
 
+### How a sector is named — the PM rule
+
+**A sector is not called by a sign.** In the world that taught us the shape, a district is named for
+**who holds that side** — *District 12: L Corp*, *District 4: D Corp*, and the holder's name is the
+district's name. A letter is not a name; a letter is a filing convenience, and it changes when the
+holder does.
+
+So a sector's **short name is the thing it maintains, said as a holding**: *the Waterline* is the
+sector that holds the water, *the Kilns* the sector that holds the heat. The **Korean name is the
+sector's own word for itself** (물길, 불구덩) — not a translation of the English, and not a sign.
+The **number stays** because the number is how the registry files it: **Sector 04**, *the Kilns*.
+
+**A sector's holder is the thing it maintains, never a person.** That is the difference from the
+worlds that taught us the shape: there a Wing held the side; here **the water holds the Waterline**,
+and no Drawn owns the seat they sit in.
+
 ---
 
 ## 2. The ten sectors
@@ -51,27 +67,43 @@ other three: a Rage-born thing can break in the Waterline, and is filed there li
 
 ---
 
-## 3. The Council of the Mouth
+## 3. The Council of Sighs
 
-**Sector 00 is the Wellhead, and the Wellhead is where the Council sits.** It is called **the Council
-of the Mouth** — 샘의 어귀, *Saem-ui Eogwi* — the Council of the Well's Mouth.
+**Sector 00 is the Wellhead, and the Wellhead is where the Council sits.** The city calls it **the
+Council of Sighs** — 한숨의 회의, *Hansum-ui Uihoe*.
 
-**The name is the two lineages meeting.** L Corp named its seats after **the body**; the old Council
-named itself after **the breath** (*Sighs*). A mouth is the one place the city has both: the body's
-opening, and the thing the breath comes out of. And a well has a mouth too — the surface is where
-Saem shows itself, so **the Council sits on the mouth of the well.**
+**The name is carried over from the old edition on the owner's instruction** — the first name in the
+reboot that is deliberately the same word as before, and it is the same word for the same reason: a
+sigh belongs to no face.
+
+**Why a sigh, in a world governed by emotion.** A sigh is **the one sound all four faces make.** Sorrow
+sighs, love sighs, rage sighs before it answers, and emptiness sighs because it has nothing left to let
+out. **The Council is named for the sound that has no face** — the one breath that could come from
+any of the four, and therefore the only name a body of ten seats could carry without belonging to one
+of them.
 
 **The structure follows the two that came before it, and each gave it one thing:**
 
 | From | The Council takes |
 |---|---|
-| **L Corp** | **one seat per part of the city.** Ten sectors, ten seats; a seat is not a rank, it is a post that owns one part of the ecosystem |
-| **the old Council of Sighs** | **it is the body above the record.** It charters, it may refuse, and its word is the last word — the clerks and the sectors answer to it |
+| **L Corp** | **one seat per part of the city.** Ten sectors, ten seats; a seat is a post that owns one part of the ecosystem |
+| **the old edition's Council** | **it is the body above the record.** It charters, it may refuse, and its word is the last word — the clerks and the sectors answer to it |
+
+**And one thing it took from neither: the Sigh has a head.**
+
+| Seat | Holds | Power |
+|---|---|---|
+| **the Wellseat** | Sector 00, the Wellhead | **the veto.** One voice, and it is last — a decision the Wellseat refuses does not stand, and no count of the other nine overrides it |
+| **the nine** | Sectors 01–09 | **the count.** Nine voices make a decision; the Wellseat may refuse it, and the nine may not refuse the Wellseat |
+
+**The veto is a refusal, not a command.** The Wellseat cannot make the city do anything. It can stop
+the nine from making it do anything — and **the cost of stopping is a written reason**, filed in the
+same record the decision was about.
 
 ### The seats
 
-- **Ten seats, one per sector, Sector 00's seat presiding.** The seat of Sector 00 is **the Mouthseat**
-  — it is the only seat that speaks last.
+- **Ten seats, one per sector.** Sector 00's seat is **the Wellseat** — the only seat that speaks last,
+  and the only one that may refuse.
 
 - **Each seat is held by one person, and the city calls them one of the Drawn** — *drawn up out of
   Saem*. A Drawn is not elected and not appointed: the person a sector's work has already changed is
@@ -79,10 +111,31 @@ Saem shows itself, so **the Council sits on the mouth of the well.**
   title: a Drawn is *the Drawn of the Kilns*, and the given name fades.
 
 - **A seat outlives its holder; a Drawn does not.** When a Drawn dies, the seat is empty until the
-  sector sends another. **An empty seat is a legal state** and is written in the record as `—`.
+  sector sends another. **Every Drawn takes the oath once**, on the day the seat is taken. **An empty seat is a legal state** and is written in the record as `—`.
 
 - **The Council does not write records.** It reads them, it charters, and it may refuse. **The record
   is still the clerk's, and the status is still the sector's word** — spoken by its seat.
+
+### What stands above the Council — a founding law, not a person
+
+**Nothing sits above the Council but the law it administers.** There is no founder, no oracle, no tree
+that chooses. There is **The Well's Account** — 샘의 셈, *Saem-ui Sem* — a law older than the seats, and
+the Council's own charter:
+
+> **Saem surfaces. Every sector drinks. What surfaces is owed to the city, and the city owes it a
+> record.**
+
+**Three things follow from the law, and the Council cannot vote them away:**
+
+1. **The Council may not erase.** It charters, refuses, seats and voids — it may not strike a record
+   out. A record that is wrong is corrected in an annex, never removed.
+2. **The Council may not own.** No seat holds its sector; the sector's part of the ecosystem holds it.
+3. **The Council may not drink last.** Whatever the Council decides, the sectors' ledgers stand as they
+   were written. **The record outranks every seat.**
+
+**The law is not written down in the city.** It is carried in the Council's own oath, said once by each
+Drawn when a seat is taken, and **the oath has not changed since the first seat.** What it says is the
+only history the city agrees on.
 
 ### What the Council decides
 
@@ -90,7 +143,7 @@ Saem shows itself, so **the Council sits on the mouth of the well.**
 |---|---|
 | charter a sector's ledger, and refuse to | write, edit or close a record |
 | declare a sector's status word void, and send it back | say an Aberrant is settled on its own word |
-| seat a Drawn, and leave a seat empty | choose who a sector sends |
+| seat a Drawn, or leave the seat empty | choose who a sector sends |
 | close a settled record for good | reopen a closed record |
 
 **The Council is the mouth of the well, not its hand.** It says what the city will and will not hold.

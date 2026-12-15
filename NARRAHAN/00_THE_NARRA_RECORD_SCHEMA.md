@@ -49,7 +49,7 @@ records.
 | **Face** | Sorrow · Love · Rage · Emptiness — **one**, never two |
 | **Shape** | 1–7, by the shape's name (Broken, Overflow, Borne, Risen, Whispered, Hollowed, Kept) |
 | **Sector** | which of the ten, by number and name; and the ward inside it |
-| **First record** | date + the document that first names it |
+| **First record** | when it was first named, and the document that names it — **by event, not by year** (see §9) |
 | **Status** | Active · Settled · Contained · Unverified · Missing · `—` (see §8) |
 
 **May never hold:** how it behaves, what it looks like, who it was, what the sector believes.
@@ -360,7 +360,7 @@ one is a claim about **where the Aberrant is**, not about how dangerous it is.
 | Status | Means | Who may write it | What it forbids |
 |---|---|---|---|
 | **Active** | it is doing something now, and the sector has seen it do it | any clerk who has seen it | writing *Settled* in the same record |
-| **Settled** | it has come to rest and stopped acting; it is still there | the sector, after a full season with no event | reopening the record as *Active* — that needs an annex |
+| **Settled** | it has come to rest and stopped acting; **it is still there** — this is also *dead*, and the city has one word for both | the sector, after a full season with no event | reopening the record as *Active* — that needs an annex |
 | **Contained** | the sector is keeping it from acting, and the keeping is the record | the sector that holds it | saying *how* — containment method belongs in the annex, not the record |
 | **Unverified** | the file exists and the thing may not | the clerk who took the report | claiming it did anything in Part II |
 | **Missing** | it was recorded, and now nobody can find it | any clerk, with the date it was last seen | closing the record. **A missing record is never closed.** |
@@ -372,6 +372,9 @@ confirm. A record that says `—` is a record that has not been started.
 **Status is not a warning.** A *Settled* Aberrant that is a Risen has not become harmless — it has
 become **unbelieved** (see Part IV), and the two are not the same thing. The status says where the
 thing is. What it would do is Part II, and what the sector thinks of it is Part IV.
+
+**There is no *dead* status, because an Aberrant does not die.** It settles. *Settled* is the end of
+the word, and the record does not carry a second word for the same event.
 
 ---
 
@@ -399,6 +402,18 @@ about what will happen, and the moment it predicts it stops being a record.
 that belong to this world are the four faces, the seven shapes, the four types, and the plain names of
 objects. Anything else is a trespass.
 
+**How a record is dated — there is no calendar.** The city does not count years. It has never agreed
+on a year one, and it does not need one: **a date is the event, named.** *The winter the canal froze.*
+*The season the Kilns went out.* *The month after the stair was rebuilt.*
+
+- **No year numbers.** A record that says *Year 14* is a record written by someone from another world.
+- **A date is what everyone in the sector already says.** If two sectors name the same event
+  differently, **both names are written** — the disagreement is the dating.
+- **A document is named the same way**: *the low market ledger*, *the winter ledger*. A document takes
+  the name of the event it records, not a number of its own.
+- **Order is kept, not counted.** A record says what came before it (*"after the kettle was filed"*),
+  and the chain of *after* is the only timeline the city has.
+
 ---
 
 ## 10. The validation checklist — eight questions before a record is filed
@@ -424,7 +439,7 @@ MO-NS-14 — The Kettle That Was Not Ours
 PART I — THE FILING
   Type: Non-Subject (NS). Face: Sorrow (SO). Shape: 3 (Borne).
   Sector: 02 the Kitchenrow, Ward Nine — the low market.
-  First record: the winter ledger of the ninth year. Status: Settled.
+  First record: the winter the canal froze — the low market ledger. Status: Settled.
 
 PART II — THE SHAPE
   A copper kettle, ordinary, on a stall that has not traded in living memory.

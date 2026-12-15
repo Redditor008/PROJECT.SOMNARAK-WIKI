@@ -6,7 +6,7 @@ the **standing orders** — the ones that became permanent law. This file holds 
 the reformations, the sweeps, the audits, and the one-off corrections, indexed so that no command
 lives only in a chat log.
 
-**Batches run 1 to 251.** The numbered record is complete from batch 52; batches 1–51 are recorded
+**Batches run 1 to 252.** The numbered record is complete from batch 52; batches 1–51 are recorded
 by subject in `WORK_IN_PROGRESS_VOL_01.md`, `VOL_02.md` and the earliest `CHANGELOG` entries, before
 numbering settled.
 
@@ -516,6 +516,7 @@ category and a way of writing** · **`R-55` a file is read once, in order** · *
 | **The reading** | 215 | the owner read the backstories as a reader; Majin's break found and fixed; the missing climax written; a file now has to be read in the order it states |
 | **The person** | 216 | Majin's own page rebuilt: a 365-word classification replaced by a life story, the mishearing given a mechanism, and the present explained by the past |
 | **The names** | 220 | every title marked by what it is; the legend printed in all nine files; the Hand of Change coined where a reader stands in it; and the arithmetic of a 126-year-old man who has lived 1,778 years |
+| **Six answers written in** | 252 | Council renamed **Council of Sighs** (owner: a world governed by emotion; the sigh has no face) · **PM naming rule** (named for what holds the side, not a sign) · **Wellseat veto** over the nine · **The Well's Account** founding law above the Council · **no calendar** (dates are the event, named) · **Aberrants settle, never die** (no release). |
 | **The ten sectors and the Council of the Mouth** | 251 | The city is **ten sectors**, Sector 00 in the middle; each maintains one part of the ecosystem with its own specialty and style. New file `01_THE_TEN_SECTORS.md`; `district` replaced by `sector` throughout. Council named **the Council of the Mouth** (샘의 어귀) — body (L Corp) and breath (Sighs) meeting at the well's mouth; ten seats, the **Mouthseat** presiding, held by **the Drawn**, with may / may-not limits. |
 | **Expansion of both documents** | 250 | Schema: §8 the five statuses (+ the empty one) defined, §9 nine writing rules, two new worked examples (`RA-MY-07` Debtor's Nail, `EM-AB-03` The Room That Counts), the missing `AB` field added. Foundation: §5A the ground — districts as ledger-keepers, wards, clerks, four folk practices, and the prohibition on advertising a Borne. |
 | **Letters identify the Aberrant (L Corp lesson)** | 249 | Read L Corp's code (`F/T/O/D` origin letter, shape-class number, unique id, legacy risk suffix) and rebuilt the pairs so both letter positions identify: **face (`SO` `LO` `RA` `EM`) – type (`SU` `NS` `AB` `MY`) – number** → `MO-NS-14`. District demoted to a Part I field only. L Corp mapping table written in; face codes added to the foundation. |

@@ -65,8 +65,9 @@ about this and the world is not: the world says *that thing was once somebody*.
    The world has tried. What comes out is a person in a great deal of pain, not an Aberrant. The
    breaking point is a thing the person reaches; nobody can reach it for them.
 3. **It cannot be reversed.** The vessel does not unbreak. What can be done is *containment*,
-   *settlement*, and — in a very small number of recorded cases, and never by the same method
-   twice — *release*.
+   *settlement* — and nothing else. **There is no release**: no record in the city has ever shown a
+   feeling leaving a shape it had already broken. What the city calls *release* is a rumour, and it is
+   believed in exactly the sectors that have never had a settled one.
 
 ---
 
@@ -130,8 +131,13 @@ sits there and does nothing, and the city is embarrassed about it, and it is sti
   broken; the ledgers do not agree with one another, and the disagreement is the plot.
 - **The world has no single word for the seven shapes.** Scholars use *shape*. People say what it
   is: *"he's broken"*, *"the house is warm"*, *"there's a thing in the ninth floor"*.
-- **There is no cure.** There is *settlement* (the Aberrant comes to rest and stops acting), and
-  there is *release* (the feeling leaves the shape — recorded, believed by some, unverified).
+- **There is no cure, and there is no death.** An Aberrant **does not die.** It comes to rest — the
+  vessel stops trying to let the feeling out, and the shape stops acting. The city has one word for
+  that event and it is the same word for the end of a person: **it settled.** *Settled* and *dead* are
+  the same event, and the city does not distinguish them.
+- **A settled Aberrant is still there.** It is not gone, not broken, not buried. What stops is the
+  acting. **The Gravewell keeps settled records and settled shapes both** — and it is the only sector
+  where a settled thing is ever kept.
 
 ---
 
@@ -154,7 +160,7 @@ the world's wards.
 
 **The city is ten sectors, and Sector 00 is in the middle.** Each sector maintains one part of the
 ecosystem, and no two are the same at a deeper look. **Sector 00 is the Wellhead — the only sector
-where Saem surfaces — and the Council of the Mouth sits there.** The full table, the seats and the Council
+where Saem surfaces — and the Council of Sighs sits there.** The full table, the seats and the Council
 are in [`01_THE_TEN_SECTORS.md`](01_THE_TEN_SECTORS.md); this file only needs the shape.
 
 ### Clerks

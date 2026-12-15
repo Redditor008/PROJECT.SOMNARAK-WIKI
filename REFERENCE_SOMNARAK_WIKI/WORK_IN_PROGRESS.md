@@ -99,6 +99,64 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 252 — the six answers written in (2026-10-25)
+
+### 1. What the owner answered
+
+| Question | Answer | Written as |
+|---|---|---|
+| sector names | *"follow how PM and PS district was written… not the sign — L Corp is the district of that side, of the wings"* | **the PM rule**: a sector is named for **what holds the side**, never a letter |
+| Council's name | *"use Sighs as the council, because this is a world governed by emotion"* | **the Council of Sighs** (한숨의 회의) — carried over from the old edition, marked as reuse |
+| head | **one head, the veto** | the Wellseat: **one voice, last**; the nine make the count |
+| above the Council | **a founding law** | **The Well's Account** (샘의 셈) |
+| calendar | **none** | dates are **the event, named**; no year numbers |
+| death | **settles, never dies** | *Settled* is also *dead*; **no release** |
+
+### 2. The PM rule — how a sector is named
+
+**A sector is not called by a sign.** *District 12: L Corp* — the district is named for **who holds that
+side**, not for a letter. So: **a sector's short name is the thing it maintains, said as a holding** —
+*the Waterline* holds the water, *the Kilns* hold the heat. The **Korean name is the sector's own word
+for itself** (물길, 불구덩), not a translation. **The number stays** because the registry files by number.
+**A sector's holder is the thing it maintains, never a person** — there a Wing held the side; here the
+water holds the Waterline, and no Drawn owns the seat they sit in.
+
+### 3. Council of Sighs — the name's reason
+
+**A sigh is the one sound all four faces make** — sorrow sighs, love sighs, rage sighs before it
+answers, emptiness sighs because nothing is left to let out. **It is the sound that has no face**, and
+therefore the only name ten seats could carry without belonging to one of them. Marked in the file as
+**the first deliberate reuse** of an old-edition name.
+
+### 4. Head with veto, law above
+
+**the Wellseat** (Sector 00) — *the veto*: a decision it refuses does not stand, and no count of the
+nine overrides it. **The nine** — *the count*. **The veto is a refusal, not a command**, and it costs a
+**written reason** filed with the decision.
+
+**Above the Council, no person — The Well's Account** (샘의 셈): *"Saem surfaces. Every sector drinks.
+What surfaces is owed to the city, and the city owes it a record."* Three clauses the Council cannot
+vote away: **may not erase** (corrections go in an annex) · **may not own** · **may not drink last**
+(**the record outranks every seat**). The law is not written in the city — it is the **oath** every
+Drawn says once.
+
+### 5. No calendar · no death
+
+**Dating**: no year numbers; a date is the event named (*the winter the canal froze*); if two sectors
+name one event differently, both names stand. Order is kept by *after*, not by count. The example's
+"ninth year" was removed.
+
+**Death**: an Aberrant **does not die — it settles**, and *settled* is also *dead*. A settled Aberrant
+is **still there**; the Gravewell keeps both. **Release is a rumour**, believed in the sectors that
+have never had a settled one.
+
+### 6. Verified
+
+`check_md_tables` PASS · box double-checker **PASSED** · symmetry **PASSED** · no `Mouth`/`Mouthseat`
+left · no adjacent separators in any of the three files · gate PASS · pushed.
+
+---
+
 ## Batch 251 — the ten sectors, and the Council of the Mouth (2026-10-25)
 
 ### 1. What you gave
