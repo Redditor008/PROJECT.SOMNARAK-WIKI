@@ -99,6 +99,55 @@ dating, the *"four thousand years"* recount. SEIYON remains gated on your sign-o
 
 ---
 
+## Batch 253 — the four fours: the sins, the givings, the anchor (2026-10-25)
+
+### 1. What the owner gave
+
+**The Council uses four of the deadly sins' names** — find the unique four that match the four emotions
+(*e.g. Sorrow : Despair, Love : Obsession, Rage : Wrath, Emptiness : Apathy*). And: a lot of this world
+uses the standard — **the four emotions, the four sins, the four givings, the four Aberrants** — as the
+anchor of the lore.
+
+### 2. The Four Sins — the Council's tongue
+
+A face's sin is **the face held past the point it can be let out** — and an Aberrant is that, given
+shape. Derived from the face verbs, not picked from a list:
+
+| Face | The sin | Korean | Why |
+|---|---|---|---|
+| Sorrow 슬픔 | **the Drowning** | 익몰 *Ikmol* | carries and pools — the pool takes the carrier under |
+| Love 사랑 | **the Knot** | 매듭 *Maedeup* | keeps and holds — the hold ties past untying |
+| Rage 분노 | **the Hatred** | 증오 *Jeung-o* | answers and turns — the answer outlives its reason |
+| Emptiness 공허 | **the Stopped Heart** | 무심 *Musim* | stops and hollows — the stop spreads to the heart |
+
+**There were never seven** — this world kept four. The owner's four (despair, obsession, wrath, apathy)
+are what the faces *look like* from outside; the sins are what the faces *become*. **The Council does
+not say the faces — it says the sins** (the tongue table went into `01_THE_TEN_SECTORS.md` §3).
+
+### 3. The Four Givings — the practices, bound
+
+The four practices are the four givings, **one per face**: to Sorrow, **Settling** (the season) · to
+Love, **Giving back** (the Borne object returned) · to Rage, **Marking** (the line: *here, and no
+further*) · to Emptiness, **Saying nothing** (the nothing it asks for). Each giving answers one face.
+
+### 4. The Four Aberrant — and the independence law
+
+The fourth four is the types `SU`/`NS`/`AB`/`MY`. **The anchor binds sins and givings to faces and
+binds nothing to the types** — face and type stay separate axes (SO-NS, RA-MY, EM-AB prove it). Any
+face can break into any type.
+
+### 5. The anchor
+
+`02_THE_FOUR_FOURS.md` — new, 107 lines. **Every story stands on one of each**: sector by face ·
+Council by sin · city by giving · record by type. Foundation §5A now carries the givings pointer.
+
+### 6. Verified
+
+`check_md_tables` PASS · box double-checker **PASSED** · symmetry **PASSED** · no adjacent separators ·
+sin names unique in the corpus · schema untouched · gate PASS · pushed.
+
+---
+
 ## Batch 252 — the six answers written in (2026-10-25)
 
 ### 1. What the owner answered

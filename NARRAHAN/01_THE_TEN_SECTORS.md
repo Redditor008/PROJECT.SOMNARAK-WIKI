@@ -76,6 +76,20 @@ Council of Sighs** — 한숨의 회의, *Hansum-ui Uihoe*.
 reboot that is deliberately the same word as before, and it is the same word for the same reason: a
 sigh belongs to no face.
 
+### The Council's tongue — the four sins
+
+**The Council does not say the faces.** Its business is only ever the face past letting-out, so in its
+own speech every face is called by its sin — what the emotion becomes when it is held past the point it
+can be let out. The full four, and why each is that face's, are in
+[`02_THE_FOUR_FOURS.md`](02_THE_FOUR_FOURS.md).
+
+| The city says | The Council says |
+|---|---|
+| Sorrow 슬픔 | **the Drowning** 익몰 |
+| Love 사랑 | **the Knot** 매듭 |
+| Rage 분노 | **the Hatred** 증오 |
+| Emptiness 공허 | **the Stopped Heart** 무심 |
+
 **Why a sigh, in a world governed by emotion.** A sigh is **the one sound all four faces make.** Sorrow
 sighs, love sighs, rage sighs before it answers, and emptiness sighs because it has nothing left to let
 out. **The Council is named for the sound that has no face** — the one breath that could come from

@@ -188,6 +188,10 @@ which is why the ledgers disagree.
 **None of the four is a procedure and none is written down in one place.** What a sector does is what
 its clerks were taught, and that is the reason sectors disagree.
 
+**The four practices are also the four givings — one per face:** to Sorrow, settling; to Love, giving
+back; to Rage, marking; to Emptiness, saying nothing. The binding, and the four sins the Council speaks
+in place of the faces, are in [`02_THE_FOUR_FOURS.md`](02_THE_FOUR_FOURS.md).
+
 ### What a person is forbidden to do
 
 **A sector may not make a known Aberrant part of its account of itself.** A ward that advertises its
